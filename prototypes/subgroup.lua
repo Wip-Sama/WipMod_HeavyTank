@@ -3,7 +3,7 @@ data:extend
 		{
 			type = "item-group",
 			name = "heavy-tank-group",
-			icon = "__HeavyTank__/graphics/icons/heavyicon.png",
+			icon = "__WipMod_HeavyTank__/graphics/icons/heavyicon.png",
 			icon_size = 128,
 			inventory_order = "n",
 			order = "n"

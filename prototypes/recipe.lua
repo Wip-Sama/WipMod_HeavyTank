@@ -301,7 +301,7 @@ data:extend(
         { type = "item", name = "heavy-diesel", amount = 10 }
       },
       main_product = "",
-      icon = "__HeavyTank__/graphics/icons/heavyfuel.png",
+      icon = "__WipMod_HeavyTank__/graphics/icons/heavyfuel.png",
       icon_size = 32,
       subgroup = "heavy-tank-fuel",
       order = "a",
@@ -328,7 +328,7 @@ data:extend(
         { type = "item", name = "light-diesel", amount = 10 }
       },
       main_product = "",
-      icon = "__HeavyTank__/graphics/icons/lightfuel.png",
+      icon = "__WipMod_HeavyTank__/graphics/icons/lightfuel.png",
       icon_size = 32,
       subgroup = "heavy-tank-fuel",
       order = "b",
@@ -355,7 +355,7 @@ data:extend(
         { type = "item", name = "LPG", amount = 10 }
       },
       main_product = "",
-      icon = "__HeavyTank__/graphics/icons/gasfuel.png",
+      icon = "__WipMod_HeavyTank__/graphics/icons/gasfuel.png",
       icon_size = 32,
       subgroup = "heavy-tank-fuel",
       order = "c",
@@ -374,7 +374,7 @@ data:extend(
       enabled = false,
       category = "chemistry",
       ingredients = { { type = "fluid", name = "deep-water", amount = 100 } },
-      icon = "__HeavyTank__/graphics/icons/iodine.png",
+      icon = "__WipMod_HeavyTank__/graphics/icons/iodine.png",
       icon_size = 32,
       subgroup = "heavy-tank-fuel",
       order = "e",
@@ -408,7 +408,7 @@ data:extend(
       enabled = false,
       category = "centrifuging",
       ingredients = { { name = "iodine-powder", amount = 10, type = "item" } },
-      icon = "__HeavyTank__/graphics/icons/iodine-123.png",
+      icon = "__WipMod_HeavyTank__/graphics/icons/iodine-123.png",
       icon_size = 32,
       subgroup = "heavy-tank-fuel",
       order = "f",
@@ -425,7 +425,7 @@ data:extend(
         { name = "iodine-123", amount = 5, type = "item" },
         { name = "iron-plate", amount = 2, type = "item" }
       },
-      icon = "__HeavyTank__/graphics/icons/iodine-cell.png",
+      icon = "__WipMod_HeavyTank__/graphics/icons/iodine-cell.png",
       icon_size = 32,
       subgroup = "heavy-tank-fuel",
       order = "g",

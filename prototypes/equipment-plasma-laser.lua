@@ -17,7 +17,7 @@ data:extend({
   {
     type = "item",
     name = "ht-plasma-mk1",
-    icon = "__HeavyTank__/graphics/equipments/plasma/icon-mk1.png",
+    icon = "__WipMod_HeavyTank__/graphics/equipments/plasma/icon-mk1.png",
     icon_size = 32,
     placed_as_equipment_result = "ht-plasma-mk1",
     ----flags = {"goes-to-main-inventory"},
@@ -28,7 +28,7 @@ data:extend({
   {
     type = "item",
     name = "ht-plasma-mk2",
-    icon = "__HeavyTank__/graphics/equipments/plasma/icon-mk2.png",
+    icon = "__WipMod_HeavyTank__/graphics/equipments/plasma/icon-mk2.png",
     icon_size = 32,
     placed_as_equipment_result = "ht-plasma-mk2",
     ----flags = {"goes-to-main-inventory"},
@@ -39,7 +39,7 @@ data:extend({
   {
     type = "item",
     name = "ht-plasma-mk3",
-    icon = "__HeavyTank__/graphics/equipments/plasma/icon-mk3.png",
+    icon = "__WipMod_HeavyTank__/graphics/equipments/plasma/icon-mk3.png",
     icon_size = 32,
     placed_as_equipment_result = "ht-plasma-mk3",
     ----flags = {"goes-to-main-inventory"},
@@ -50,7 +50,7 @@ data:extend({
   {
     type = "item",
     name = "ht-plasma-mk4",
-    icon = "__HeavyTank__/graphics/equipments/plasma/icon-mk4.png",
+    icon = "__WipMod_HeavyTank__/graphics/equipments/plasma/icon-mk4.png",
     icon_size = 32,
     placed_as_equipment_result = "ht-plasma-mk4",
     ----flags = {"goes-to-main-inventory"},
@@ -145,7 +145,7 @@ data:extend({
     type = "active-defense-equipment",
     name = "ht-plasma-mk1",
     sprite = {
-      filename = "__HeavyTank__/graphics/equipments/plasma/equipment-mk1.png",
+      filename = "__WipMod_HeavyTank__/graphics/equipments/plasma/equipment-mk1.png",
       width = 256,
       height = 160,
       priority = "medium"
@@ -192,7 +192,7 @@ data:extend({
     type = "active-defense-equipment",
     name = "ht-plasma-mk2",
     sprite = {
-      filename = "__HeavyTank__/graphics/equipments/plasma/equipment-mk2.png",
+      filename = "__WipMod_HeavyTank__/graphics/equipments/plasma/equipment-mk2.png",
       width = 256,
       height = 160,
       priority = "medium"
@@ -239,7 +239,7 @@ data:extend({
     type = "active-defense-equipment",
     name = "ht-plasma-mk3",
     sprite = {
-      filename = "__HeavyTank__/graphics/equipments/plasma/equipment-mk3.png",
+      filename = "__WipMod_HeavyTank__/graphics/equipments/plasma/equipment-mk3.png",
       width = 256,
       height = 160,
       priority = "medium"
@@ -286,7 +286,7 @@ data:extend({
     type = "active-defense-equipment",
     name = "ht-plasma-mk4",
     sprite = {
-      filename = "__HeavyTank__/graphics/equipments/plasma/equipment-mk4.png",
+      filename = "__WipMod_HeavyTank__/graphics/equipments/plasma/equipment-mk4.png",
       width = 256,
       height = 160,
       priority = "medium"
@@ -362,7 +362,7 @@ data:extend({
         }
       } },
     animation = {
-      filename = "__HeavyTank__/graphics/entities/plasma-ball.png",
+      filename = "__WipMod_HeavyTank__/graphics/entities/plasma-ball.png",
       tint = { r = 0, g = 0.5, b = 1, a = 1 },
       frame_count = 1,
       line_length = 1,
@@ -380,7 +380,7 @@ data:extend({
   -- name = "ht-plasma name =-explosion-mk1",
   -- flags amount = =, type = "item" {"not-on-map"},
   -- animations =
-  -- { { filename = "__HeavyTank__/graphics/entities/plasma-explosion.png",
+  -- { { filename = "__WipMod_HeavyTank__/graphics/entities/plasma-explosion.png",
   -- tint = {r = 0, g = 0.5, b = 1, a = 1},
   -- priority = "extra-high",
   -- width = 128, height = 128, scale = 2,
@@ -403,7 +403,7 @@ data:extend({
   {
     type = "item",
     name = "gatling-laser-mk1",
-    icon = "__HeavyTank__/graphics/equipments/laser-mk1-icon.png",
+    icon = "__WipMod_HeavyTank__/graphics/equipments/laser-mk1-icon.png",
     icon_size = 32,
     placed_as_equipment_result = "gatling-laser-mk1",
     ----flags = {"goes-to-main-inventory"},
@@ -415,7 +415,7 @@ data:extend({
   {
     type = "item",
     name = "gatling-laser-mk2",
-    icon = "__HeavyTank__/graphics/equipments/laser-mk2-icon.png",
+    icon = "__WipMod_HeavyTank__/graphics/equipments/laser-mk2-icon.png",
     icon_size = 32,
     placed_as_equipment_result = "gatling-laser-mk2",
     ----flags = {"goes-to-main-inventory"},
@@ -427,7 +427,7 @@ data:extend({
   {
     type = "item",
     name = "gatling-laser-mk3",
-    icon = "__HeavyTank__/graphics/equipments/laser-mk3-icon.png",
+    icon = "__WipMod_HeavyTank__/graphics/equipments/laser-mk3-icon.png",
     icon_size = 32,
     placed_as_equipment_result = "gatling-laser-mk3",
     ----flags = {"goes-to-main-inventory"},
@@ -440,7 +440,7 @@ data:extend({
   {
     type = "item",
     name = "gatling-laser-mk4",
-    icon = "__HeavyTank__/graphics/equipments/laser-mk4-icon.png",
+    icon = "__WipMod_HeavyTank__/graphics/equipments/laser-mk4-icon.png",
     icon_size = 32,
     placed_as_equipment_result = "gatling-laser-mk4",
     ----flags = {"goes-to-main-inventory"},
@@ -539,7 +539,7 @@ data:extend({
     name = "gatling-laser-mk1",
     sprite =
     {
-      filename = "__HeavyTank__/graphics/equipments/laser-mk1.png",
+      filename = "__WipMod_HeavyTank__/graphics/equipments/laser-mk1.png",
       width = 340,
       height = 160,
       priority = "medium"
@@ -609,7 +609,7 @@ data:extend({
     name = "gatling-laser-mk2",
     sprite =
     {
-      filename = "__HeavyTank__/graphics/equipments/laser-mk2.png",
+      filename = "__WipMod_HeavyTank__/graphics/equipments/laser-mk2.png",
       width = 340,
       height = 160,
       priority = "medium"
@@ -679,7 +679,7 @@ data:extend({
     name = "gatling-laser-mk3",
     sprite =
     {
-      filename = "__HeavyTank__/graphics/equipments/laser-mk3.png",
+      filename = "__WipMod_HeavyTank__/graphics/equipments/laser-mk3.png",
       width = 340,
       height = 160,
       priority = "medium"
@@ -750,7 +750,7 @@ data:extend({
     name = "gatling-laser-mk4",
     sprite =
     {
-      filename = "__HeavyTank__/graphics/equipments/laser-mk4.png",
+      filename = "__WipMod_HeavyTank__/graphics/equipments/laser-mk4.png",
       width = 340,
       height = 160,
       priority = "medium"
@@ -828,7 +828,7 @@ data:extend({
     animations =
     {
       {
-        filename = "__HeavyTank__/graphics/entities/1-yellow-beam.png",
+        filename = "__WipMod_HeavyTank__/graphics/entities/1-yellow-beam.png",
         priority = "extra-high",
         width = 20,
         height = 2,
@@ -852,7 +852,7 @@ data:extend({
     animations =
     {
       {
-        filename = "__HeavyTank__/graphics/entities/2-red-beam.png",
+        filename = "__WipMod_HeavyTank__/graphics/entities/2-red-beam.png",
         priority = "extra-high",
         width = 20,
         height = 2,
@@ -876,7 +876,7 @@ data:extend({
     animations =
     {
       {
-        filename = "__HeavyTank__/graphics/entities/3-blue-beam.png",
+        filename = "__WipMod_HeavyTank__/graphics/entities/3-blue-beam.png",
         priority = "extra-high",
         width = 20,
         height = 2,
@@ -900,7 +900,7 @@ data:extend({
     animations =
     {
       {
-        filename = "__HeavyTank__/graphics/entities/4-green-beam.png",
+        filename = "__WipMod_HeavyTank__/graphics/entities/4-green-beam.png",
         priority = "extra-high",
         width = 20,
         height = 2,

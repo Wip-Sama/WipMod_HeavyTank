@@ -26,7 +26,7 @@ data:extend
   {
     type = "ammo",
     name = "HeavyTank-autocannon-he-shell",
-    icon = "__HeavyTank__/graphics/icons/25mm-autocannon-mag-he.png",
+    icon = "__WipMod_HeavyTank__/graphics/icons/25mm-autocannon-mag-he.png",
     icon_size = 32,
     ----flags = {"goes-to-main-inventory"},
     ammo_category = "HeavyTank-autocannon-shell",
@@ -115,7 +115,7 @@ data:extend
     },
     animation =
     {
-      filename = "__HeavyTank__/graphics/entities/25mmShell.png",
+      filename = "__WipMod_HeavyTank__/graphics/entities/25mmShell.png",
       frame_count = 1,
       width = 12,
       height = 125,
@@ -147,7 +147,7 @@ data:extend
   {
     type = "ammo",
     name = "HeavyTank-autocannon-cluster-shell",
-    icon = "__HeavyTank__/graphics/icons/25mm-autocannon-mag-cluster.png",
+    icon = "__WipMod_HeavyTank__/graphics/icons/25mm-autocannon-mag-cluster.png",
     icon_size = 32,
     ammo_category = "HeavyTank-autocannon-shell",
     ammo_type =
@@ -237,7 +237,7 @@ data:extend
     },
     animation =
     {
-      filename = "__HeavyTank__/graphics/entities/25mmShell.png",
+      filename = "__WipMod_HeavyTank__/graphics/entities/25mmShell.png",
       frame_count = 1,
       width = 12,
       height = 125,
@@ -316,7 +316,7 @@ data:extend
   {
     type = "ammo",
     name = "HeavyTank-autocannon-plasma-shell",
-    icon = "__HeavyTank__/graphics/icons/25mm-autocannon-mag-plasma.png",
+    icon = "__WipMod_HeavyTank__/graphics/icons/25mm-autocannon-mag-plasma.png",
     icon_size = 32,
     ammo_category = "HeavyTank-autocannon-shell",
     ammo_type =
@@ -408,7 +408,7 @@ data:extend
     },
     animation =
     {
-      filename = "__HeavyTank__/graphics/entities/25mmShell.png",
+      filename = "__WipMod_HeavyTank__/graphics/entities/25mmShell.png",
       frame_count = 1,
       width = 12,
       height = 125,
@@ -425,7 +425,7 @@ data:extend
     animations =
     {
       {
-        filename = "__HeavyTank__/graphics/entities/plasma-explosion.png",
+        filename = "__WipMod_HeavyTank__/graphics/entities/plasma-explosion.png",
         --flags = { "compressed" },
         animation_speed = 1,
         width = 324,
@@ -436,12 +436,12 @@ data:extend
         stripes =
         {
           {
-            filename = "__HeavyTank__/graphics/entities/plasma-explosion1.png",
+            filename = "__WipMod_HeavyTank__/graphics/entities/plasma-explosion1.png",
             width_in_frames = 6,
             height_in_frames = 3,
           },
           {
-            filename = "__HeavyTank__/graphics/entities/plasma-explosion2.png",
+            filename = "__WipMod_HeavyTank__/graphics/entities/plasma-explosion2.png",
             width_in_frames = 6,
             height_in_frames = 3,
           }
@@ -492,7 +492,7 @@ data:extend
   {
     type = "ammo",
     name = "HeavyTank-autocannon-belted-shell",
-    icon = "__HeavyTank__/graphics/icons/25mm-autocannon-mag-belted.png",
+    icon = "__WipMod_HeavyTank__/graphics/icons/25mm-autocannon-mag-belted.png",
     icon_size = 32,
     ammo_category = "HeavyTank-autocannon-shell",
     ammo_type =
@@ -624,7 +624,7 @@ data:extend
   {
     type = "item",
     name = "experimental-thermonuclear-reactor",
-    icon = "__HeavyTank__/graphics/equipments/thermonucleargenerator.png",
+    icon = "__WipMod_HeavyTank__/graphics/equipments/thermonucleargenerator.png",
     icon_size = 32,
     placed_as_equipment_result = "experimental-thermonuclear-reactor",
     ----flags = { "goes-to-main-inventory" },
@@ -658,7 +658,7 @@ data:extend
     name = "experimental-thermonuclear-reactor",
     sprite =
     {
-      filename = "__HeavyTank__/graphics/equipments/reactor2.png",
+      filename = "__WipMod_HeavyTank__/graphics/equipments/reactor2.png",
       width = 320,
       height = 320,
       priority = "medium"
@@ -692,7 +692,7 @@ data:extend
   {
     type = "item",
     name = "ht-electron-cannon",
-    icon = "__HeavyTank__/graphics/equipments/electron-cannon-icon.png",
+    icon = "__WipMod_HeavyTank__/graphics/equipments/electron-cannon-icon.png",
     icon_size = 32,
     placed_as_equipment_result = "ht-electron-cannon",
     ----flags = { "goes-to-main-inventory" },
@@ -730,7 +730,7 @@ data:extend
     type = "active-defense-equipment",
     name = "ht-electron-cannon",
     sprite = {
-      filename = "__HeavyTank__/graphics/equipments/electron-cannon-equip.png",
+      filename = "__WipMod_HeavyTank__/graphics/equipments/electron-cannon-equip.png",
       width = 256,
       height = 160,
       priority = "medium"
@@ -748,7 +748,7 @@ data:extend
       projectile_center = { 0, 0 }, ---{0, -0.875},
       projectile_creation_distance = 4,
       range = 40,
-      sound = { filename = "__HeavyTank__/sound/laser_2.ogg", volume = 0.6 },
+      sound = { filename = "__WipMod_HeavyTank__/sound/laser_2.ogg", volume = 0.6 },
       damage_modifier = 1,
       ammo_type = {
         type = "projectile",
@@ -857,7 +857,7 @@ data:extend
   {
     type = "ammo",
     name = "HeavyTank-cannon-AM-shell",
-    icon = "__HeavyTank__/graphics/icons/120shells/12-antimattershells.png",
+    icon = "__WipMod_HeavyTank__/graphics/icons/120shells/12-antimattershells.png",
     icon_size = 32,
     ammo_category = "HeavyTank-autocannon-shell",
     ammo_type =
@@ -974,7 +974,7 @@ data:extend
     },
     animation =
     {
-      filename = "__HeavyTank__/graphics/entities/Projectiles/120mmExplosive.png",
+      filename = "__WipMod_HeavyTank__/graphics/entities/Projectiles/120mmExplosive.png",
       frame_count = 1,
       width = 200,
       height = 1000,
@@ -1009,7 +1009,7 @@ data:extend
   {
     type = "ammo",
     name = "HeavyTank-cannon-AM-piercing-shell",
-    icon = "__HeavyTank__/graphics/icons/120shells/13-antimatterpiercing.png",
+    icon = "__WipMod_HeavyTank__/graphics/icons/120shells/13-antimatterpiercing.png",
     icon_size = 32,
     ammo_category = "HeavyTank-autocannon-shell",
     ammo_type =
@@ -1083,7 +1083,7 @@ data:extend
     },
     animation =
     {
-      filename = "__HeavyTank__/graphics/entities/Projectiles/120mmUranium.png",
+      filename = "__WipMod_HeavyTank__/graphics/entities/Projectiles/120mmUranium.png",
       frame_count = 1,
       width = 1,
       height = 1,
@@ -1180,7 +1180,7 @@ data:extend
     },
     animation =
     {
-      filename = "__HeavyTank__/graphics/entities/Projectiles/120mmExplosive.png",
+      filename = "__WipMod_HeavyTank__/graphics/entities/Projectiles/120mmExplosive.png",
       frame_count = 1,
       width = 200,
       height = 1000,
@@ -1194,7 +1194,7 @@ data:extend
   {
     type = "item",
     name = "AM-payload",
-    icon = "__HeavyTank__/graphics/icons/AM-payload.png",
+    icon = "__WipMod_HeavyTank__/graphics/icons/AM-payload.png",
     icon_size = 32,
     subgroup = "heavy-tank-rockets",
     order = "r[uranium-processing]-a[uranium-fuel-cell]",
@@ -1252,7 +1252,7 @@ data:extend
   {
     type = "item",
     name = "AM-empty-cell",
-    icon = "__HeavyTank__/graphics/icons/AM-empty-cell.png",
+    icon = "__WipMod_HeavyTank__/graphics/icons/AM-empty-cell.png",
     icon_size = 32,
     subgroup = "heavy-tank-rockets",
     order = "r[uranium-processing]-a[uranium-fuel-cell]",
@@ -1262,7 +1262,7 @@ data:extend
   {
     type = "item",
     name = "AM-fuel-cell",
-    icon = "__HeavyTank__/graphics/icons/AM-fuel-cell.png",
+    icon = "__WipMod_HeavyTank__/graphics/icons/AM-fuel-cell.png",
     icon_size = 32,
     subgroup = "heavy-tank-rockets",
     order = "r[uranium-processing]-a[uranium-fuel-cell]",
@@ -1297,7 +1297,7 @@ data:extend
   {
     type = "ammo",
     name = "HeavyTank-blackhole-rocket",
-    icon = "__HeavyTank__/graphics/icons/antimatter-rocket.png",
+    icon = "__WipMod_HeavyTank__/graphics/icons/antimatter-rocket.png",
     icon_size = 32,
     ammo_category = "rocket",
     ammo_type =
@@ -1365,16 +1365,16 @@ data:extend
     animation =
     {
       filename = "__base__/graphics/entity/rocket/rocket.png",
-      frame_count = 8,
-      line_length = 8,
-      width = 9,
-      height = 35,
+      frame_count = 1,
+      line_length = 1,
+      width = 20,
+      height = 60,
       shift = { 0, 0 },
       priority = "high"
     },
     shadow =
     {
-      filename = "__base__/graphics/entity/rocket/rocket-shadow.png",
+      filename = "__base__/graphics/entity/rocket/rocket-lights.png",
       frame_count = 1,
       width = 7,
       height = 24,
@@ -1393,7 +1393,7 @@ data:extend
     show_when_smoke_off = true,
     animation =
     {
-      filename = "__HeavyTank__/graphics/entities/BlackHole.png",
+      filename = "__WipMod_HeavyTank__/graphics/entities/BlackHole.png",
       --flags = { "compressed" },
       priority = "low",
       width = 500,
@@ -1443,7 +1443,7 @@ data:extend
     animations =
     {
       {
-        filename = "__HeavyTank__/graphics/entities/blackhole-explosion.png",
+        filename = "__WipMod_HeavyTank__/graphics/entities/blackhole-explosion.png",
         --flags = { "compressed" },
         animation_speed = 0.5,
         width = 324,
@@ -1454,12 +1454,12 @@ data:extend
         stripes =
         {
           {
-            filename = "__HeavyTank__/graphics/entities/blackhole-explosion1.png",
+            filename = "__WipMod_HeavyTank__/graphics/entities/blackhole-explosion1.png",
             width_in_frames = 6,
             height_in_frames = 3,
           },
           {
-            filename = "__HeavyTank__/graphics/entities/blackhole-explosion2.png",
+            filename = "__WipMod_HeavyTank__/graphics/entities/blackhole-explosion2.png",
             width_in_frames = 6,
             height_in_frames = 3,
           }

@@ -11,7 +11,7 @@ data:extend(
 		{
 			type = "ammo",
 			name = "HeavyTank-plasma-cannon-shell",
-			icon = "__HeavyTank__/graphics/icons/120shells/7-plasmashells.png",
+			icon = "__WipMod_HeavyTank__/graphics/icons/120shells/7-plasmashells.png",
 			icon_size = 32,
 			ammo_category = "HeavyTank-cannon-shell",
 			ammo_type =
@@ -46,7 +46,7 @@ data:extend(
 		{
 			type = "ammo",
 			name = "HeavyTank-concussive-cannon-shell",
-			icon = "__HeavyTank__/graphics/icons/120shells/6-concussiveshells.png",
+			icon = "__WipMod_HeavyTank__/graphics/icons/120shells/6-concussiveshells.png",
 			icon_size = 32,
 			ammo_category = "HeavyTank-cannon-shell",
 			ammo_type =
@@ -80,7 +80,7 @@ data:extend(
 		{
 			type = "ammo",
 			name = "HeavyTank-uranium-cluster-shell",
-			icon = "__HeavyTank__/graphics/icons/120shells/9-uraniumclustershells.png",
+			icon = "__WipMod_HeavyTank__/graphics/icons/120shells/9-uraniumclustershells.png",
 			icon_size = 32,
 			ammo_category = "HeavyTank-cannon-shell",
 			ammo_type =
@@ -114,7 +114,7 @@ data:extend(
 		{
 			type = "ammo",
 			name = "HeavyTank-uranium-piercing-cannon-shell",
-			icon = "__HeavyTank__/graphics/icons/120shells/10-uraniumpiercingshells.png",
+			icon = "__WipMod_HeavyTank__/graphics/icons/120shells/10-uraniumpiercingshells.png",
 			icon_size = 32,
 			ammo_category = "HeavyTank-cannon-shell",
 			ammo_type =
@@ -149,7 +149,7 @@ data:extend(
 		{
 			type = "ammo",
 			name = "HeavyTank-crude-cannon-shell",
-			icon = "__HeavyTank__/graphics/icons/120shells/1-coalshells.png",
+			icon = "__WipMod_HeavyTank__/graphics/icons/120shells/1-coalshells.png",
 			icon_size = 32,
 			----flags = {"goes-to-main-inventory"},
 			ammo_category = "HeavyTank-cannon-shell",
@@ -184,7 +184,7 @@ data:extend(
 		{
 			type = "ammo",
 			name = "HeavyTank-cluster-shell",
-			icon = "__HeavyTank__/graphics/icons/120shells/4-clustershells.png",
+			icon = "__WipMod_HeavyTank__/graphics/icons/120shells/4-clustershells.png",
 			icon_size = 32,
 			----flags = {"goes-to-main-inventory"},
 			ammo_category = "HeavyTank-cannon-shell",
@@ -220,7 +220,7 @@ data:extend(
 		{
 			type = "ammo",
 			name = "HeavyTank-basic-cannon-shell",
-			icon = "__HeavyTank__/graphics/icons/120shells/2-normalshells.png",
+			icon = "__WipMod_HeavyTank__/graphics/icons/120shells/2-normalshells.png",
 			icon_size = 32,
 			----flags = {"goes-to-main-inventory"},
 			ammo_category = "HeavyTank-cannon-shell",
@@ -258,7 +258,7 @@ data:extend(
 		{
 			type = "ammo",
 			name = "HeavyTank-explosive-cannon-shell",
-			icon = "__HeavyTank__/graphics/icons/120shells/3-explosiveshells.png",
+			icon = "__WipMod_HeavyTank__/graphics/icons/120shells/3-explosiveshells.png",
 			icon_size = 32,
 			----flags = {"goes-to-main-inventory"},
 			ammo_category = "HeavyTank-cannon-shell",
@@ -294,7 +294,7 @@ data:extend(
 		{
 			type = "ammo",
 			name = "HeavyTank-piercing-cannon-shell",
-			icon = "__HeavyTank__/graphics/icons/120shells/5-piercingshells.png",
+			icon = "__WipMod_HeavyTank__/graphics/icons/120shells/5-piercingshells.png",
 			icon_size = 32,
 			----flags = {"goes-to-main-inventory"},
 			ammo_category = "HeavyTank-cannon-shell",
@@ -330,7 +330,7 @@ data:extend(
 		{
 			type = "ammo",
 			name = "HeavyTank-uranium-cannon-shell",
-			icon = "__HeavyTank__/graphics/icons/120shells/8-uraniumshells.png",
+			icon = "__WipMod_HeavyTank__/graphics/icons/120shells/8-uraniumshells.png",
 			icon_size = 32,
 			----flags = {"goes-to-main-inventory"},
 			ammo_category = "HeavyTank-cannon-shell",
@@ -365,7 +365,7 @@ data:extend(
 		{
 			type = "ammo",
 			name = "HeavyTank-atomic-cannon-shell",
-			icon = "__HeavyTank__/graphics/icons/120shells/11-atomicshells.png",
+			icon = "__WipMod_HeavyTank__/graphics/icons/120shells/11-atomicshells.png",
 			icon_size = 32,
 			----flags = {"goes-to-main-inventory"},
 			ammo_category = "HeavyTank-cannon-shell",
@@ -408,7 +408,7 @@ data:extend(
 		{
 			type = "ammo",
 			name = "HeavyTank-crude-autocannon-shell",
-			icon = "__HeavyTank__/graphics/icons/25mm-crude-autocannon-mag.png",
+			icon = "__WipMod_HeavyTank__/graphics/icons/25mm-crude-autocannon-mag.png",
 			icon_size = 32,
 			----flags = {"goes-to-main-inventory"},
 			ammo_category = "HeavyTank-cannon-shell",
@@ -442,7 +442,7 @@ data:extend(
 		{
 			type = "ammo",
 			name = "HeavyTank-autocannon-shell",
-			icon = "__HeavyTank__/graphics/icons/25mm-autocannon-mag.png",
+			icon = "__WipMod_HeavyTank__/graphics/icons/25mm-autocannon-mag.png",
 			icon_size = 32,
 			----flags = {"goes-to-main-inventory"},
 			ammo_category = "HeavyTank-cannon-shell",
@@ -475,7 +475,7 @@ data:extend(
 		{
 			type = "ammo",
 			name = "HeavyTank-fire-autocannon-shell",
-			icon = "__HeavyTank__/graphics/icons/25mm-autocannon-mag-fire.png",
+			icon = "__WipMod_HeavyTank__/graphics/icons/25mm-autocannon-mag-fire.png",
 			icon_size = 32,
 			----flags = {"goes-to-main-inventory"},
 			ammo_category = "HeavyTank-cannon-shell",
@@ -507,7 +507,7 @@ data:extend(
 		{
 			type = "ammo",
 			name = "HeavyTank-acid-autocannon-shell",
-			icon = "__HeavyTank__/graphics/icons/25mm-autocannon-mag-acid.png",
+			icon = "__WipMod_HeavyTank__/graphics/icons/25mm-autocannon-mag-acid.png",
 			icon_size = 32,
 			----flags = {"goes-to-main-inventory"},
 			ammo_category = "HeavyTank-cannon-shell",
@@ -544,7 +544,7 @@ data:extend(
 		{
 			type = "ammo",
 			name = "HeavyTank-multi-rocket",
-			icon = "__HeavyTank__/graphics/icons/hexplosive-rocket.png",
+			icon = "__WipMod_HeavyTank__/graphics/icons/hexplosive-rocket.png",
 			icon_size = 32,
 			----flags = {"goes-to-main-inventory"},
 			ammo_category = "rocket",
@@ -575,7 +575,7 @@ data:extend(
 		{
 			type = "ammo",
 			name = "HeavyTank-multi-acid-rocket",
-			icon = "__HeavyTank__/graphics/icons/acid-rocket.png",
+			icon = "__WipMod_HeavyTank__/graphics/icons/acid-rocket.png",
 			icon_size = 32,
 			----flags = {"goes-to-main-inventory"},
 			ammo_category = "rocket",
@@ -605,7 +605,7 @@ data:extend(
 		{
 			type = "ammo",
 			name = "HeavyTank-multi-napalm-rocket",
-			icon = "__HeavyTank__/graphics/icons/napalm-rocket.png",
+			icon = "__WipMod_HeavyTank__/graphics/icons/napalm-rocket.png",
 			icon_size = 32,
 			----flags = {"goes-to-main-inventory"},
 			ammo_category = "rocket",
@@ -635,7 +635,7 @@ data:extend(
 		{
 			type = "ammo",
 			name = "HeavyTank-multi-storm-rocket",
-			icon = "__HeavyTank__/graphics/icons/storm-rocket.png",
+			icon = "__WipMod_HeavyTank__/graphics/icons/storm-rocket.png",
 			icon_size = 32,
 			--flags = {"goes-to-quickbar"},
 			ammo_category = "rocket",
@@ -665,7 +665,7 @@ data:extend(
 		{
 			type = "ammo",
 			name = "HeavyTank-uranium-rocket",
-			icon = "__HeavyTank__/graphics/icons/ht-uranium-rocket-icon.png",
+			icon = "__WipMod_HeavyTank__/graphics/icons/ht-uranium-rocket-icon.png",
 			icon_size = 32,
 			----flags = {"goes-to-main-inventory"},
 			ammo_category = "rocket",
@@ -799,7 +799,7 @@ data:extend(
 		{
 			type = "item",
 			name = "heavy-land-mine",
-			icon = "__HeavyTank__/graphics/icons/heavy_mine_ico.png",
+			icon = "__WipMod_HeavyTank__/graphics/icons/heavy_mine_ico.png",
 			icon_size = 32,
 			--flags = {"goes-to-quickbar"},
 			damage_radius = 8,
@@ -813,7 +813,7 @@ data:extend(
 		{
 			type = "land-mine",
 			name = "heavy-land-mine",
-			icon = "__HeavyTank__/graphics/icons/heavy_mine_ico.png",
+			icon = "__WipMod_HeavyTank__/graphics/icons/heavy_mine_ico.png",
 			icon_size = 32,
 			flags =
 			{
@@ -832,14 +832,14 @@ data:extend(
 			dying_explosion = "explosion-hit",
 			picture_safe =
 			{
-				filename = "__HeavyTank__/graphics/icons/heavy_mine.png",
+				filename = "__WipMod_HeavyTank__/graphics/icons/heavy_mine.png",
 				priority = "medium",
 				width = 48,
 				height = 48
 			},
 			picture_set =
 			{
-				filename = "__HeavyTank__/graphics/icons/heavy_mine_set.png",
+				filename = "__WipMod_HeavyTank__/graphics/icons/heavy_mine_set.png",
 				priority = "medium",
 				width = 48,
 				height = 48
@@ -906,7 +906,7 @@ data:extend(
 			animations =
 			{
 				{
-					filename = "__base__/graphics/entity/artillery-cannon-muzzle-flash/hr-muzzle-flash.png",
+					filename = "__base__/graphics/entity/artillery-cannon-muzzle-flash/muzzle-flash.png",
 					line_length = 7,
 					width = 276,
 					height = 382,
@@ -933,7 +933,7 @@ data:extend(
 			animations =
 			{
 				{
-					filename = "__base__/graphics/entity/artillery-cannon-muzzle-flash/hr-muzzle-flash.png",
+					filename = "__base__/graphics/entity/artillery-cannon-muzzle-flash/muzzle-flash.png",
 					line_length = 7,
 					width = 276,
 					height = 382,

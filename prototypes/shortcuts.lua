@@ -9,7 +9,7 @@ data:extend
     -- style = "orange",
     icon =
     {
-      filename = "__HeavyTank__/graphics/icons/gunpod-reload-x32.png",
+      filename = "__WipMod_HeavyTank__/graphics/icons/gunpod-reload-x32.png",
       priority = "extra-high-no-scale",
       size = 32,
       scale = 1,
@@ -17,7 +17,7 @@ data:extend
     },
     small_icon =
     {
-      filename = "__HeavyTank__/graphics/icons/gunpod-reload-x24.png",
+      filename = "__WipMod_HeavyTank__/graphics/icons/gunpod-reload-x24.png",
       priority = "extra-high-no-scale",
       size = 24,
       scale = 1,
@@ -33,7 +33,7 @@ data:extend
     -- style = "orange",
     icon =
     {
-      filename = "__HeavyTank__/graphics/icons/gunpod-unload-x32.png",
+      filename = "__WipMod_HeavyTank__/graphics/icons/gunpod-unload-x32.png",
       priority = "extra-high-no-scale",
       size = 32,
       scale = 1,
@@ -41,7 +41,7 @@ data:extend
     },
     small_icon =
     {
-      filename = "__HeavyTank__/graphics/icons/gunpod-unload-x24.png",
+      filename = "__WipMod_HeavyTank__/graphics/icons/gunpod-unload-x24.png",
       priority = "extra-high-no-scale",
       size = 24,
       scale = 1,

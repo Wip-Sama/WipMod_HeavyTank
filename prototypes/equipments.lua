@@ -6,7 +6,7 @@ data:extend({
   {
     type = "item",
     name = "upgraded-reactor",
-    icon = "__HeavyTank__/graphics/equipments/upgraded_reactor.png",
+    icon = "__WipMod_HeavyTank__/graphics/equipments/upgraded_reactor.png",
     icon_size = 32,
     placed_as_equipment_result = "upgraded-reactor",
     ----flags = { "goes-to-main-inventory" },
@@ -40,7 +40,7 @@ data:extend({
     name = "upgraded-reactor",
     sprite =
     {
-      filename = "__HeavyTank__/graphics/equipments/reactor2.png",
+      filename = "__WipMod_HeavyTank__/graphics/equipments/reactor2.png",
       width = 320,
       height = 320,
       priority = "medium"
@@ -64,7 +64,7 @@ data:extend({
   {
     type = "item",
     name = "secundary-reactor",
-    icon = "__HeavyTank__/graphics/equipments/secondary_reactor.png",
+    icon = "__WipMod_HeavyTank__/graphics/equipments/secondary_reactor.png",
     icon_size = 32,
     placed_as_equipment_result = "secundary-reactor",
     ----flags = { "goes-to-main-inventory" },
@@ -98,7 +98,7 @@ data:extend({
     name = "secundary-reactor",
     sprite =
     {
-      filename = "__HeavyTank__/graphics/equipments/reactor.png",
+      filename = "__WipMod_HeavyTank__/graphics/equipments/reactor.png",
       width = 160,
       height = 160,
       priority = "medium"
@@ -121,7 +121,7 @@ data:extend({
   {
     type = "item",
     name = "diesel-generator",
-    icon = "__HeavyTank__/graphics/equipments/diesel_engine_generator.png",
+    icon = "__WipMod_HeavyTank__/graphics/equipments/diesel_engine_generator.png",
     icon_size = 32,
     placed_as_equipment_result = "diesel-generator",
     --flags = { "goes-to-main-inventory" },
@@ -156,7 +156,7 @@ data:extend({
     name = "diesel-generator",
     sprite =
     {
-      filename = "__HeavyTank__/graphics/equipments/diesel_engine_generator.png",
+      filename = "__WipMod_HeavyTank__/graphics/equipments/diesel_engine_generator.png",
       width = 32,
       height = 32,
       priority = "medium"
@@ -189,7 +189,7 @@ data:extend({
   {
     type = "item",
     name = "gun-turret-equipment-NR",
-    icon = "__HeavyTank__/graphics/equipments/gtex.png",
+    icon = "__WipMod_HeavyTank__/graphics/equipments/gtex.png",
     icon_size = 32,
     placed_as_equipment_result = "gun-turret-equipment-NR",
     hidden = true,
@@ -201,7 +201,7 @@ data:extend({
   {
     type = "item",
     name = "gun-turret-equipment-NR1k",
-    icon = "__HeavyTank__/graphics/equipments/gtenr-icon.png",
+    icon = "__WipMod_HeavyTank__/graphics/equipments/gtenr-icon.png",
     icon_size = 32,
     placed_as_equipment_result = "gun-turret-equipment-NR1k",
     ----flags = {"goes-to-main-inventory"},
@@ -213,7 +213,7 @@ data:extend({
   {
     type = "item",
     name = "gun-turret-equipment-PR",
-    icon = "__HeavyTank__/graphics/equipments/gtex.png",
+    icon = "__WipMod_HeavyTank__/graphics/equipments/gtex.png",
     icon_size = 32,
     placed_as_equipment_result = "gun-turret-equipment-PR",
     hidden = true,
@@ -225,7 +225,7 @@ data:extend({
   {
     type = "item",
     name = "gun-turret-equipment-PR1k",
-    icon = "__HeavyTank__/graphics/equipments/gtepr-icon.png",
+    icon = "__WipMod_HeavyTank__/graphics/equipments/gtepr-icon.png",
     icon_size = 32,
     placed_as_equipment_result = "gun-turret-equipment-PR1k",
     ----flags = {"goes-to-main-inventory"},
@@ -237,7 +237,7 @@ data:extend({
   {
     type = "item",
     name = "gun-turret-equipment-UR",
-    icon = "__HeavyTank__/graphics/equipments/gtex.png",
+    icon = "__WipMod_HeavyTank__/graphics/equipments/gtex.png",
     icon_size = 32,
     placed_as_equipment_result = "gun-turret-equipment-UR",
     hidden = true,
@@ -249,7 +249,7 @@ data:extend({
   {
     type = "item",
     name = "gun-turret-equipment-UR1k",
-    icon = "__HeavyTank__/graphics/equipments/gteur-icon.png",
+    icon = "__WipMod_HeavyTank__/graphics/equipments/gteur-icon.png",
     icon_size = 32,
     placed_as_equipment_result = "gun-turret-equipment-UR1k",
     ----flags = {"goes-to-main-inventory"},
@@ -261,7 +261,7 @@ data:extend({
   {
     type = "recipe",
     name = "gun-turret-equipment-NRx",
-    icon = "__HeavyTank__/graphics/equipments/gtex.png",
+    icon = "__WipMod_HeavyTank__/graphics/equipments/gtex.png",
     icon_size = 32,
     ingredients =
     {
@@ -299,7 +299,7 @@ data:extend({
   {
     type = "recipe",
     name = "gun-turret-equipment-PRx",
-    icon = "__HeavyTank__/graphics/equipments/gtex.png",
+    icon = "__WipMod_HeavyTank__/graphics/equipments/gtex.png",
     icon_size = 32,
     ingredients =
     {
@@ -337,7 +337,7 @@ data:extend({
   {
     type = "recipe",
     name = "gun-turret-equipment-URx",
-    icon = "__HeavyTank__/graphics/equipments/gtex.png",
+    icon = "__WipMod_HeavyTank__/graphics/equipments/gtex.png",
     icon_size = 32,
     ingredients =
     {
@@ -377,7 +377,7 @@ data:extend({
     name = "gun-turret-equipment-NR",
     sprite =
     {
-      filename = "__HeavyTank__/graphics/equipments/gtenr.png",
+      filename = "__WipMod_HeavyTank__/graphics/equipments/gtenr.png",
       width = 128,
       height = 128,
       priority = "medium"
@@ -450,7 +450,7 @@ data:extend({
     name = "gun-turret-equipment-PR",
     sprite =
     {
-      filename = "__HeavyTank__/graphics/equipments/gtepr.png",
+      filename = "__WipMod_HeavyTank__/graphics/equipments/gtepr.png",
       width = 128,
       height = 128,
       priority = "medium"
@@ -523,7 +523,7 @@ data:extend({
     name = "gun-turret-equipment-UR",
     sprite =
     {
-      filename = "__HeavyTank__/graphics/equipments/gteur.png",
+      filename = "__WipMod_HeavyTank__/graphics/equipments/gteur.png",
       width = 128,
       height = 128,
       priority = "medium"
@@ -596,7 +596,7 @@ data:extend({
     name = "gun-turret-equipment-NR1k",
     sprite =
     {
-      filename = "__HeavyTank__/graphics/equipments/gtenr.png",
+      filename = "__WipMod_HeavyTank__/graphics/equipments/gtenr.png",
       width = 128,
       height = 128,
       priority = "medium"
@@ -670,7 +670,7 @@ data:extend({
     name = "gun-turret-equipment-PR1k",
     sprite =
     {
-      filename = "__HeavyTank__/graphics/equipments/gtepr.png",
+      filename = "__WipMod_HeavyTank__/graphics/equipments/gtepr.png",
       width = 128,
       height = 128,
       priority = "medium"
@@ -744,7 +744,7 @@ data:extend({
     name = "gun-turret-equipment-UR1k",
     sprite =
     {
-      filename = "__HeavyTank__/graphics/equipments/gteur.png",
+      filename = "__WipMod_HeavyTank__/graphics/equipments/gteur.png",
       width = 128,
       height = 128,
       priority = "medium"
@@ -819,7 +819,7 @@ data:extend({
   {
     type = "item",
     name = "autocannons-equipment-normal",
-    icon = "__HeavyTank__/graphics/equipments/autocannons/autoitem.png",
+    icon = "__WipMod_HeavyTank__/graphics/equipments/autocannons/autoitem.png",
     icon_size = 32,
     placed_as_equipment_result = "autocannons-equipment-normal",
     hidden = true,
@@ -831,7 +831,7 @@ data:extend({
   {
     type = "item",
     name = "autocannons-equipment-normal1k",
-    icon = "__HeavyTank__/graphics/equipments/autocannons/1-autonormal.png",
+    icon = "__WipMod_HeavyTank__/graphics/equipments/autocannons/1-autonormal.png",
     icon_size = 32,
     placed_as_equipment_result = "autocannons-equipment-normal1k",
     ----flags = {"goes-to-main-inventory"},
@@ -843,7 +843,7 @@ data:extend({
   {
     type = "item",
     name = "autocannons-equipment-acid",
-    icon = "__HeavyTank__/graphics/equipments/autocannons/autounload.png",
+    icon = "__WipMod_HeavyTank__/graphics/equipments/autocannons/autounload.png",
     icon_size = 32,
     placed_as_equipment_result = "autocannons-equipment-acid",
     hidden = true,
@@ -855,7 +855,7 @@ data:extend({
   {
     type = "item",
     name = "autocannons-equipment-acid1k",
-    icon = "__HeavyTank__/graphics/equipments/autocannons/3-autoacid.png",
+    icon = "__WipMod_HeavyTank__/graphics/equipments/autocannons/3-autoacid.png",
     icon_size = 32,
     placed_as_equipment_result = "autocannons-equipment-acid1k",
     ----flags = {"goes-to-main-inventory"},
@@ -867,7 +867,7 @@ data:extend({
   {
     type = "item",
     name = "autocannons-equipment-fire",
-    icon = "__HeavyTank__/graphics/equipments/autocannons/autounload.png",
+    icon = "__WipMod_HeavyTank__/graphics/equipments/autocannons/autounload.png",
     icon_size = 32,
     placed_as_equipment_result = "autocannons-equipment-fire",
     hidden = true,
@@ -879,7 +879,7 @@ data:extend({
   {
     type = "item",
     name = "autocannons-equipment-fire1k",
-    icon = "__HeavyTank__/graphics/equipments/autocannons/2-autofire.png",
+    icon = "__WipMod_HeavyTank__/graphics/equipments/autocannons/2-autofire.png",
     icon_size = 32,
     placed_as_equipment_result = "autocannons-equipment-fire1k",
     ----flags = {"goes-to-main-inventory"},
@@ -899,7 +899,7 @@ data:extend({
       { name = "advanced-circuit", amount = 50,  type = "item" },
     },
     enabled = false,
-    icon = "__HeavyTank__/graphics/equipments/autocannons/autoitem.png",
+    icon = "__WipMod_HeavyTank__/graphics/equipments/autocannons/autoitem.png",
     icon_size = 32,
     subgroup = "ht_autocannons_x",
     order = "d",
@@ -919,7 +919,7 @@ data:extend({
       { name = "HeavyTank-autocannon-shell",   amount = 100, type = "item" },
     },
     enabled = false,
-    icon = "__HeavyTank__/graphics/equipments/autocannons/1-autonormal.png",
+    icon = "__WipMod_HeavyTank__/graphics/equipments/autocannons/1-autonormal.png",
     icon_size = 32,
     subgroup = "ht_autocannons",
     order = "d",
@@ -939,7 +939,7 @@ data:extend({
     },
     enabled = false,
     allow_as_intermediate = false,
-    icon = "__HeavyTank__/graphics/equipments/autocannons/autoitem.png",
+    icon = "__WipMod_HeavyTank__/graphics/equipments/autocannons/autoitem.png",
     icon_size = 32,
     subgroup = "ht_autocannons_x",
     order = "f",
@@ -959,7 +959,7 @@ data:extend({
       { name = "HeavyTank-acid-autocannon-shell", amount = 100, type = "item" },
     },
     enabled = false,
-    icon = "__HeavyTank__/graphics/equipments/autocannons/3-autoacid.png",
+    icon = "__WipMod_HeavyTank__/graphics/equipments/autocannons/3-autoacid.png",
     icon_size = 32,
     subgroup = "ht_autocannons",
     order = "f",
@@ -979,7 +979,7 @@ data:extend({
     },
     enabled = false,
     allow_as_intermediate = false,
-    icon = "__HeavyTank__/graphics/equipments/autocannons/autoitem.png",
+    icon = "__WipMod_HeavyTank__/graphics/equipments/autocannons/autoitem.png",
     icon_size = 32,
     subgroup = "ht_autocannons_x",
     order = "e",
@@ -999,7 +999,7 @@ data:extend({
       { name = "HeavyTank-fire-autocannon-shell", amount = 100, type = "item" },
     },
     enabled = false,
-    icon = "__HeavyTank__/graphics/equipments/autocannons/2-autofire.png",
+    icon = "__WipMod_HeavyTank__/graphics/equipments/autocannons/2-autofire.png",
     icon_size = 32,
     subgroup = "ht_autocannons",
     order = "e",
@@ -1015,7 +1015,7 @@ data:extend({
     name = "autocannons-equipment-normal",
     sprite =
     {
-      filename = "__HeavyTank__/graphics/equipments/autocannons/4-autonormal.png",
+      filename = "__WipMod_HeavyTank__/graphics/equipments/autocannons/4-autonormal.png",
       width = 350,
       height = 175,
       priority = "medium"
@@ -1044,7 +1044,7 @@ data:extend({
       range = 25,
       sound =
       {
-        filename = "__HeavyTank__/sound/CANLITE2.ogg",
+        filename = "__WipMod_HeavyTank__/sound/CANLITE2.ogg",
         volume = 0.7
       },
       ammo_type =
@@ -1085,7 +1085,7 @@ data:extend({
     name = "autocannons-equipment-acid",
     sprite =
     {
-      filename = "__HeavyTank__/graphics/equipments/autocannons/6-autoacid.png",
+      filename = "__WipMod_HeavyTank__/graphics/equipments/autocannons/6-autoacid.png",
       width = 350,
       height = 175,
       priority = "medium"
@@ -1114,7 +1114,7 @@ data:extend({
       range = 25,
       sound =
       {
-        filename = "__HeavyTank__/sound/CANLITE2.ogg",
+        filename = "__WipMod_HeavyTank__/sound/CANLITE2.ogg",
         volume = 0.7
       },
       ammo_type =
@@ -1155,7 +1155,7 @@ data:extend({
     name = "autocannons-equipment-fire",
     sprite =
     {
-      filename = "__HeavyTank__/graphics/equipments/autocannons/5-autofire.png",
+      filename = "__WipMod_HeavyTank__/graphics/equipments/autocannons/5-autofire.png",
       width = 350,
       height = 175,
       priority = "medium"
@@ -1184,7 +1184,7 @@ data:extend({
       range = 25,
       sound =
       {
-        filename = "__HeavyTank__/sound/CANLITE2.ogg",
+        filename = "__WipMod_HeavyTank__/sound/CANLITE2.ogg",
         volume = 0.7
       },
       ammo_type =
@@ -1225,7 +1225,7 @@ data:extend({
     name = "autocannons-equipment-normal1k",
     sprite =
     {
-      filename = "__HeavyTank__/graphics/equipments/autocannons/4-autonormal.png",
+      filename = "__WipMod_HeavyTank__/graphics/equipments/autocannons/4-autonormal.png",
       width = 350,
       height = 175,
       priority = "medium"
@@ -1254,7 +1254,7 @@ data:extend({
       range = 25,
       sound =
       {
-        filename = "__HeavyTank__/sound/CANLITE2.ogg",
+        filename = "__WipMod_HeavyTank__/sound/CANLITE2.ogg",
         volume = 0.7
       },
       ammo_type =
@@ -1295,7 +1295,7 @@ data:extend({
     name = "autocannons-equipment-acid1k",
     sprite =
     {
-      filename = "__HeavyTank__/graphics/equipments/autocannons/6-autoacid.png",
+      filename = "__WipMod_HeavyTank__/graphics/equipments/autocannons/6-autoacid.png",
       width = 350,
       height = 175,
       priority = "medium"
@@ -1324,7 +1324,7 @@ data:extend({
       range = 25,
       sound =
       {
-        filename = "__HeavyTank__/sound/CANLITE2.ogg",
+        filename = "__WipMod_HeavyTank__/sound/CANLITE2.ogg",
         volume = 0.7
       },
       ammo_type =
@@ -1365,7 +1365,7 @@ data:extend({
     name = "autocannons-equipment-fire1k",
     sprite =
     {
-      filename = "__HeavyTank__/graphics/equipments/autocannons/5-autofire.png",
+      filename = "__WipMod_HeavyTank__/graphics/equipments/autocannons/5-autofire.png",
       width = 350,
       height = 175,
       priority = "medium"
@@ -1394,7 +1394,7 @@ data:extend({
       range = 25,
       sound =
       {
-        filename = "__HeavyTank__/sound/CANLITE2.ogg",
+        filename = "__WipMod_HeavyTank__/sound/CANLITE2.ogg",
         volume = 0.7
       },
       ammo_type =
@@ -1435,7 +1435,7 @@ data:extend({
   {
     type = "item",
     name = "heavy-duty-battery-mk1",
-    icon = "__HeavyTank__/graphics/equipments/hdt-1-icon.png",
+    icon = "__WipMod_HeavyTank__/graphics/equipments/hdt-1-icon.png",
     icon_size = 32,
     placed_as_equipment_result = "heavy-duty-battery-mk1",
     ----flags = {"goes-to-main-inventory"},
@@ -1447,7 +1447,7 @@ data:extend({
   {
     type = "item",
     name = "heavy-duty-battery-mk1-pack",
-    icon = "__HeavyTank__/graphics/equipments/hdt-1p-icon.png",
+    icon = "__WipMod_HeavyTank__/graphics/equipments/hdt-1p-icon.png",
     icon_size = 32,
     placed_as_equipment_result = "heavy-duty-battery-mk1-pack",
     ----flags = {"goes-to-main-inventory"},
@@ -1459,7 +1459,7 @@ data:extend({
   {
     type = "item",
     name = "heavy-duty-battery-mk2",
-    icon = "__HeavyTank__/graphics/equipments/hdt-2-icon.png",
+    icon = "__WipMod_HeavyTank__/graphics/equipments/hdt-2-icon.png",
     icon_size = 32,
     placed_as_equipment_result = "heavy-duty-battery-mk2",
     ----flags = {"goes-to-main-inventory"},
@@ -1471,7 +1471,7 @@ data:extend({
   {
     type = "item",
     name = "heavy-duty-battery-mk2-pack",
-    icon = "__HeavyTank__/graphics/equipments/hdt-2p-icon.png",
+    icon = "__WipMod_HeavyTank__/graphics/equipments/hdt-2p-icon.png",
     icon_size = 32,
     placed_as_equipment_result = "heavy-duty-battery-mk2-pack",
     ----flags = {"goes-to-main-inventory"},
@@ -1483,7 +1483,7 @@ data:extend({
   {
     type = "item",
     name = "heavy-duty-battery-mk3",
-    icon = "__HeavyTank__/graphics/equipments/hdt-3-icon.png",
+    icon = "__WipMod_HeavyTank__/graphics/equipments/hdt-3-icon.png",
     icon_size = 32,
     placed_as_equipment_result = "heavy-duty-battery-mk3",
     ----flags = {"goes-to-main-inventory"},
@@ -1495,7 +1495,7 @@ data:extend({
   {
     type = "item",
     name = "heavy-duty-battery-mk3-pack",
-    icon = "__HeavyTank__/graphics/equipments/hdt-3p-icon.png",
+    icon = "__WipMod_HeavyTank__/graphics/equipments/hdt-3p-icon.png",
     icon_size = 32,
     placed_as_equipment_result = "heavy-duty-battery-mk3-pack",
     ----flags = {"goes-to-main-inventory"},
@@ -1507,7 +1507,7 @@ data:extend({
   {
     type = "item",
     name = "heavy-duty-battery-mk4",
-    icon = "__HeavyTank__/graphics/equipments/hdt-4-icon.png",
+    icon = "__WipMod_HeavyTank__/graphics/equipments/hdt-4-icon.png",
     icon_size = 32,
     placed_as_equipment_result = "heavy-duty-battery-mk4",
     ----flags = {"goes-to-main-inventory"},
@@ -1519,7 +1519,7 @@ data:extend({
   {
     type = "item",
     name = "heavy-duty-battery-mk4-pack",
-    icon = "__HeavyTank__/graphics/equipments/hdt-4p-icon.png",
+    icon = "__WipMod_HeavyTank__/graphics/equipments/hdt-4p-icon.png",
     icon_size = 32,
     placed_as_equipment_result = "heavy-duty-battery-mk4-pack",
     ----flags = {"goes-to-main-inventory"},
@@ -1531,7 +1531,7 @@ data:extend({
   {
     type = "item",
     name = "heavy-duty-battery-mk5",
-    icon = "__HeavyTank__/graphics/equipments/hdt-5-icon.png",
+    icon = "__WipMod_HeavyTank__/graphics/equipments/hdt-5-icon.png",
     icon_size = 32,
     placed_as_equipment_result = "heavy-duty-battery-mk5",
     ----flags = {"goes-to-main-inventory"},
@@ -1543,7 +1543,7 @@ data:extend({
   {
     type = "item",
     name = "heavy-duty-battery-mk5-pack",
-    icon = "__HeavyTank__/graphics/equipments/hdt-5p-icon.png",
+    icon = "__WipMod_HeavyTank__/graphics/equipments/hdt-5p-icon.png",
     icon_size = 32,
     placed_as_equipment_result = "heavy-duty-battery-mk5-pack",
     ----flags = {"goes-to-main-inventory"},
@@ -1555,7 +1555,7 @@ data:extend({
   {
     type = "item",
     name = "heavy-duty-battery-mk6",
-    icon = "__HeavyTank__/graphics/equipments/hdt-6-icon.png",
+    icon = "__WipMod_HeavyTank__/graphics/equipments/hdt-6-icon.png",
     icon_size = 32,
     placed_as_equipment_result = "heavy-duty-battery-mk6",
     ----flags = {"goes-to-main-inventory"},
@@ -1567,7 +1567,7 @@ data:extend({
   {
     type = "item",
     name = "heavy-duty-battery-mk6-pack",
-    icon = "__HeavyTank__/graphics/equipments/hdt-6p-icon.png",
+    icon = "__WipMod_HeavyTank__/graphics/equipments/hdt-6p-icon.png",
     icon_size = 32,
     placed_as_equipment_result = "heavy-duty-battery-mk6-pack",
     ----flags = {"goes-to-main-inventory"},
@@ -1609,7 +1609,7 @@ data:extend({
   {
     type = "recipe",
     name = "heavy-duty-battery-mk1-unpack",
-    icon = "__HeavyTank__/graphics/equipments/hdt-1-icon.png",
+    icon = "__WipMod_HeavyTank__/graphics/equipments/hdt-1-icon.png",
     icon_size = 32,
     ingredients =
     {
@@ -1656,7 +1656,7 @@ data:extend({
   {
     type = "recipe",
     name = "heavy-duty-battery-mk2-unpack",
-    icon = "__HeavyTank__/graphics/equipments/hdt-2-icon.png",
+    icon = "__WipMod_HeavyTank__/graphics/equipments/hdt-2-icon.png",
     icon_size = 32,
     ingredients =
     {
@@ -1703,7 +1703,7 @@ data:extend({
   {
     type = "recipe",
     name = "heavy-duty-battery-mk3-unpack",
-    icon = "__HeavyTank__/graphics/equipments/hdt-3-icon.png",
+    icon = "__WipMod_HeavyTank__/graphics/equipments/hdt-3-icon.png",
     icon_size = 32,
     ingredients =
     {
@@ -1750,7 +1750,7 @@ data:extend({
   {
     type = "recipe",
     name = "heavy-duty-battery-mk4-unpack",
-    icon = "__HeavyTank__/graphics/equipments/hdt-4-icon.png",
+    icon = "__WipMod_HeavyTank__/graphics/equipments/hdt-4-icon.png",
     icon_size = 32,
     ingredients =
     {
@@ -1797,7 +1797,7 @@ data:extend({
   {
     type = "recipe",
     name = "heavy-duty-battery-mk5-unpack",
-    icon = "__HeavyTank__/graphics/equipments/hdt-5-icon.png",
+    icon = "__WipMod_HeavyTank__/graphics/equipments/hdt-5-icon.png",
     icon_size = 32,
     ingredients =
     {
@@ -1844,7 +1844,7 @@ data:extend({
   {
     type = "recipe",
     name = "heavy-duty-battery-mk6-unpack",
-    icon = "__HeavyTank__/graphics/equipments/hdt-6-icon.png",
+    icon = "__WipMod_HeavyTank__/graphics/equipments/hdt-6-icon.png",
     icon_size = 32,
     ingredients =
     {
@@ -1864,7 +1864,7 @@ data:extend({
     name = "heavy-duty-battery-mk1",
     sprite =
     {
-      filename = "__HeavyTank__/graphics/equipments/hdt-1.png",
+      filename = "__WipMod_HeavyTank__/graphics/equipments/hdt-1.png",
       width = 130,
       height = 300,
       priority = "medium"
@@ -1886,7 +1886,7 @@ data:extend({
     name = "heavy-duty-battery-mk1-pack",
     sprite =
     {
-      filename = "__HeavyTank__/graphics/equipments/hdt-1p.png",
+      filename = "__WipMod_HeavyTank__/graphics/equipments/hdt-1p.png",
       width = 310,
       height = 410,
       priority = "medium"
@@ -1908,7 +1908,7 @@ data:extend({
     name = "heavy-duty-battery-mk2",
     sprite =
     {
-      filename = "__HeavyTank__/graphics/equipments/hdt-2.png",
+      filename = "__WipMod_HeavyTank__/graphics/equipments/hdt-2.png",
       width = 130,
       height = 300,
       priority = "medium"
@@ -1930,7 +1930,7 @@ data:extend({
     name = "heavy-duty-battery-mk2-pack",
     sprite =
     {
-      filename = "__HeavyTank__/graphics/equipments/hdt-2p.png",
+      filename = "__WipMod_HeavyTank__/graphics/equipments/hdt-2p.png",
       width = 310,
       height = 410,
       priority = "medium"
@@ -1952,7 +1952,7 @@ data:extend({
     name = "heavy-duty-battery-mk3",
     sprite =
     {
-      filename = "__HeavyTank__/graphics/equipments/hdt-3.png",
+      filename = "__WipMod_HeavyTank__/graphics/equipments/hdt-3.png",
       width = 130,
       height = 300,
       priority = "medium"
@@ -1974,7 +1974,7 @@ data:extend({
     name = "heavy-duty-battery-mk3-pack",
     sprite =
     {
-      filename = "__HeavyTank__/graphics/equipments/hdt-3p.png",
+      filename = "__WipMod_HeavyTank__/graphics/equipments/hdt-3p.png",
       width = 310,
       height = 410,
       priority = "medium"
@@ -1996,7 +1996,7 @@ data:extend({
     name = "heavy-duty-battery-mk4",
     sprite =
     {
-      filename = "__HeavyTank__/graphics/equipments/hdt-4.png",
+      filename = "__WipMod_HeavyTank__/graphics/equipments/hdt-4.png",
       width = 130,
       height = 300,
       priority = "medium"
@@ -2018,7 +2018,7 @@ data:extend({
     name = "heavy-duty-battery-mk4-pack",
     sprite =
     {
-      filename = "__HeavyTank__/graphics/equipments/hdt-4p.png",
+      filename = "__WipMod_HeavyTank__/graphics/equipments/hdt-4p.png",
       width = 310,
       height = 410,
       priority = "medium"
@@ -2040,7 +2040,7 @@ data:extend({
     name = "heavy-duty-battery-mk5",
     sprite =
     {
-      filename = "__HeavyTank__/graphics/equipments/hdt-5.png",
+      filename = "__WipMod_HeavyTank__/graphics/equipments/hdt-5.png",
       width = 130,
       height = 300,
       priority = "medium"
@@ -2062,7 +2062,7 @@ data:extend({
     name = "heavy-duty-battery-mk5-pack",
     sprite =
     {
-      filename = "__HeavyTank__/graphics/equipments/hdt-5p.png",
+      filename = "__WipMod_HeavyTank__/graphics/equipments/hdt-5p.png",
       width = 310,
       height = 410,
       priority = "medium"
@@ -2084,7 +2084,7 @@ data:extend({
     name = "heavy-duty-battery-mk6",
     sprite =
     {
-      filename = "__HeavyTank__/graphics/equipments/hdt-6.png",
+      filename = "__WipMod_HeavyTank__/graphics/equipments/hdt-6.png",
       width = 130,
       height = 300,
       priority = "medium"
@@ -2106,7 +2106,7 @@ data:extend({
     name = "heavy-duty-battery-mk6-pack",
     sprite =
     {
-      filename = "__HeavyTank__/graphics/equipments/hdt-6p.png",
+      filename = "__WipMod_HeavyTank__/graphics/equipments/hdt-6p.png",
       width = 310,
       height = 410,
       priority = "medium"

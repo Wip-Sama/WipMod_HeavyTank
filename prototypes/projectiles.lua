@@ -29,7 +29,7 @@ data:extend({
     },
     animation =
     {
-      filename = "__HeavyTank__/graphics/entities/Projectiles/120mmCrude.png",
+      filename = "__WipMod_HeavyTank__/graphics/entities/Projectiles/120mmCrude.png",
       frame_count = 1,
       width = 200,
       height = 1000,
@@ -73,7 +73,7 @@ data:extend({
     },
     animation =
     {
-      filename = "__HeavyTank__/graphics/entities/Projectiles/120mmShells.png",
+      filename = "__WipMod_HeavyTank__/graphics/entities/Projectiles/120mmShells.png",
       frame_count = 1,
       width = 200,
       height = 1000,
@@ -114,7 +114,7 @@ data:extend({
     },
     animation =
     {
-      filename = "__HeavyTank__/graphics/entities/Projectiles/120mmShells.png",
+      filename = "__WipMod_HeavyTank__/graphics/entities/Projectiles/120mmShells.png",
       frame_count = 1,
       width = 200,
       height = 1000,
@@ -159,7 +159,7 @@ data:extend({
     },
     animation =
     {
-      filename = "__HeavyTank__/graphics/entities/Projectiles/120mmUranium.png",
+      filename = "__WipMod_HeavyTank__/graphics/entities/Projectiles/120mmUranium.png",
       frame_count = 1,
       width = 200,
       height = 1000,
@@ -252,7 +252,7 @@ data:extend({
     },
     animation =
     {
-      filename = "__HeavyTank__/graphics/entities/Projectiles/120mmExplosive.png",
+      filename = "__WipMod_HeavyTank__/graphics/entities/Projectiles/120mmExplosive.png",
       frame_count = 1,
       width = 200,
       height = 1000,
@@ -367,7 +367,7 @@ data:extend({
     },
     animation =
     {
-      filename = "__HeavyTank__/graphics/entities/Projectiles/120mmExplosive.png",
+      filename = "__WipMod_HeavyTank__/graphics/entities/Projectiles/120mmExplosive.png",
       frame_count = 1,
       width = 200,
       height = 1000,
@@ -464,7 +464,7 @@ data:extend({
     },
     animation =
     {
-      filename = "__HeavyTank__/graphics/entities/Projectiles/120mmConcussive.png",
+      filename = "__WipMod_HeavyTank__/graphics/entities/Projectiles/120mmConcussive.png",
       frame_count = 1,
       width = 200,
       height = 1000,
@@ -539,7 +539,7 @@ data:extend({
     light = {intensity = 0.5, size = 4},
     animation =
    {
-      filename = "__HeavyTank__/graphics/entities/Projectiles/120mmCluster.png",
+      filename = "__WipMod_HeavyTank__/graphics/entities/Projectiles/120mmCluster.png",
       frame_count = 1,
       width = 200,
       height = 500,
@@ -612,7 +612,7 @@ data:extend({
     light = {intensity = 0.5, size = 4},
     animation =
    {
-      filename = "__HeavyTank__/graphics/entities/Projectiles/120mmUranium.png",
+      filename = "__WipMod_HeavyTank__/graphics/entities/Projectiles/120mmUranium.png",
       frame_count = 1,
       width = 200,
       height = 500,
@@ -709,7 +709,7 @@ data:extend({
     },
     animation =
     {
-      filename = "__HeavyTank__/graphics/entities/Projectiles/120mmUranium.png",
+      filename = "__WipMod_HeavyTank__/graphics/entities/Projectiles/120mmUranium.png",
       frame_count = 1,
       width = 200,
       height = 1000,
@@ -817,7 +817,7 @@ data:extend({
     },
     animation =
     {
-      filename = "__HeavyTank__/graphics/entities/Projectiles/120mmAtomic.png",
+      filename = "__WipMod_HeavyTank__/graphics/entities/Projectiles/120mmAtomic.png",
       frame_count = 1,
       width = 200,
       height = 1000,
@@ -922,7 +922,7 @@ data:extend({
     },
     animation =
     {
-      filename = "__HeavyTank__/graphics/entities/25mmShell.png",
+      filename = "__WipMod_HeavyTank__/graphics/entities/25mmShell.png",
       frame_count = 1,
       width = 12,
       height = 125,
@@ -957,7 +957,7 @@ data:extend({
     },
     animation =
     {
-      filename = "__HeavyTank__/graphics/entities/25mmShell.png",
+      filename = "__WipMod_HeavyTank__/graphics/entities/25mmShell.png",
       frame_count = 1,
       width = 12,
       height = 125,
@@ -1000,7 +1000,7 @@ data:extend({
     },
     animation =
     {
-      filename = "__HeavyTank__/graphics/entities/25mmShell.png",
+      filename = "__WipMod_HeavyTank__/graphics/entities/25mmShell.png",
       frame_count = 1,
       width = 12,
       height = 125,
@@ -1038,7 +1038,7 @@ data:extend({
     },
     animation =
     {
-      filename = "__HeavyTank__/graphics/entities/25mmShell.png",
+      filename = "__WipMod_HeavyTank__/graphics/entities/25mmShell.png",
       frame_count = 1,
       width = 12,
       height = 125,
@@ -1144,16 +1144,16 @@ data:extend({
 	animation =
     {
      filename = "__base__/graphics/entity/rocket/rocket.png",
-     frame_count = 8,
-      line_length = 8,
-      width = 9,
-      height = 35,
+      frame_count = 1,
+      line_length = 1,
+      width = 20,
+      height = 60,
       shift = {0, 0},
       priority = "high"
     },
     shadow =
     {
-      filename = "__base__/graphics/entity/rocket/rocket-shadow.png",
+      filename = "__base__/graphics/entity/rocket/rocket-lights.png",
       frame_count = 1,
       width = 7,
       height = 24,
@@ -1187,16 +1187,16 @@ data:extend({
 	animation =
     {
      filename = "__base__/graphics/entity/rocket/rocket.png",
-     frame_count = 8,
-      line_length = 8,
-      width = 9,
-      height = 35,
+     frame_count = 1,
+     line_length = 1,
+      width = 20,
+      height = 60,
       shift = {0, 0},
       priority = "high"
     },
     shadow =
     {
-      filename = "__base__/graphics/entity/rocket/rocket-shadow.png",
+      filename = "__base__/graphics/entity/rocket/rocket-lights.png",
       frame_count = 1,
       width = 7,
       height = 24,
@@ -1241,16 +1241,16 @@ data:extend({
     animation =
     {
       filename = "__base__/graphics/entity/rocket/rocket.png",
-      frame_count = 8,
-      line_length = 8,
-      width = 9,
-      height = 35,
+      frame_count = 1,
+      line_length = 1,
+      width = 20,
+      height = 60,
       shift = {0, 0},
       priority = "high"
     },
     shadow =
     {
-      filename = "__base__/graphics/entity/rocket/rocket-shadow.png",
+      filename = "__base__/graphics/entity/rocket/rocket-lights.png",
       frame_count = 1,
       width = 7,
       height = 24,
@@ -1372,16 +1372,16 @@ data:extend({
     animation =
     {
       filename = "__base__/graphics/entity/rocket/rocket.png",
-      frame_count = 8,
-      line_length = 8,
-      width = 9,
-      height = 35,
+      frame_count = 1,
+      line_length = 1,
+      width = 20,
+      height = 60,
       shift = {0, 0},
       priority = "high"
     },
     shadow =
     {
-      filename = "__base__/graphics/entity/rocket/rocket-shadow.png",
+      filename = "__base__/graphics/entity/rocket/rocket-lights.png",
       frame_count = 1,
       width = 7,
       height = 24,
@@ -1413,16 +1413,16 @@ data:extend({
 	animation =
     {
      filename = "__base__/graphics/entity/rocket/rocket.png",
-     frame_count = 8,
-      line_length = 8,
-      width = 9,
-      height = 35,
+     frame_count = 1,
+     line_length = 1,
+      width = 20,
+      height = 60,
       shift = {0, 0},
       priority = "high"
     },
     shadow =
     {
-      filename = "__base__/graphics/entity/rocket/rocket-shadow.png",
+      filename = "__base__/graphics/entity/rocket/rocket-lights.png",
       frame_count = 1,
       width = 7,
       height = 24,
@@ -1446,7 +1446,7 @@ data:extend({
 	animations =
     {
       {
-        filename = "__HeavyTank__/graphics/entities/beam-body-1.png",
+        filename = "__WipMod_HeavyTank__/graphics/entities/beam-body-1.png",
         line_length = 1,
         width = 39,
         height = 45,
@@ -1454,7 +1454,7 @@ data:extend({
         blend_mode = beam_blend_mode,
       },
       {
-        filename = "__HeavyTank__/graphics/entities/beam-body-2.png",
+        filename = "__WipMod_HeavyTank__/graphics/entities/beam-body-2.png",
         line_length = 1,
         width = 39,
         height = 45,
@@ -1462,7 +1462,7 @@ data:extend({
         blend_mode = beam_blend_mode,
       },
       {
-        filename = "__HeavyTank__/graphics/entities/beam-body-3.png",
+        filename = "__WipMod_HeavyTank__/graphics/entities/beam-body-3.png",
         line_length = 1,
         width = 39,
         height = 45,
@@ -1470,7 +1470,7 @@ data:extend({
         blend_mode = beam_blend_mode,
       },
       {
-        filename = "__HeavyTank__/graphics/entities/beam-body-4.png",
+        filename = "__WipMod_HeavyTank__/graphics/entities/beam-body-4.png",
         line_length = 1,
         width = 39,
         height = 45,
@@ -1478,7 +1478,7 @@ data:extend({
         blend_mode = beam_blend_mode,
       },
       {
-        filename = "__HeavyTank__/graphics/entities/beam-body-5.png",
+        filename = "__WipMod_HeavyTank__/graphics/entities/beam-body-5.png",
         line_length = 1,
         width = 39,
         height = 45,
@@ -1486,7 +1486,7 @@ data:extend({
         blend_mode = beam_blend_mode,
       },
       {
-        filename = "__HeavyTank__/graphics/entities/beam-body-6.png",
+        filename = "__WipMod_HeavyTank__/graphics/entities/beam-body-6.png",
         line_length = 1,
         width = 39,
         height = 45,

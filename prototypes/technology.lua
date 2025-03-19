@@ -7,7 +7,7 @@ data:extend({
 	{
 		type = "technology",
 		name = "HeavyTank-energy-weapons-upgrade-1",
-		icon = "__HeavyTank__/graphics/equipments/laser-upgrade.png",
+		icon = "__WipMod_HeavyTank__/graphics/equipments/laser-upgrade.png",
 		icon_size = 128,
 		prerequisites = { "MediumTank" },
 		upgrade = true,
@@ -34,7 +34,7 @@ data:extend({
 	{
 		type = "technology",
 		name = "HeavyTank-energy-weapons-upgrade-11",
-		icon = "__HeavyTank__/graphics/equipments/laser-upgrade.png",
+		icon = "__WipMod_HeavyTank__/graphics/equipments/laser-upgrade.png",
 		icon_size = 128,
 		prerequisites = { "HeavyTank", "HeavyTank-energy-weapons-upgrade-1" },
 		upgrade = true,
@@ -61,7 +61,7 @@ data:extend({
 	{
 		type = "technology",
 		name = "HeavyTank-energy-weapons-upgrade-21",
-		icon = "__HeavyTank__/graphics/equipments/laser-upgrade.png",
+		icon = "__WipMod_HeavyTank__/graphics/equipments/laser-upgrade.png",
 		icon_size = 128,
 		prerequisites = { "ExperimentalTank", "HeavyTank-energy-weapons-upgrade-11" },
 		upgrade = true,
@@ -88,7 +88,7 @@ data:extend({
 	{
 		type = "technology",
 		name = "HeavyTank-Cannon-Reload-Speed-1",
-		icon = "__HeavyTank__/graphics/icons/heavyspeed.png",
+		icon = "__WipMod_HeavyTank__/graphics/icons/heavyspeed.png",
 		icon_size = 128,
 		prerequisites = { "ScrapTank" },
 		upgrade = true,
@@ -112,7 +112,7 @@ data:extend({
 	{
 		type = "technology",
 		name = "HeavyTank-Cannon-Reload-Speed-6",
-		icon = "__HeavyTank__/graphics/icons/heavyspeed.png",
+		icon = "__WipMod_HeavyTank__/graphics/icons/heavyspeed.png",
 		icon_size = 128,
 		prerequisites = { "MediumTank", "HeavyTank-Cannon-Reload-Speed-1" },
 		upgrade = true,
@@ -138,7 +138,7 @@ data:extend({
 	{
 		type = "technology",
 		name = "HeavyTank-Cannon-Reload-Speed-11",
-		icon = "__HeavyTank__/graphics/icons/heavyspeed.png",
+		icon = "__WipMod_HeavyTank__/graphics/icons/heavyspeed.png",
 		icon_size = 128,
 		prerequisites = { "HeavyTank", "HeavyTank-Cannon-Reload-Speed-6" },
 		upgrade = true,
@@ -166,7 +166,7 @@ data:extend({
 	{
 		type = "technology",
 		name = "HeavyTank-Cannon-Damage-Boost-1",
-		icon = "__HeavyTank__/graphics/icons/heavydamage.png",
+		icon = "__WipMod_HeavyTank__/graphics/icons/heavydamage.png",
 		upgrade = true,
 		icon_size = 128,
 		prerequisites = { "ScrapTank" },
@@ -193,7 +193,7 @@ data:extend({
 	{
 		type = "technology",
 		name = "HeavyTank-Cannon-Damage-Boost-11",
-		icon = "__HeavyTank__/graphics/icons/heavydamage.png",
+		icon = "__WipMod_HeavyTank__/graphics/icons/heavydamage.png",
 		icon_size = 128,
 		prerequisites = { "MediumTank", "HeavyTank-Cannon-Damage-Boost-1" },
 		upgrade = true,
@@ -220,7 +220,7 @@ data:extend({
 	{
 		type = "technology",
 		name = "HeavyTank-Cannon-Damage-Boost-21",
-		icon = "__HeavyTank__/graphics/icons/heavydamage.png",
+		icon = "__WipMod_HeavyTank__/graphics/icons/heavydamage.png",
 		icon_size = 128,
 		prerequisites = { "HeavyTank", "HeavyTank-Cannon-Damage-Boost-11" },
 		upgrade = true,
@@ -253,7 +253,7 @@ data:extend({
 	{
 		type = "technology",
 		name = "ScrapTank",
-		icon = "__HeavyTank__/graphics/icons/scrapicon.png",
+		icon = "__WipMod_HeavyTank__/graphics/icons/scrapicon.png",
 		icon_size = 128,
 		prerequisites = { "military-2", "engine", "logistics" },
 		unit = {
@@ -283,7 +283,7 @@ data:extend({
 	{
 		type = "technology",
 		name = "MediumTank",
-		icon = "__HeavyTank__/graphics/icons/mediumicon.png",
+		icon = "__WipMod_HeavyTank__/graphics/icons/mediumicon.png",
 		icon_size = 128,
 		prerequisites = { "ScrapTank", "advanced-circuit", "electric-engine", "logistics-2", "rocketry", "fluid-handling", "gun-turret" },
 		unit = {
@@ -321,7 +321,7 @@ data:extend({
 	{
 		type = "technology",
 		name = "HeavyTank",
-		icon = "__HeavyTank__/graphics/icons/heavyicon.png",
+		icon = "__WipMod_HeavyTank__/graphics/icons/heavyicon.png",
 		icon_size = 128,
 		prerequisites = { "MediumTank", "speed-module-2", "productivity-module-2", "processing-unit", "robotics", "nuclear-power" },
 		unit = {
@@ -368,7 +368,7 @@ data:extend({
 	{
 		type = "technology",
 		name = "ExperimentalTank",
-		icon = "__HeavyTank__/graphics/icons/Experimentalicon.png",
+		icon = "__WipMod_HeavyTank__/graphics/icons/Experimentalicon.png",
 		icon_size = 128,
 		prerequisites = { "HeavyTank", "speed-module-3", "productivity-module-3", "space-science-pack", "dark-armor", },
 		unit = {
@@ -404,7 +404,7 @@ data:extend({
 	{
 		type = "technology",
 		name = "wood-armor",
-		icon = "__HeavyTank__/graphics/equipments/shield/scrap_armor_equipment.png",
+		icon = "__WipMod_HeavyTank__/graphics/equipments/shield/scrap_armor_equipment.png",
 		icon_size = 64,
 		prerequisites = { "ScrapTank" },
 		unit = {
@@ -428,7 +428,7 @@ data:extend({
 	{
 		type = "technology",
 		name = "steel-armor",
-		icon = "__HeavyTank__/graphics/equipments/shield/steel_armor_equipment.png",
+		icon = "__WipMod_HeavyTank__/graphics/equipments/shield/steel_armor_equipment.png",
 		icon_size = 64,
 		prerequisites = { "wood-armor" },
 		unit = {
@@ -452,7 +452,7 @@ data:extend({
 	{
 		type = "technology",
 		name = "dark-armor",
-		icon = "__HeavyTank__/graphics/equipments/shield/dark_armor_equipment.png",
+		icon = "__WipMod_HeavyTank__/graphics/equipments/shield/dark_armor_equipment.png",
 		icon_size = 64,
 		prerequisites = { "steel-armor" },
 		unit = {
@@ -476,7 +476,7 @@ data:extend({
 	{
 		type = "technology",
 		name = "uranium-armor",
-		icon = "__HeavyTank__/graphics/equipments/shield/uranium_armor_equipment.png",
+		icon = "__WipMod_HeavyTank__/graphics/equipments/shield/uranium_armor_equipment.png",
 		icon_size = 64,
 		prerequisites = { "dark-armor" },
 		unit = {
@@ -500,7 +500,7 @@ data:extend({
 	{
 		type = "technology",
 		name = "dark-nano-armor",
-		icon = "__HeavyTank__/graphics/equipments/shield/dark_nano_armor_equipment.png",
+		icon = "__WipMod_HeavyTank__/graphics/equipments/shield/dark_nano_armor_equipment.png",
 		icon_size = 64,
 		prerequisites = { "dark-armor" },
 		unit = {
@@ -523,7 +523,7 @@ data:extend({
 	{
 		type = "technology",
 		name = "uranium-nano-armor",
-		icon = "__HeavyTank__/graphics/equipments/shield/uranium_nano_armor_equipment.png",
+		icon = "__WipMod_HeavyTank__/graphics/equipments/shield/uranium_nano_armor_equipment.png",
 		icon_size = 64,
 		prerequisites = { "uranium-armor" },
 		unit = {
@@ -546,7 +546,7 @@ data:extend({
 	{
 		type = "technology",
 		name = "uranium-nano-armor-multilayer",
-		icon = "__HeavyTank__/graphics/equipments/shield/uranium_nano_armor_equipment.png",
+		icon = "__WipMod_HeavyTank__/graphics/equipments/shield/uranium_nano_armor_equipment.png",
 		icon_size = 64,
 		prerequisites = { "uranium-nano-armor", "space-science-pack" },
 		unit = {
@@ -574,7 +574,7 @@ data:extend({
 	{
 		type = "technology",
 		name = "mounted-turrets",
-		icon = "__HeavyTank__/graphics/equipments/turret.png",
+		icon = "__WipMod_HeavyTank__/graphics/equipments/turret.png",
 		icon_size = 128,
 		prerequisites = { "gun-turret", "ScrapTank" },
 		unit = {
@@ -603,7 +603,7 @@ data:extend({
 	{
 		type = "technology",
 		name = "mounted-autocannons",
-		icon = "__HeavyTank__/graphics/equipments/autocannons.png",
+		icon = "__WipMod_HeavyTank__/graphics/equipments/autocannons.png",
 		icon_size = 128,
 		prerequisites = { "mounted-turrets", "MediumTank" },
 		unit = {
@@ -632,7 +632,7 @@ data:extend({
 	{
 		type = "technology",
 		name = "laser-gatling-gun-mk1",
-		icon = "__HeavyTank__/graphics/equipments/laser1.png",
+		icon = "__WipMod_HeavyTank__/graphics/equipments/laser1.png",
 		icon_size = 128,
 		prerequisites = { "MediumTank" },
 		unit = {
@@ -656,7 +656,7 @@ data:extend({
 	{
 		type = "technology",
 		name = "laser-gatling-gun-mk2",
-		icon = "__HeavyTank__/graphics/equipments/laser2.png",
+		icon = "__WipMod_HeavyTank__/graphics/equipments/laser2.png",
 		icon_size = 128,
 		prerequisites = { "laser-gatling-gun-mk1" },
 		unit = {
@@ -680,7 +680,7 @@ data:extend({
 	{
 		type = "technology",
 		name = "laser-gatling-gun-mk3",
-		icon = "__HeavyTank__/graphics/equipments/laser3.png",
+		icon = "__WipMod_HeavyTank__/graphics/equipments/laser3.png",
 		icon_size = 128,
 		prerequisites = { "laser-gatling-gun-mk2", "HeavyTank" },
 		unit = {
@@ -704,7 +704,7 @@ data:extend({
 	{
 		type = "technology",
 		name = "laser-gatling-gun-mk4",
-		icon = "__HeavyTank__/graphics/equipments/laser4.png",
+		icon = "__WipMod_HeavyTank__/graphics/equipments/laser4.png",
 		icon_size = 128,
 		prerequisites = { "laser-gatling-gun-mk3", "ExperimentalTank" },
 		unit = {
@@ -730,7 +730,7 @@ data:extend({
 	{
 		type = "technology",
 		name = "ht-plasma-mk1",
-		icon = "__HeavyTank__/graphics/equipments/plasma/mk1.png",
+		icon = "__WipMod_HeavyTank__/graphics/equipments/plasma/mk1.png",
 		icon_size = 128,
 		prerequisites = { "MediumTank" },
 		unit = {
@@ -754,7 +754,7 @@ data:extend({
 	{
 		type = "technology",
 		name = "ht-plasma-mk2",
-		icon = "__HeavyTank__/graphics/equipments/plasma/mk2.png",
+		icon = "__WipMod_HeavyTank__/graphics/equipments/plasma/mk2.png",
 		icon_size = 128,
 		prerequisites = { "ht-plasma-mk1" },
 		unit = {
@@ -778,7 +778,7 @@ data:extend({
 	{
 		type = "technology",
 		name = "ht-plasma-mk3",
-		icon = "__HeavyTank__/graphics/equipments/plasma/mk3.png",
+		icon = "__WipMod_HeavyTank__/graphics/equipments/plasma/mk3.png",
 		icon_size = 128,
 		prerequisites = { "ht-plasma-mk2", "HeavyTank" },
 		unit = {
@@ -802,7 +802,7 @@ data:extend({
 	{
 		type = "technology",
 		name = "ht-plasma-mk4",
-		icon = "__HeavyTank__/graphics/equipments/plasma/mk4.png",
+		icon = "__WipMod_HeavyTank__/graphics/equipments/plasma/mk4.png",
 		icon_size = 128,
 		prerequisites = { "ht-plasma-mk3", "ExperimentalTank" },
 		unit = {
@@ -828,7 +828,7 @@ data:extend({
 	{
 		type = "technology",
 		name = "heavy-duty-battery-mk1",
-		icon = "__HeavyTank__/graphics/equipments/hdt-1p.png",
+		icon = "__WipMod_HeavyTank__/graphics/equipments/hdt-1p.png",
 		icon_size = 310,
 		prerequisites = { "battery-mk2-equipment", "efficiency-module" },
 		unit = {
@@ -854,7 +854,7 @@ data:extend({
 	{
 		type = "technology",
 		name = "heavy-duty-battery-mk2",
-		icon = "__HeavyTank__/graphics/equipments/hdt-2p.png",
+		icon = "__WipMod_HeavyTank__/graphics/equipments/hdt-2p.png",
 		icon_size = 310,
 		prerequisites = { "heavy-duty-battery-mk1" },
 		unit = {
@@ -880,7 +880,7 @@ data:extend({
 	{
 		type = "technology",
 		name = "heavy-duty-battery-mk3",
-		icon = "__HeavyTank__/graphics/equipments/hdt-3p.png",
+		icon = "__WipMod_HeavyTank__/graphics/equipments/hdt-3p.png",
 		icon_size = 310,
 		prerequisites = { "heavy-duty-battery-mk2", "efficiency-module-2" },
 		unit = {
@@ -906,7 +906,7 @@ data:extend({
 	{
 		type = "technology",
 		name = "heavy-duty-battery-mk4",
-		icon = "__HeavyTank__/graphics/equipments/hdt-4p.png",
+		icon = "__WipMod_HeavyTank__/graphics/equipments/hdt-4p.png",
 		icon_size = 310,
 		prerequisites = { "heavy-duty-battery-mk3" },
 		unit = {
@@ -932,7 +932,7 @@ data:extend({
 	{
 		type = "technology",
 		name = "heavy-duty-battery-mk5",
-		icon = "__HeavyTank__/graphics/equipments/hdt-5p.png",
+		icon = "__WipMod_HeavyTank__/graphics/equipments/hdt-5p.png",
 		icon_size = 310,
 		prerequisites = { "heavy-duty-battery-mk4", "efficiency-module-3" },
 		unit = {
@@ -958,7 +958,7 @@ data:extend({
 	{
 		type = "technology",
 		name = "heavy-duty-battery-mk6",
-		icon = "__HeavyTank__/graphics/equipments/hdt-6p.png",
+		icon = "__WipMod_HeavyTank__/graphics/equipments/hdt-6p.png",
 		icon_size = 310,
 		prerequisites = { "heavy-duty-battery-mk5" },
 		unit = {
@@ -983,7 +983,7 @@ data:extend({
 	{
 		type = "technology",
 		name = "ht-electron-cannon",
-		icon = "__HeavyTank__/graphics/equipments/electron-cannon-tec.png",
+		icon = "__WipMod_HeavyTank__/graphics/equipments/electron-cannon-tec.png",
 		icon_size = 128,
 		prerequisites = { "ht-plasma-mk4", "laser-gatling-gun-mk4" },
 		unit = {
@@ -1007,7 +1007,7 @@ data:extend({
 	{
 		type = "technology",
 		name = "ht-particle-accelerator",
-		icon = "__HeavyTank__/graphics/icons/antimatter.jpg",
+		icon = "__WipMod_HeavyTank__/graphics/icons/antimatter.jpg",
 		icon_size = 128,
 		prerequisites = { "ExperimentalTank" },
 		unit = {

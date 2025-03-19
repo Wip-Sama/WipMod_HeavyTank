@@ -3,7 +3,7 @@ data:extend({
     {
       type = "item",
       name = "heavy-diesel",
-      icon = "__HeavyTank__/graphics/icons/heavyfuel.png",
+      icon = "__WipMod_HeavyTank__/graphics/icons/heavyfuel.png",
       icon_size = 32,
       ----flags = {"goes-to-main-inventory"},
       fuel_category = "liquid-fuel",
@@ -18,7 +18,7 @@ data:extend({
       {
       type = "item",
       name = "light-diesel",
-      icon = "__HeavyTank__/graphics/icons/lightfuel.png",
+      icon = "__WipMod_HeavyTank__/graphics/icons/lightfuel.png",
       icon_size = 32,
       ----flags = {"goes-to-main-inventory"},
       fuel_category = "liquid-fuel",
@@ -33,7 +33,7 @@ data:extend({
     {
       type = "item",
       name = "LPG",
-      icon = "__HeavyTank__/graphics/icons/gasfuel.png",
+      icon = "__WipMod_HeavyTank__/graphics/icons/gasfuel.png",
       icon_size = 32,
       ----flags = {"goes-to-main-inventory"},
       fuel_category = "liquid-fuel",
@@ -48,7 +48,7 @@ data:extend({
     {
       type = "item",
       name = "iodine-fuel-cell",
-      icon = "__HeavyTank__/graphics/icons/iodine-cell.png",
+      icon = "__WipMod_HeavyTank__/graphics/icons/iodine-cell.png",
       icon_size = 32,
       ----flags = {"goes-to-main-inventory"},
       fuel_category = "nuclear",
@@ -63,7 +63,7 @@ data:extend({
     {
       type = "item",
       name = "iodine-123",
-      icon = "__HeavyTank__/graphics/icons/iodine-123.png",
+      icon = "__WipMod_HeavyTank__/graphics/icons/iodine-123.png",
       icon_size = 32,
       ----flags = {"goes-to-main-inventory"},
       subgroup = "heavy-tank-fuel",
@@ -74,7 +74,7 @@ data:extend({
     {
       type = "item",
       name = "iodine-powder",
-      icon = "__HeavyTank__/graphics/icons/iodine.png",
+      icon = "__WipMod_HeavyTank__/graphics/icons/iodine.png",
       icon_size = 32,
       ----flags = {"goes-to-main-inventory"},
       subgroup = "heavy-tank-fuel",

@@ -2,7 +2,7 @@ data:extend({
   {
     type = "item-with-entity-data",
     name = "HeavyTank_experimental_tank",
-    icon = "__HeavyTank__/graphics/icons/experimentaltank.png",
+    icon = "__WipMod_HeavyTank__/graphics/icons/experimentaltank.png",
     icon_size = 32,
     ----flags = {"goes-to-main-inventory"},
     subgroup = "experimental-tank",
@@ -13,7 +13,7 @@ data:extend({
   {
     type = "item-with-entity-data",
     name = "HeavyTank_heavy_tank",
-    icon = "__HeavyTank__/graphics/icons/heavytank.png",
+    icon = "__WipMod_HeavyTank__/graphics/icons/heavytank.png",
     icon_size = 32,
     ----flags = {"goes-to-main-inventory"},
     subgroup = "heavy-tank",
@@ -24,7 +24,7 @@ data:extend({
   {
     type = "item-with-entity-data",
     name = "HeavyTank_medium_tank",
-    icon = "__HeavyTank__/graphics/icons/mediumtank.png",
+    icon = "__WipMod_HeavyTank__/graphics/icons/mediumtank.png",
     icon_size = 32,
     ----flags = {"goes-to-main-inventory"},
     subgroup = "medium-tank",
@@ -35,7 +35,7 @@ data:extend({
   {
     type = "item-with-entity-data",
     name = "HeavyTank_scrap_tank",
-    icon = "__HeavyTank__/graphics/icons/scraptank.png",
+    icon = "__WipMod_HeavyTank__/graphics/icons/scraptank.png",
     icon_size = 32,
     ----flags = {"goes-to-main-inventory"},
     subgroup = "scrap-tank",
@@ -52,7 +52,7 @@ data:extend({
   {
     type = "item",
     name = "HeavyTank_scrap_track",
-    icon = "__HeavyTank__/graphics/icons/tankparts/strack.png",
+    icon = "__WipMod_HeavyTank__/graphics/icons/tankparts/strack.png",
     icon_size = 32,
     ----flags = {"goes-to-main-inventory"},
     subgroup = "scrap-tank",
@@ -62,7 +62,7 @@ data:extend({
   {
     type = "item",
     name = "HeavyTank_scrap_frame",
-    icon = "__HeavyTank__/graphics/icons/tankparts/sframe.png",
+    icon = "__WipMod_HeavyTank__/graphics/icons/tankparts/sframe.png",
     icon_size = 32,
     ----flags = {"goes-to-main-inventory"},
     subgroup = "scrap-tank",
@@ -72,7 +72,7 @@ data:extend({
   {
     type = "item",
     name = "HeavyTank_scrap_tower",
-    icon = "__HeavyTank__/graphics/icons/tankparts/stower.png",
+    icon = "__WipMod_HeavyTank__/graphics/icons/tankparts/stower.png",
     icon_size = 32,
     ----flags = {"goes-to-main-inventory"},
     subgroup = "scrap-tank",
@@ -82,7 +82,7 @@ data:extend({
   {
     type = "item",
     name = "HeavyTank_scrap_engine",
-    icon = "__HeavyTank__/graphics/icons/tankparts/steam-engine.png",
+    icon = "__WipMod_HeavyTank__/graphics/icons/tankparts/steam-engine.png",
     icon_size = 32,
     ----flags = {"goes-to-main-inventory"},
     subgroup = "scrap-tank",
@@ -96,7 +96,7 @@ data:extend({
   {
     type = "item",
     name = "HeavyTank_medium_track",
-    icon = "__HeavyTank__/graphics/icons/tankparts/mtrack.png",
+    icon = "__WipMod_HeavyTank__/graphics/icons/tankparts/mtrack.png",
     icon_size = 32,
     ----flags = {"goes-to-main-inventory"},
     subgroup = "medium-tank",
@@ -106,7 +106,7 @@ data:extend({
   {
     type = "item",
     name = "HeavyTank_medium_frame",
-    icon = "__HeavyTank__/graphics/icons/tankparts/mframe.png",
+    icon = "__WipMod_HeavyTank__/graphics/icons/tankparts/mframe.png",
     icon_size = 32,
     ----flags = {"goes-to-main-inventory"},
     subgroup = "medium-tank",
@@ -116,7 +116,7 @@ data:extend({
   {
     type = "item",
     name = "HeavyTank_medium_tower",
-    icon = "__HeavyTank__/graphics/icons/tankparts/mtower.png",
+    icon = "__WipMod_HeavyTank__/graphics/icons/tankparts/mtower.png",
     icon_size = 32,
     ----flags = {"goes-to-main-inventory"},
     subgroup = "medium-tank",
@@ -126,7 +126,7 @@ data:extend({
   {
     type = "item",
     name = "HeavyTank_medium_engine",
-    icon = "__HeavyTank__/graphics/icons/tankparts/m-diesel-engine.png",
+    icon = "__WipMod_HeavyTank__/graphics/icons/tankparts/m-diesel-engine.png",
     icon_size = 32,
     ----flags = {"goes-to-main-inventory"},
     subgroup = "medium-tank",
@@ -140,7 +140,7 @@ data:extend({
   {
     type = "item",
     name = "HeavyTank_heavy_track",
-    icon = "__HeavyTank__/graphics/icons/tankparts/htrack.png",
+    icon = "__WipMod_HeavyTank__/graphics/icons/tankparts/htrack.png",
     icon_size = 32,
     ----flags = {"goes-to-main-inventory"},
     subgroup = "heavy-tank",
@@ -150,7 +150,7 @@ data:extend({
   {
     type = "item",
     name = "HeavyTank_heavy_frame",
-    icon = "__HeavyTank__/graphics/icons/tankparts/hframe.png",
+    icon = "__WipMod_HeavyTank__/graphics/icons/tankparts/hframe.png",
     icon_size = 32,
     ----flags = {"goes-to-main-inventory"},
     subgroup = "heavy-tank",
@@ -160,7 +160,7 @@ data:extend({
   {
     type = "item",
     name = "HeavyTank_heavy_tower",
-    icon = "__HeavyTank__/graphics/icons/tankparts/htower.png",
+    icon = "__WipMod_HeavyTank__/graphics/icons/tankparts/htower.png",
     icon_size = 32,
     ----flags = {"goes-to-main-inventory"},
     subgroup = "heavy-tank",
@@ -170,7 +170,7 @@ data:extend({
   {
     type = "item",
     name = "HeavyTank_heavy_engine",
-    icon = "__HeavyTank__/graphics/icons/tankparts/h-nuclear-engine.png",
+    icon = "__WipMod_HeavyTank__/graphics/icons/tankparts/h-nuclear-engine.png",
     icon_size = 32,
     ----flags = {"goes-to-main-inventory"},
     subgroup = "heavy-tank",

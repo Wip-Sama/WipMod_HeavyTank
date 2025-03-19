@@ -16,7 +16,7 @@ data:extend(
     {
       {
         
-        filename = "__base__/graphics/entity/bigass-explosion/hr-bigass-explosion-36f.png",
+        filename = "__base__/graphics/entity/bigass-explosion/bigass-explosion-36f-1.png",
         --flags = { "compressed" },
         animation_speed = 0.5,
         width = 324,
@@ -26,12 +26,12 @@ data:extend(
         stripes =
         {
           {
-            filename = "__base__/graphics/entity/bigass-explosion/hr-bigass-explosion-36f.png",
+            filename = "__base__/graphics/entity/bigass-explosion/bigass-explosion-36f-1.png",
             width_in_frames = 6,
             height_in_frames = 3
           },
           {
-            filename = "__base__/graphics/entity/bigass-explosion/hr-bigass-explosion-36f.png",
+            filename = "__base__/graphics/entity/bigass-explosion/bigass-explosion-36f-2.png",
             width_in_frames = 6,
             height_in_frames = 3
           }
@@ -78,12 +78,12 @@ data:extend(
         stripes =
         {
           {
-            filename = "__base__/graphics/entity/bigass-explosion/hr-bigass-explosion-36f-1.png",
+            filename = "__base__/graphics/entity/bigass-explosion/bigass-explosion-36f-1.png",
             width_in_frames = 6,
             height_in_frames = 3,
           },
           {
-            filename = "__base__/graphics/entity/bigass-explosion/hr-bigass-explosion-36f-2.png",
+            filename = "__base__/graphics/entity/bigass-explosion/bigass-explosion-36f-2.png",
             width_in_frames = 6,
             height_in_frames = 3,
           }
@@ -120,7 +120,7 @@ data:extend(
     animations =
     {
       {
-        filename = "__HeavyTank__/graphics/entities/uranium-explosion.png",
+        filename = "__WipMod_HeavyTank__/graphics/entities/uranium-explosion.png",
         --flags = { "compressed" },
         animation_speed = 0.5,
         width = 324,
@@ -131,12 +131,12 @@ data:extend(
         stripes =
         {
           {
-            filename = "__HeavyTank__/graphics/entities/uranium-explosion1.png",
+            filename = "__WipMod_HeavyTank__/graphics/entities/uranium-explosion1.png",
             width_in_frames = 6,
             height_in_frames = 3,
           },
           {
-            filename = "__HeavyTank__/graphics/entities/uranium-explosion2.png",
+            filename = "__WipMod_HeavyTank__/graphics/entities/uranium-explosion2.png",
             width_in_frames = 6,
             height_in_frames = 3,
           }
@@ -173,7 +173,7 @@ data:extend(
     animations =
     {
       {
-        filename = "__HeavyTank__/graphics/entities/concussive-explosion.png",
+        filename = "__WipMod_HeavyTank__/graphics/entities/concussive-explosion.png",
         --flags = { "compressed" },
         animation_speed = 1, --0.5
         width = 324,
@@ -184,12 +184,12 @@ data:extend(
         stripes =
         {
           {
-            filename = "__HeavyTank__/graphics/entities/concussive-explosion1.png",
+            filename = "__WipMod_HeavyTank__/graphics/entities/concussive-explosion1.png",
             width_in_frames = 6,
             height_in_frames = 3,
           },
           {
-            filename = "__HeavyTank__/graphics/entities/concussive-explosion2.png",
+            filename = "__WipMod_HeavyTank__/graphics/entities/concussive-explosion2.png",
             width_in_frames = 6,
             height_in_frames = 3,
           }
@@ -226,7 +226,7 @@ data:extend(
     animations =
     {
       {
-        filename = "__HeavyTank__/graphics/entities/plasma-explosion.png",
+        filename = "__WipMod_HeavyTank__/graphics/entities/plasma-explosion.png",
         --flags = { "compressed" },
         animation_speed = 0.5,
         width = 324,
@@ -237,12 +237,12 @@ data:extend(
         stripes =
         {
           {
-            filename = "__HeavyTank__/graphics/entities/plasma-explosion1.png",
+            filename = "__WipMod_HeavyTank__/graphics/entities/plasma-explosion1.png",
             width_in_frames = 6,
             height_in_frames = 3,
           },
           {
-            filename = "__HeavyTank__/graphics/entities/plasma-explosion2.png",
+            filename = "__WipMod_HeavyTank__/graphics/entities/plasma-explosion2.png",
             width_in_frames = 6,
             height_in_frames = 3,
           }
@@ -532,7 +532,7 @@ function fireutil.create_fire_pictures(opts)
   local fire_flags = {}
   local retval = {
     {
-      filename = "__base__/graphics/entity/fire-flame/fire-flame-12.png",
+      filename = "__base__/graphics/entity/fire-flame/fire-flame-04.png",
       line_length = 8,
       width = 60,
       height = 118,
@@ -547,7 +547,7 @@ function fireutil.create_fire_pictures(opts)
       shift = { -0.0390625, -0.90625 }
     },
     {
-      filename = "__base__/graphics/entity/fire-flame/fire-flame-12.png",
+      filename = "__base__/graphics/entity/fire-flame/fire-flame-04.png",
       line_length = 8,
       width = 63,
       height = 116,
@@ -562,7 +562,7 @@ function fireutil.create_fire_pictures(opts)
       shift = { -0.015625, -0.914065 }
     },
     {
-      filename = "__base__/graphics/entity/fire-flame/fire-flame-12.png",
+      filename = "__base__/graphics/entity/fire-flame/fire-flame-04.png",
       line_length = 8,
       width = 61,
       height = 122,
@@ -577,7 +577,7 @@ function fireutil.create_fire_pictures(opts)
       shift = { -0.0078125, -0.90625 }
     },
     {
-      filename = "__base__/graphics/entity/fire-flame/fire-flame-10.png",
+      filename = "__base__/graphics/entity/fire-flame/fire-flame-03.png",
       line_length = 8,
       width = 65,
       height = 108,
@@ -592,7 +592,7 @@ function fireutil.create_fire_pictures(opts)
       shift = { -0.0625, -0.64844 }
     },
     {
-      filename = "__base__/graphics/entity/fire-flame/fire-flame-09.png",
+      filename = "__base__/graphics/entity/fire-flame/fire-flame-02.png",
       line_length = 8,
       width = 64,
       height = 101,
@@ -607,7 +607,7 @@ function fireutil.create_fire_pictures(opts)
       shift = { -0.03125, -0.695315 }
     },
     {
-      filename = "__base__/graphics/entity/fire-flame/fire-flame-08.png",
+      filename = "__base__/graphics/entity/fire-flame/fire-flame-01.png",
       line_length = 8,
       width = 50,
       height = 98,
@@ -622,7 +622,7 @@ function fireutil.create_fire_pictures(opts)
       shift = { -0.0546875, -0.77344 }
     },
     {
-      filename = "__base__/graphics/entity/fire-flame/fire-flame-07.png",
+      filename = "__base__/graphics/entity/fire-flame/fire-flame-04.png",
       line_length = 8,
       width = 54,
       height = 84,
@@ -637,7 +637,7 @@ function fireutil.create_fire_pictures(opts)
       shift = { 0.015625, -0.640625 }
     },
     {
-      filename = "__base__/graphics/entity/fire-flame/fire-flame-06.png",
+      filename = "__base__/graphics/entity/fire-flame/fire-flame-03.png",
       line_length = 8,
       width = 65,
       height = 92,
@@ -652,7 +652,7 @@ function fireutil.create_fire_pictures(opts)
       shift = { 0, -0.83594 }
     },
     {
-      filename = "__base__/graphics/entity/fire-flame/fire-flame-05.png",
+      filename = "__base__/graphics/entity/fire-flame/fire-flame-03.png",
       line_length = 8,
       width = 59,
       height = 103,
@@ -1079,7 +1079,7 @@ data:extend({
               shift = util.by_pixel(-2, -16),
               hr_version =
               {
-                filename = "__base__/graphics/entity/offshore-pump/hr-offshore-pump_North.png",
+                filename = "__base__/graphics/entity/offshore-pump/offshore-pump_North.png",
                 priority = "high",
                 line_length = 8,
                 frame_count = 32,
@@ -1102,7 +1102,7 @@ data:extend({
               draw_as_shadow = true,
               hr_version =
               {
-                filename = "__base__/graphics/entity/offshore-pump/hr-offshore-pump_North-shadow.png",
+                filename = "__base__/graphics/entity/offshore-pump/offshore-pump_North-shadow.png",
                 priority = "high",
                 line_length = 8,
                 frame_count = 32,
@@ -1131,7 +1131,7 @@ data:extend({
               shift = util.by_pixel(14, -2),
               hr_version =
               {
-                filename = "__base__/graphics/entity/offshore-pump/hr-offshore-pump_East.png",
+                filename = "__base__/graphics/entity/offshore-pump/offshore-pump_East.png",
                 priority = "high",
                 line_length = 8,
                 frame_count = 32,
@@ -1154,7 +1154,7 @@ data:extend({
               draw_as_shadow = true,
               hr_version =
               {
-                filename = "__base__/graphics/entity/offshore-pump/hr-offshore-pump_East-shadow.png",
+                filename = "__base__/graphics/entity/offshore-pump/offshore-pump_East-shadow.png",
                 priority = "high",
                 line_length = 8,
                 frame_count = 32,
@@ -1183,7 +1183,7 @@ data:extend({
               shift = util.by_pixel(-2, 0),
               hr_version =
               {
-                filename = "__base__/graphics/entity/offshore-pump/hr-offshore-pump_South.png",
+                filename = "__base__/graphics/entity/offshore-pump/offshore-pump_South.png",
                 priority = "high",
                 line_length = 8,
                 frame_count = 32,
@@ -1206,7 +1206,7 @@ data:extend({
               draw_as_shadow = true,
               hr_version =
               {
-                filename = "__base__/graphics/entity/offshore-pump/hr-offshore-pump_South-shadow.png",
+                filename = "__base__/graphics/entity/offshore-pump/offshore-pump_South-shadow.png",
                 priority = "high",
                 line_length = 8,
                 frame_count = 32,
@@ -1235,7 +1235,7 @@ data:extend({
               shift = util.by_pixel(-16, -2),
               hr_version =
               {
-                filename = "__base__/graphics/entity/offshore-pump/hr-offshore-pump_West.png",
+                filename = "__base__/graphics/entity/offshore-pump/offshore-pump_West.png",
                 priority = "high",
                 line_length = 8,
                 frame_count = 32,
@@ -1258,7 +1258,7 @@ data:extend({
               draw_as_shadow = true,
               hr_version =
               {
-                filename = "__base__/graphics/entity/offshore-pump/hr-offshore-pump_West-shadow.png",
+                filename = "__base__/graphics/entity/offshore-pump/offshore-pump_West-shadow.png",
                 priority = "high",
                 line_length = 8,
                 frame_count = 32,
@@ -1286,7 +1286,7 @@ data:extend({
           height = 20,
           shift = util.by_pixel(-2, -22),
           hr_version = {
-            filename = "__base__/graphics/entity/offshore-pump/hr-offshore-pump_North-fluid.png",
+            filename = "__base__/graphics/entity/offshore-pump/offshore-pump_North-fluid.png",
             apply_runtime_tint = true,
             line_length = 8,
             frame_count = 32,
@@ -1308,7 +1308,7 @@ data:extend({
           height = 24,
           shift = util.by_pixel(6, -10),
           hr_version = {
-            filename = "__base__/graphics/entity/offshore-pump/hr-offshore-pump_East-fluid.png",
+            filename = "__base__/graphics/entity/offshore-pump/offshore-pump_East-fluid.png",
             apply_runtime_tint = true,
             line_length = 8,
             frame_count = 32,
@@ -1330,7 +1330,7 @@ data:extend({
           height = 8,
           shift = util.by_pixel(-2, -4),
           hr_version = {
-            filename = "__base__/graphics/entity/offshore-pump/hr-offshore-pump_South-fluid.png",
+            filename = "__base__/graphics/entity/offshore-pump/offshore-pump_South-fluid.png",
             apply_runtime_tint = true,
             line_length = 8,
             frame_count = 32,
@@ -1352,7 +1352,7 @@ data:extend({
           height = 24,
           shift = util.by_pixel(-8, -10),
           hr_version = {
-            filename = "__base__/graphics/entity/offshore-pump/hr-offshore-pump_West-fluid.png",
+            filename = "__base__/graphics/entity/offshore-pump/offshore-pump_West-fluid.png",
             apply_runtime_tint = true,
             line_length = 8,
             frame_count = 32,
@@ -1374,7 +1374,7 @@ data:extend({
           shift = util.by_pixel(-2, -22),
           hr_version =
           {
-            filename = "__base__/graphics/entity/offshore-pump/hr-offshore-pump_North-glass.png",
+            filename = "__base__/graphics/entity/offshore-pump/offshore-pump_North-glass.png",
             width = 36,
             height = 40,
             shift = util.by_pixel(-2, -22),
@@ -1389,7 +1389,7 @@ data:extend({
           shift = util.by_pixel(4, -14),
           hr_version =
           {
-            filename = "__base__/graphics/entity/offshore-pump/hr-offshore-pump_East-glass.png",
+            filename = "__base__/graphics/entity/offshore-pump/offshore-pump_East-glass.png",
             width = 30,
             height = 32,
             shift = util.by_pixel(5, -13),
@@ -1404,7 +1404,7 @@ data:extend({
           shift = util.by_pixel(-2, -6),
           hr_version =
           {
-            filename = "__base__/graphics/entity/offshore-pump/hr-offshore-pump_South-glass.png",
+            filename = "__base__/graphics/entity/offshore-pump/offshore-pump_South-glass.png",
             width = 40,
             height = 24,
             shift = util.by_pixel(-1, -6),
@@ -1419,7 +1419,7 @@ data:extend({
           shift = util.by_pixel(-6, -14),
           hr_version =
           {
-            filename = "__base__/graphics/entity/offshore-pump/hr-offshore-pump_West-glass.png",
+            filename = "__base__/graphics/entity/offshore-pump/offshore-pump_West-glass.png",
             width = 30,
             height = 32,
             shift = util.by_pixel(-6, -14),
@@ -1437,7 +1437,7 @@ data:extend({
           shift = util.by_pixel(-2, -4),
           hr_version =
           {
-            filename = "__base__/graphics/entity/offshore-pump/hr-offshore-pump_North-legs.png",
+            filename = "__base__/graphics/entity/offshore-pump/offshore-pump_North-legs.png",
             width = 114,
             height = 106,
             shift = util.by_pixel(-1, -5),
@@ -1452,7 +1452,7 @@ data:extend({
           shift = util.by_pixel(4, 12),
           hr_version =
           {
-            filename = "__base__/graphics/entity/offshore-pump/hr-offshore-pump_East-legs.png",
+            filename = "__base__/graphics/entity/offshore-pump/offshore-pump_East-legs.png",
             width = 106,
             height = 60,
             shift = util.by_pixel(4, 13),
@@ -1467,7 +1467,7 @@ data:extend({
           shift = util.by_pixel(-2, 6),
           hr_version =
           {
-            filename = "__base__/graphics/entity/offshore-pump/hr-offshore-pump_South-legs.png",
+            filename = "__base__/graphics/entity/offshore-pump/offshore-pump_South-legs.png",
             width = 110,
             height = 108,
             shift = util.by_pixel(-2, 6),
@@ -1482,7 +1482,7 @@ data:extend({
           shift = util.by_pixel(-6, 12),
           hr_version =
           {
-            filename = "__base__/graphics/entity/offshore-pump/hr-offshore-pump_West-legs.png",
+            filename = "__base__/graphics/entity/offshore-pump/offshore-pump_West-legs.png",
             width = 108,
             height = 64,
             shift = util.by_pixel(-6, 12),
@@ -1500,7 +1500,7 @@ data:extend({
           shift = util.by_pixel(-2, -34),
           hr_version =
           {
-            filename = "__base__/graphics/entity/offshore-pump/hr-offshore-pump_North-underwater.png",
+            filename = "__base__/graphics/entity/offshore-pump/offshore-pump_North-underwater.png",
             width = 98,
             height = 36,
             shift = util.by_pixel(-1, -32),
@@ -1515,7 +1515,7 @@ data:extend({
           shift = util.by_pixel(40, 16),
           hr_version =
           {
-            filename = "__base__/graphics/entity/offshore-pump/hr-offshore-pump_East-underwater.png",
+            filename = "__base__/graphics/entity/offshore-pump/offshore-pump_East-underwater.png",
             width = 40,
             height = 72,
             shift = util.by_pixel(39, 17),
@@ -1530,7 +1530,7 @@ data:extend({
           shift = util.by_pixel(-2, 48),
           hr_version =
           {
-            filename = "__base__/graphics/entity/offshore-pump/hr-offshore-pump_South-underwater.png",
+            filename = "__base__/graphics/entity/offshore-pump/offshore-pump_South-underwater.png",
             width = 98,
             height = 48,
             shift = util.by_pixel(-1, 49),
@@ -1545,7 +1545,7 @@ data:extend({
           shift = util.by_pixel(-40, 18),
           hr_version =
           {
-            filename = "__base__/graphics/entity/offshore-pump/hr-offshore-pump_West-underwater.png",
+            filename = "__base__/graphics/entity/offshore-pump/offshore-pump_West-underwater.png",
             width = 40,
             height = 72,
             shift = util.by_pixel(-40, 17),

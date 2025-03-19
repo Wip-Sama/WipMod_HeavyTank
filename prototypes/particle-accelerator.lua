@@ -10,7 +10,7 @@ data:extend({
     {
         type = "item",
         name = "ht-particle-accelerator",
-        icon = "__HeavyTank__/graphics/icons/particle-accelerator.png",
+        icon = "__WipMod_HeavyTank__/graphics/icons/particle-accelerator.png",
         icon_size = 32,
         place_result = "ht-particle-accelerator",
         ----flags = {"goes-to-main-inventory"},
@@ -45,7 +45,7 @@ data:extend({
     {
         type = "assembling-machine",
         name = "ht-particle-accelerator",
-        icon = "__HeavyTank__/graphics/icons/particle-accelerator.png",
+        icon = "__WipMod_HeavyTank__/graphics/icons/particle-accelerator.png",
         icon_size = 32,
         flags = { "placeable-neutral", "placeable-player", "player-creation" },
         minable = { hardness = 0.2, mining_time = 0.5, result = "ht-particle-accelerator" },
@@ -63,7 +63,7 @@ data:extend({
         {
             layers = {
                 {
-                    filename = "__HeavyTank__/graphics/entities/acelerador.png",
+                    filename = "__WipMod_HeavyTank__/graphics/entities/acelerador.png",
                     priority = "high",
                     width = 302,
                     height = 318,
@@ -71,7 +71,7 @@ data:extend({
                     shift = util.by_pixel(-5, -7),
                     frame_count = 1,
                 }, {
-                filename = "__HeavyTank__/graphics/entities/acelerador-shadow.png",
+                filename = "__WipMod_HeavyTank__/graphics/entities/acelerador-shadow.png",
                 width = 525,
                 height = 323,
                 scale = 0.75,
@@ -83,7 +83,7 @@ data:extend({
 
         animation =
         {
-            filename = "__HeavyTank__/graphics/entities/acelerador-luzes.png",
+            filename = "__WipMod_HeavyTank__/graphics/entities/acelerador-luzes.png",
             width = 320,
             height = 320,
             scale = 0.75,

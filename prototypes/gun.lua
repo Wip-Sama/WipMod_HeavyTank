@@ -24,7 +24,7 @@ data:extend({
       sound =
       {
         {
-          filename = "__HeavyTank__/sound/CANNHVY4.ogg",
+          filename = "__WipMod_HeavyTank__/sound/CANNHVY4.ogg",
           volume = 1.4
         }
       },
@@ -52,7 +52,7 @@ data:extend({
       sound =
       {
         {
-          filename = "__HeavyTank__/sound/CANNHVY4.ogg",
+          filename = "__WipMod_HeavyTank__/sound/CANNHVY4.ogg",
           volume = 1
         }
       },
@@ -93,7 +93,7 @@ data:extend({
       sound =
       {
         {
-          filename = "__HeavyTank__/sound/CANLITE2.ogg",
+          filename = "__WipMod_HeavyTank__/sound/CANLITE2.ogg",
           volume = 1.0
         }
       },
@@ -151,7 +151,7 @@ data:extend({
       sound =
       {
         {
-          filename = "__HeavyTank__/sound/CANNHVY4.ogg",
+          filename = "__WipMod_HeavyTank__/sound/CANNHVY4.ogg",
           volume = 1.4
         }
       },
@@ -179,7 +179,7 @@ data:extend({
       sound =
       {
         {
-          filename = "__HeavyTank__/sound/CANNHVY4.ogg",
+          filename = "__WipMod_HeavyTank__/sound/CANNHVY4.ogg",
           volume = 1
         }
       },
@@ -220,7 +220,7 @@ data:extend({
       sound =
       {
         {
-          filename = "__HeavyTank__/sound/CANLITE2.ogg",
+          filename = "__WipMod_HeavyTank__/sound/CANLITE2.ogg",
           volume = 1.0
         }
       },
@@ -278,7 +278,7 @@ data:extend({
       sound =
       {
         {
-          filename = "__HeavyTank__/sound/CANNHVY4.ogg",
+          filename = "__WipMod_HeavyTank__/sound/CANNHVY4.ogg",
           volume = 1.0
         }
       },
@@ -319,7 +319,7 @@ data:extend({
       sound =
       {
         {
-          filename = "__HeavyTank__/sound/CANLITE2.ogg",
+          filename = "__WipMod_HeavyTank__/sound/CANLITE2.ogg",
           volume = 1.0
         }
       },
@@ -417,7 +417,7 @@ data:extend({
       sound =
       {
         {
-          filename = "__HeavyTank__/sound/CANLITE2.ogg",
+          filename = "__WipMod_HeavyTank__/sound/CANLITE2.ogg",
           volume = 1.0
         }
       },

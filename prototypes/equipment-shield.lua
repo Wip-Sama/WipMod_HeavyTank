@@ -6,7 +6,7 @@ data:extend({
     name = "scrap-armor-unworn",
     sprite =
     {
-      filename = "__HeavyTank__/graphics/equipments/shield/scrap_armor_equipment.png",
+      filename = "__WipMod_HeavyTank__/graphics/equipments/shield/scrap_armor_equipment.png",
       width = 64,
       height = 64,
       priority = "medium"
@@ -34,7 +34,7 @@ data:extend({
     name = "scrap-armor",
     sprite =
     {
-      filename = "__HeavyTank__/graphics/equipments/shield/scrap_armor_equipment.png",
+      filename = "__WipMod_HeavyTank__/graphics/equipments/shield/scrap_armor_equipment.png",
       width = 64,
       height = 64,
       priority = "medium"
@@ -60,7 +60,7 @@ data:extend({
   {
     type = "item",
     name = "scrap-armor-unworn",
-    icon = "__HeavyTank__/graphics/equipments/shield/scrap_armor_iconV.png",
+    icon = "__WipMod_HeavyTank__/graphics/equipments/shield/scrap_armor_iconV.png",
     icon_size = 32,
     placed_as_equipment_result = "scrap-armor-unworn",
     ----flags = {"goes-to-main-inventory"},
@@ -73,7 +73,7 @@ data:extend({
   {
     type = "item",
     name = "scrap-armor",
-    icon = "__HeavyTank__/graphics/equipments/shield/scrap_armor_icon.png",
+    icon = "__WipMod_HeavyTank__/graphics/equipments/shield/scrap_armor_icon.png",
     icon_size = 32,
     placed_as_equipment_result = "scrap-armor",
     ----flags = {"goes-to-main-inventory"},
@@ -126,7 +126,7 @@ data:extend({
     name = "steel-armor-unworn",
     sprite =
     {
-      filename = "__HeavyTank__/graphics/equipments/shield/steel_armor_equipment.png",
+      filename = "__WipMod_HeavyTank__/graphics/equipments/shield/steel_armor_equipment.png",
       width = 64,
       height = 64,
       priority = "medium"
@@ -154,7 +154,7 @@ data:extend({
     name = "steel-armor",
     sprite =
     {
-      filename = "__HeavyTank__/graphics/equipments/shield/steel_armor_equipment.png",
+      filename = "__WipMod_HeavyTank__/graphics/equipments/shield/steel_armor_equipment.png",
       width = 64,
       height = 64,
       priority = "medium"
@@ -180,7 +180,7 @@ data:extend({
   {
     type = "item",
     name = "steel-armor-unworn",
-    icon = "__HeavyTank__/graphics/equipments/shield/steel_armor_iconV.png",
+    icon = "__WipMod_HeavyTank__/graphics/equipments/shield/steel_armor_iconV.png",
     icon_size = 32,
     placed_as_equipment_result = "steel-armor-unworn",
     ----flags = {"goes-to-main-inventory"},
@@ -193,7 +193,7 @@ data:extend({
   {
     type = "item",
     name = "steel-armor",
-    icon = "__HeavyTank__/graphics/equipments/shield/steel_armor_icon.png",
+    icon = "__WipMod_HeavyTank__/graphics/equipments/shield/steel_armor_icon.png",
     icon_size = 32,
     placed_as_equipment_result = "steel-armor",
     ----flags = {"goes-to-main-inventory"},
@@ -245,7 +245,7 @@ data:extend({
     name = "dark-armor-unworn",
     sprite =
     {
-      filename = "__HeavyTank__/graphics/equipments/shield/dark_armor_equipment.png",
+      filename = "__WipMod_HeavyTank__/graphics/equipments/shield/dark_armor_equipment.png",
       width = 64,
       height = 64,
       priority = "medium"
@@ -273,7 +273,7 @@ data:extend({
     name = "dark-armor",
     sprite =
     {
-      filename = "__HeavyTank__/graphics/equipments/shield/dark_armor_equipment.png",
+      filename = "__WipMod_HeavyTank__/graphics/equipments/shield/dark_armor_equipment.png",
       width = 64,
       height = 64,
       priority = "medium"
@@ -299,7 +299,7 @@ data:extend({
   {
     type = "item",
     name = "dark-armor-unworn",
-    icon = "__HeavyTank__/graphics/equipments/shield/dark_armor_iconV.png",
+    icon = "__WipMod_HeavyTank__/graphics/equipments/shield/dark_armor_iconV.png",
     icon_size = 32,
     placed_as_equipment_result = "dark-armor-unworn",
     ----flags = {"goes-to-main-inventory"},
@@ -312,7 +312,7 @@ data:extend({
   {
     type = "item",
     name = "dark-armor",
-    icon = "__HeavyTank__/graphics/equipments/shield/dark_armor_icon.png",
+    icon = "__WipMod_HeavyTank__/graphics/equipments/shield/dark_armor_icon.png",
     icon_size = 32,
     placed_as_equipment_result = "dark-armor",
     ----flags = {"goes-to-main-inventory"},
@@ -369,7 +369,7 @@ data:extend({
     name = "ht-uranium-armor-unworn",
     sprite =
     {
-      filename = "__HeavyTank__/graphics/equipments/shield/uranium_armor_equipment.png",
+      filename = "__WipMod_HeavyTank__/graphics/equipments/shield/uranium_armor_equipment.png",
       width = 64,
       height = 64,
       priority = "medium"
@@ -397,7 +397,7 @@ data:extend({
     name = "ht-uranium-armor",
     sprite =
     {
-      filename = "__HeavyTank__/graphics/equipments/shield/uranium_armor_equipment.png",
+      filename = "__WipMod_HeavyTank__/graphics/equipments/shield/uranium_armor_equipment.png",
       width = 64,
       height = 64,
       priority = "medium"
@@ -423,7 +423,7 @@ data:extend({
   {
     type = "item",
     name = "ht-uranium-armor-unworn",
-    icon = "__HeavyTank__/graphics/equipments/shield/uranium_armor_iconV.png",
+    icon = "__WipMod_HeavyTank__/graphics/equipments/shield/uranium_armor_iconV.png",
     icon_size = 32,
     placed_as_equipment_result = "ht-uranium-armor-unworn",
     ----flags = {"goes-to-main-inventory"},
@@ -436,7 +436,7 @@ data:extend({
   {
     type = "item",
     name = "ht-uranium-armor",
-    icon = "__HeavyTank__/graphics/equipments/shield/uranium_armor_icon.png",
+    icon = "__WipMod_HeavyTank__/graphics/equipments/shield/uranium_armor_icon.png",
     icon_size = 32,
     placed_as_equipment_result = "ht-uranium-armor",
     ----flags = {"goes-to-main-inventory"},
@@ -491,7 +491,7 @@ data:extend({
     name = "dark-nano-armor",
     sprite =
     {
-      filename = "__HeavyTank__/graphics/equipments/shield/dark_nano_armor_equipment.png",
+      filename = "__WipMod_HeavyTank__/graphics/equipments/shield/dark_nano_armor_equipment.png",
       width = 64,
       height = 64,
       priority = "medium"
@@ -517,7 +517,7 @@ data:extend({
   {
     type = "item",
     name = "dark-nano-armor",
-    icon = "__HeavyTank__/graphics/equipments/shield/darknano.png",
+    icon = "__WipMod_HeavyTank__/graphics/equipments/shield/darknano.png",
     icon_size = 32,
     placed_as_equipment_result = "dark-nano-armor",
     ----flags = {"goes-to-main-inventory"},
@@ -554,7 +554,7 @@ data:extend({
     name = "uranium-nano-armor",
     sprite =
     {
-      filename = "__HeavyTank__/graphics/equipments/shield/uranium_nano_armor_equipment.png",
+      filename = "__WipMod_HeavyTank__/graphics/equipments/shield/uranium_nano_armor_equipment.png",
       width = 64,
       height = 64,
       priority = "medium"
@@ -575,7 +575,7 @@ data:extend({
   {
     type = "item",
     name = "uranium-nano-armor",
-    icon = "__HeavyTank__/graphics/equipments/shield/uraniumnano.png",
+    icon = "__WipMod_HeavyTank__/graphics/equipments/shield/uraniumnano.png",
     icon_size = 32,
     placed_as_equipment_result = "uranium-nano-armor",
     subgroup = "ht_shield",
@@ -606,7 +606,7 @@ data:extend({
     name = "uranium-nano-armor-x2",
     sprite =
     {
-      filename = "__HeavyTank__/graphics/equipments/shield/nano-x2.png",
+      filename = "__WipMod_HeavyTank__/graphics/equipments/shield/nano-x2.png",
       width = 86,
       height = 64,
       priority = "medium"
@@ -627,7 +627,7 @@ data:extend({
   {
     type = "item",
     name = "uranium-nano-armor-x2",
-    icon = "__HeavyTank__/graphics/equipments/shield/nano-x2-icon.png",
+    icon = "__WipMod_HeavyTank__/graphics/equipments/shield/nano-x2-icon.png",
     icon_size = 32,
     placed_as_equipment_result = "uranium-nano-armor-x2",
     subgroup = "ht_shield",
@@ -659,7 +659,7 @@ data:extend({
     name = "uranium-nano-armor-x3",
     sprite =
     {
-      filename = "__HeavyTank__/graphics/equipments/shield/nano-x3.png",
+      filename = "__WipMod_HeavyTank__/graphics/equipments/shield/nano-x3.png",
       width = 96,
       height = 64,
       priority = "medium"
@@ -680,7 +680,7 @@ data:extend({
   {
     type = "item",
     name = "uranium-nano-armor-x3",
-    icon = "__HeavyTank__/graphics/equipments/shield/nano-x3-icon.png",
+    icon = "__WipMod_HeavyTank__/graphics/equipments/shield/nano-x3-icon.png",
     icon_size = 32,
     placed_as_equipment_result = "uranium-nano-armor-x3",
     subgroup = "ht_shield_rdy",
@@ -710,7 +710,7 @@ data:extend({
     name = "uranium-nano-armor-x4",
     sprite =
     {
-      filename = "__HeavyTank__/graphics/equipments/shield/nano-x4.png",
+      filename = "__WipMod_HeavyTank__/graphics/equipments/shield/nano-x4.png",
       width = 128,
       height = 64,
       priority = "medium"
@@ -731,7 +731,7 @@ data:extend({
   {
     type = "item",
     name = "uranium-nano-armor-x4",
-    icon = "__HeavyTank__/graphics/equipments/shield/nano-x4-icon.png",
+    icon = "__WipMod_HeavyTank__/graphics/equipments/shield/nano-x4-icon.png",
     icon_size = 32,
     placed_as_equipment_result = "uranium-nano-armor-x4",
     subgroup = "ht_shield_rdy",
@@ -761,7 +761,7 @@ data:extend({
     name = "uranium-nano-armor-x5",
     sprite =
     {
-      filename = "__HeavyTank__/graphics/equipments/shield/nano-x5.png",
+      filename = "__WipMod_HeavyTank__/graphics/equipments/shield/nano-x5.png",
       width = 160,
       height = 64,
       priority = "medium"
@@ -782,7 +782,7 @@ data:extend({
   {
     type = "item",
     name = "uranium-nano-armor-x5",
-    icon = "__HeavyTank__/graphics/equipments/shield/nano-x5-icon.png",
+    icon = "__WipMod_HeavyTank__/graphics/equipments/shield/nano-x5-icon.png",
     icon_size = 32,
     placed_as_equipment_result = "uranium-nano-armor-x5",
     subgroup = "ht_shield_rdy",

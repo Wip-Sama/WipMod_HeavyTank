@@ -7,7 +7,7 @@ data:extend({
   {
     type = "item-with-entity-data",
     name = "HeavyTank_test_tank",
-    icon = "__HeavyTank__/graphics/icons/scraptank.png",
+    icon = "__WipMod_HeavyTank__/graphics/icons/scraptank.png",
     icon_size = 32,
     ----flags = {"goes-to-main-inventory"},
     subgroup = "heavy-tank-fuel",
@@ -548,67 +548,67 @@ patchTable(heavyTank, {
         stripes =
         {
           {
-            filename = "__HeavyTank__/graphics/entities/01.png",
+            filename = "__WipMod_HeavyTank__/graphics/entities/01.png",
             width_in_frames = 2,
             height_in_frames = 4,
           }, {
-          filename = "__HeavyTank__/graphics/entities/02.png",
+          filename = "__WipMod_HeavyTank__/graphics/entities/02.png",
           width_in_frames = 2,
           height_in_frames = 4,
         }, {
-          filename = "__HeavyTank__/graphics/entities/03.png",
+          filename = "__WipMod_HeavyTank__/graphics/entities/03.png",
           width_in_frames = 2,
           height_in_frames = 4,
         }, {
-          filename = "__HeavyTank__/graphics/entities/04.png",
+          filename = "__WipMod_HeavyTank__/graphics/entities/04.png",
           width_in_frames = 2,
           height_in_frames = 4,
         }, {
-          filename = "__HeavyTank__/graphics/entities/05.png",
+          filename = "__WipMod_HeavyTank__/graphics/entities/05.png",
           width_in_frames = 2,
           height_in_frames = 4,
         }, {
-          filename = "__HeavyTank__/graphics/entities/06.png",
+          filename = "__WipMod_HeavyTank__/graphics/entities/06.png",
           width_in_frames = 2,
           height_in_frames = 4,
         }, {
-          filename = "__HeavyTank__/graphics/entities/07.png",
+          filename = "__WipMod_HeavyTank__/graphics/entities/07.png",
           width_in_frames = 2,
           height_in_frames = 4,
         }, {
-          filename = "__HeavyTank__/graphics/entities/08.png",
+          filename = "__WipMod_HeavyTank__/graphics/entities/08.png",
           width_in_frames = 2,
           height_in_frames = 4,
         }, {
-          filename = "__HeavyTank__/graphics/entities/09.png",
+          filename = "__WipMod_HeavyTank__/graphics/entities/09.png",
           width_in_frames = 2,
           height_in_frames = 4,
         }, {
-          filename = "__HeavyTank__/graphics/entities/10.png",
+          filename = "__WipMod_HeavyTank__/graphics/entities/10.png",
           width_in_frames = 2,
           height_in_frames = 4,
         }, {
-          filename = "__HeavyTank__/graphics/entities/11.png",
+          filename = "__WipMod_HeavyTank__/graphics/entities/11.png",
           width_in_frames = 2,
           height_in_frames = 4,
         }, {
-          filename = "__HeavyTank__/graphics/entities/12.png",
+          filename = "__WipMod_HeavyTank__/graphics/entities/12.png",
           width_in_frames = 2,
           height_in_frames = 4,
         }, {
-          filename = "__HeavyTank__/graphics/entities/13.png",
+          filename = "__WipMod_HeavyTank__/graphics/entities/13.png",
           width_in_frames = 2,
           height_in_frames = 4,
         }, {
-          filename = "__HeavyTank__/graphics/entities/14.png",
+          filename = "__WipMod_HeavyTank__/graphics/entities/14.png",
           width_in_frames = 2,
           height_in_frames = 4,
         }, {
-          filename = "__HeavyTank__/graphics/entities/15.png",
+          filename = "__WipMod_HeavyTank__/graphics/entities/15.png",
           width_in_frames = 2,
           height_in_frames = 4,
         }, {
-          filename = "__HeavyTank__/graphics/entities/16.png",
+          filename = "__WipMod_HeavyTank__/graphics/entities/16.png",
           width_in_frames = 2,
           height_in_frames = 4,
         }
@@ -633,67 +633,67 @@ patchTable(heavyTank, {
         stripes =
         {
           {
-            filename = "__HeavyTank__/graphics/entities/t01.png",
+            filename = "__WipMod_HeavyTank__/graphics/entities/t01.png",
             width_in_frames = 1,
             height_in_frames = 4,
           }, {
-          filename = "__HeavyTank__/graphics/entities/t02.png",
+          filename = "__WipMod_HeavyTank__/graphics/entities/t02.png",
           width_in_frames = 1,
           height_in_frames = 4,
         }, {
-          filename = "__HeavyTank__/graphics/entities/t03.png",
+          filename = "__WipMod_HeavyTank__/graphics/entities/t03.png",
           width_in_frames = 1,
           height_in_frames = 4,
         }, {
-          filename = "__HeavyTank__/graphics/entities/t04.png",
+          filename = "__WipMod_HeavyTank__/graphics/entities/t04.png",
           width_in_frames = 1,
           height_in_frames = 4,
         }, {
-          filename = "__HeavyTank__/graphics/entities/t05.png",
+          filename = "__WipMod_HeavyTank__/graphics/entities/t05.png",
           width_in_frames = 1,
           height_in_frames = 4,
         }, {
-          filename = "__HeavyTank__/graphics/entities/t06.png",
+          filename = "__WipMod_HeavyTank__/graphics/entities/t06.png",
           width_in_frames = 1,
           height_in_frames = 4,
         }, {
-          filename = "__HeavyTank__/graphics/entities/t07.png",
+          filename = "__WipMod_HeavyTank__/graphics/entities/t07.png",
           width_in_frames = 1,
           height_in_frames = 4,
         }, {
-          filename = "__HeavyTank__/graphics/entities/t08.png",
+          filename = "__WipMod_HeavyTank__/graphics/entities/t08.png",
           width_in_frames = 1,
           height_in_frames = 4,
         }, {
-          filename = "__HeavyTank__/graphics/entities/t09.png",
+          filename = "__WipMod_HeavyTank__/graphics/entities/t09.png",
           width_in_frames = 1,
           height_in_frames = 4,
         }, {
-          filename = "__HeavyTank__/graphics/entities/t10.png",
+          filename = "__WipMod_HeavyTank__/graphics/entities/t10.png",
           width_in_frames = 1,
           height_in_frames = 4,
         }, {
-          filename = "__HeavyTank__/graphics/entities/t11.png",
+          filename = "__WipMod_HeavyTank__/graphics/entities/t11.png",
           width_in_frames = 1,
           height_in_frames = 4,
         }, {
-          filename = "__HeavyTank__/graphics/entities/t12.png",
+          filename = "__WipMod_HeavyTank__/graphics/entities/t12.png",
           width_in_frames = 1,
           height_in_frames = 4,
         }, {
-          filename = "__HeavyTank__/graphics/entities/t13.png",
+          filename = "__WipMod_HeavyTank__/graphics/entities/t13.png",
           width_in_frames = 1,
           height_in_frames = 4,
         }, {
-          filename = "__HeavyTank__/graphics/entities/t14.png",
+          filename = "__WipMod_HeavyTank__/graphics/entities/t14.png",
           width_in_frames = 1,
           height_in_frames = 4,
         }, {
-          filename = "__HeavyTank__/graphics/entities/t15.png",
+          filename = "__WipMod_HeavyTank__/graphics/entities/t15.png",
           width_in_frames = 1,
           height_in_frames = 4,
         }, {
-          filename = "__HeavyTank__/graphics/entities/t16.png",
+          filename = "__WipMod_HeavyTank__/graphics/entities/t16.png",
           width_in_frames = 1,
           height_in_frames = 4,
         }
@@ -704,7 +704,7 @@ patchTable(heavyTank, {
   sound_no_fuel =
   {
     {
-      filename = "__HeavyTank__/sound/MEXOFF2.ogg",
+      filename = "__WipMod_HeavyTank__/sound/MEXOFF2.ogg",
       volume = 0.6
     },
   },
@@ -712,17 +712,17 @@ patchTable(heavyTank, {
   {
     sound =
     {
-      filename = "__HeavyTank__/sound/DRONE3.ogg",
+      filename = "__WipMod_HeavyTank__/sound/DRONE3.ogg",
       volume = 0.6
     },
     activate_sound =
     {
-      filename = "__HeavyTank__/sound/MEXON2.ogg",
+      filename = "__WipMod_HeavyTank__/sound/MEXON2.ogg",
       volume = 0.6
     },
     deactivate_sound =
     {
-      filename = "__HeavyTank__/sound/MEXOFF2.ogg",
+      filename = "__WipMod_HeavyTank__/sound/MEXOFF2.ogg",
       volume = 0.6
     },
     match_speed_to_activity = true,
@@ -758,7 +758,7 @@ data:extend({
   {
     type = "ammo",
     name = "HeavyTank-black-hole-rocket",
-    icon = "__HeavyTank__/graphics/icons/acid-rocket.png",
+    icon = "__WipMod_HeavyTank__/graphics/icons/acid-rocket.png",
     icon_size = 32,
     ----flags = {"goes-to-main-inventory"},
     ammo_type =
@@ -811,16 +811,16 @@ data:extend({
     animation =
     {
       filename = "__base__/graphics/entity/rocket/rocket.png",
-      frame_count = 8,
-      line_length = 8,
-      width = 9,
-      height = 35,
+      frame_count = 1,
+      line_length = 1,
+      width = 20,
+      height = 60,
       shift = { 0, 0 },
       priority = "high"
     },
     shadow =
     {
-      filename = "__base__/graphics/entity/rocket/rocket-shadow.png",
+      filename = "__base__/graphics/entity/rocket/rocket-lights.png",
       frame_count = 1,
       width = 7,
       height = 24,
