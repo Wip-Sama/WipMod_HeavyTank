@@ -1,11 +1,11 @@
-{
+	{
     "name": "WipMod_HeavyTank",
-    "version": "2.0.1",
-    "factorio_version": "2.0",
+    "version": "2.1.2",
+    "factorio_version": "2.1",
     "title": "HeavyTank",
     "author": "WipMod",
     "description": "HeavyTank 2nd Gen",
     "dependencies": [
-        "base >= 2.0"
+        "base >= 2.1"
     ]
 }

@@ -40,74 +40,92 @@ data:extend
 		},
 		{
 			type = "item-subgroup",
-			name = "heavy-tank-auto",
+			name = "heavy-tank-shells-adv",
 			group = "heavy-tank-group",
 			order = "f"
 		},
 		{
 			type = "item-subgroup",
-			name = "heavy-tank-rockets",
+			name = "heavy-tank-auto",
 			group = "heavy-tank-group",
 			order = "g"
 		},
 		{
 			type = "item-subgroup",
-			name = "heavy-tank-fuel",
+			name = "heavy-tank-rockets",
 			group = "heavy-tank-group",
 			order = "h"
 		},
 		{
 			type = "item-subgroup",
-			name = "ht_equipment",
+			name = "heavy-tank-fuel",
 			group = "heavy-tank-group",
-			order = "ia"
+			order = "i"
 		},
 		{
 			type = "item-subgroup",
-			name = "ht_laser_plasma",
-			group = "heavy-tank-group",
-			order = "ib"
-		},
-		{
-			type = "item-subgroup",
-			name = "ht_shield",
+			name = "heavy-tank-antimatter",
 			group = "heavy-tank-group",
 			order = "j"
 		},
 		{
 			type = "item-subgroup",
-			name = "ht_shield_rdy",
+			name = "ht_equipment",
 			group = "heavy-tank-group",
-			order = "k"
+			order = "ka"
 		},
 		{
 			type = "item-subgroup",
-			name = "ht_autocannons_x",
+			name = "ht_laser_plasma",
+			group = "heavy-tank-group",
+			order = "kb"
+		},
+		{
+			type = "item-subgroup",
+			name = "ht_shield",
 			group = "heavy-tank-group",
 			order = "l"
 		},
 		{
 			type = "item-subgroup",
-			name = "ht_autocannons",
+			name = "ht_shield_rdy",
 			group = "heavy-tank-group",
 			order = "m"
-		},	
+		},
+		{
+			type = "item-subgroup",
+			name = "ht_autocannons_x",
+			group = "heavy-tank-group",
+			order = "n"
+		},
+		{
+			type = "item-subgroup",
+			name = "ht_autocannons",
+			group = "heavy-tank-group",
+			order = "o"
+		},
 		{
 			type = "item-subgroup",
 			name = "ht_battery",
 			group = "heavy-tank-group",
-			order = "n"
-		},	
+			order = "p"
+		},
 		{
 			type = "item-subgroup",
 			name = "ht_battery_pack",
 			group = "heavy-tank-group",
-			order = "o"
-		},			
+			order = "q"
+		},
 		{
 			type = "item-subgroup",
 			name = "ht_battery_unpack",
 			group = "heavy-tank-group",
-			order = "p"
-		},	
+			order = "r"
+		},
+		{
+			type = "item-subgroup",
+			name = "ht_ammo_info",
+			group = "heavy-tank-group",
+			order = "s"
+		},
 })

@@ -20,12 +20,12 @@ data:extend({
     energy_source =
     {
       type = "electric",
-      buffer_capacity = "500kW",
+      buffer_capacity = "500kJ",
       input_flow_limit = "1W",
       usage_priority = "primary-input"
     },
     max_shield_value = 500,
-    energy_per_shield = "1kW",
+    energy_per_shield = "1kJ",
     categories = { "steam", "diesel", "nuclear", "tank", "vehicle", "armoured-vehicle" }
   },
   ----------------------------
@@ -48,12 +48,12 @@ data:extend({
     energy_source =
     {
       type = "electric",
-      buffer_capacity = "500kW",
+      buffer_capacity = "500kJ",
       input_flow_limit = "1W",
       usage_priority = "primary-input"
     },
     max_shield_value = 500,
-    energy_per_shield = "1kW",
+    energy_per_shield = "1kJ",
     categories = { "steam", "diesel", "nuclear", "tank", "vehicle", "armoured-vehicle" }
   },
   --------------item
@@ -62,7 +62,7 @@ data:extend({
     name = "scrap-armor-unworn",
     icon = "__WipMod_HeavyTank__/graphics/equipments/shield/scrap_armor_iconV.png",
     icon_size = 32,
-    placed_as_equipment_result = "scrap-armor-unworn",
+    place_as_equipment_result = "scrap-armor-unworn",
     ----flags = {"goes-to-main-inventory"},
     subgroup = "ht_shield_rdy",
     order = "d[chargepack]-a[chargepack-1-small]",
@@ -75,7 +75,7 @@ data:extend({
     name = "scrap-armor",
     icon = "__WipMod_HeavyTank__/graphics/equipments/shield/scrap_armor_icon.png",
     icon_size = 32,
-    placed_as_equipment_result = "scrap-armor",
+    place_as_equipment_result = "scrap-armor",
     ----flags = {"goes-to-main-inventory"},
     subgroup = "ht_shield",
     order = "d[chargepack]-a[chargepack-1-small-fullycharged]",
@@ -140,12 +140,12 @@ data:extend({
     energy_source =
     {
       type = "electric",
-      buffer_capacity = "1000kW",
+      buffer_capacity = "1000kJ",
       input_flow_limit = "1W",
       usage_priority = "primary-input"
     },
     max_shield_value = 1000,
-    energy_per_shield = "1kW",
+    energy_per_shield = "1kJ",
     categories = { "steam", "diesel", "nuclear", "tank", "vehicle", "armoured-vehicle" }
   },
   ----------------------------
@@ -168,12 +168,12 @@ data:extend({
     energy_source =
     {
       type = "electric",
-      buffer_capacity = "1000kW",
+      buffer_capacity = "1000kJ",
       input_flow_limit = "1W",
       usage_priority = "primary-input"
     },
     max_shield_value = 1000,
-    energy_per_shield = "1kW",
+    energy_per_shield = "1kJ",
     categories = { "steam", "diesel", "nuclear", "tank", "vehicle", "armoured-vehicle" }
   },
   --------------item
@@ -182,7 +182,7 @@ data:extend({
     name = "steel-armor-unworn",
     icon = "__WipMod_HeavyTank__/graphics/equipments/shield/steel_armor_iconV.png",
     icon_size = 32,
-    placed_as_equipment_result = "steel-armor-unworn",
+    place_as_equipment_result = "steel-armor-unworn",
     ----flags = {"goes-to-main-inventory"},
     subgroup = "ht_shield_rdy",
     order = "d[chargepack]-a[chargepack-1-small]",
@@ -195,7 +195,7 @@ data:extend({
     name = "steel-armor",
     icon = "__WipMod_HeavyTank__/graphics/equipments/shield/steel_armor_icon.png",
     icon_size = 32,
-    placed_as_equipment_result = "steel-armor",
+    place_as_equipment_result = "steel-armor",
     ----flags = {"goes-to-main-inventory"},
     subgroup = "ht_shield",
     order = "d[chargepack]-a[chargepack-1-small-fullycharged]",
@@ -259,12 +259,12 @@ data:extend({
     energy_source =
     {
       type = "electric",
-      buffer_capacity = "1000kW",
+      buffer_capacity = "1000kJ",
       input_flow_limit = "1W",
       usage_priority = "primary-input"
     },
     max_shield_value = 5000,
-    energy_per_shield = "1kW",
+    energy_per_shield = "1kJ",
     categories = { "steam", "diesel", "nuclear", "tank", "vehicle", "armoured-vehicle" }
   },
   ----------------------------
@@ -287,12 +287,12 @@ data:extend({
     energy_source =
     {
       type = "electric",
-      buffer_capacity = "5000kW",
+      buffer_capacity = "5000kJ",
       input_flow_limit = "1W",
       usage_priority = "primary-input"
     },
     max_shield_value = 5000,
-    energy_per_shield = "1kW",
+    energy_per_shield = "1kJ",
     categories = { "steam", "diesel", "nuclear", "tank", "vehicle", "armoured-vehicle" }
   },
   --------------item
@@ -301,7 +301,7 @@ data:extend({
     name = "dark-armor-unworn",
     icon = "__WipMod_HeavyTank__/graphics/equipments/shield/dark_armor_iconV.png",
     icon_size = 32,
-    placed_as_equipment_result = "dark-armor-unworn",
+    place_as_equipment_result = "dark-armor-unworn",
     ----flags = {"goes-to-main-inventory"},
     subgroup = "ht_shield_rdy",
     order = "d[chargepack]-a[chargepack-1-small]",
@@ -314,7 +314,7 @@ data:extend({
     name = "dark-armor",
     icon = "__WipMod_HeavyTank__/graphics/equipments/shield/dark_armor_icon.png",
     icon_size = 32,
-    placed_as_equipment_result = "dark-armor",
+    place_as_equipment_result = "dark-armor",
     ----flags = {"goes-to-main-inventory"},
     subgroup = "ht_shield",
     order = "d[chargepack]-a[chargepack-1-small-fullycharged]",
@@ -325,7 +325,7 @@ data:extend({
   {
     type = "recipe",
     name = "dark-armor-unworn",
-    category = "chemistry",
+    categories = {"chemistry"},
     ingredients =
     {
       { name = "dark-armor",  amount = 1,             type = "item" },
@@ -345,7 +345,7 @@ data:extend({
   {
     type = "recipe",
     name = "dark-armor",
-    category = "chemistry",
+    categories = {"chemistry"},
     ingredients =
     {
       { name = "iron-stick",   amount = 200,       type = "item" },
@@ -383,12 +383,12 @@ data:extend({
     energy_source =
     {
       type = "electric",
-      buffer_capacity = "10000kW",
+      buffer_capacity = "10000kJ",
       input_flow_limit = "1W",
       usage_priority = "primary-input"
     },
     max_shield_value = 10000,
-    energy_per_shield = "1kW",
+    energy_per_shield = "1kJ",
     categories = { "steam", "diesel", "nuclear", "tank", "vehicle", "armoured-vehicle" }
   },
   ----------------------------
@@ -411,12 +411,12 @@ data:extend({
     energy_source =
     {
       type = "electric",
-      buffer_capacity = "10000kW",
+      buffer_capacity = "10000kJ",
       input_flow_limit = "1W",
       usage_priority = "primary-input"
     },
     max_shield_value = 10000,
-    energy_per_shield = "1kW",
+    energy_per_shield = "1kJ",
     categories = { "steam", "diesel", "nuclear", "tank", "vehicle", "armoured-vehicle" }
   },
   --------------item
@@ -425,7 +425,7 @@ data:extend({
     name = "ht-uranium-armor-unworn",
     icon = "__WipMod_HeavyTank__/graphics/equipments/shield/uranium_armor_iconV.png",
     icon_size = 32,
-    placed_as_equipment_result = "ht-uranium-armor-unworn",
+    place_as_equipment_result = "ht-uranium-armor-unworn",
     ----flags = {"goes-to-main-inventory"},
     subgroup = "ht_shield_rdy",
     order = "d[chargepack]-a[chargepack-1-small]",
@@ -438,7 +438,7 @@ data:extend({
     name = "ht-uranium-armor",
     icon = "__WipMod_HeavyTank__/graphics/equipments/shield/uranium_armor_icon.png",
     icon_size = 32,
-    placed_as_equipment_result = "ht-uranium-armor",
+    place_as_equipment_result = "ht-uranium-armor",
     ----flags = {"goes-to-main-inventory"},
     subgroup = "ht_shield",
     order = "d[chargepack]-a[chargepack-1-small-fullycharged]",
@@ -449,7 +449,7 @@ data:extend({
   {
     type = "recipe",
     name = "ht-uranium-armor-unworn",
-    category = "centrifuging",
+    categories = {"centrifuging"},
     ingredients =
     {
       { name = "ht-uranium-armor", amount = 1,  type = "item" },
@@ -469,7 +469,7 @@ data:extend({
   {
     type = "recipe",
     name = "ht-uranium-armor",
-    category = "centrifuging",
+    categories = {"centrifuging"},
     ingredients =
     {
       { name = "dark-armor-unworn", amount = 2,   type = "item" },
@@ -505,12 +505,12 @@ data:extend({
     energy_source =
     {
       type = "electric",
-      buffer_capacity = "200kW",
+      buffer_capacity = "200kJ",
       input_flow_limit = "4MW",
       usage_priority = "primary-input"
     },
     max_shield_value = 5000, --500MJ to fully charge and 125s
-    energy_per_shield = "100kW",
+    energy_per_shield = "100kJ",
     categories = { "steam", "diesel", "nuclear", "tank", "vehicle", "armoured-vehicle" }
   },
   --------------item
@@ -519,7 +519,7 @@ data:extend({
     name = "dark-nano-armor",
     icon = "__WipMod_HeavyTank__/graphics/equipments/shield/darknano.png",
     icon_size = 32,
-    placed_as_equipment_result = "dark-nano-armor",
+    place_as_equipment_result = "dark-nano-armor",
     ----flags = {"goes-to-main-inventory"},
     subgroup = "ht_shield",
     order = "d[chargepack]-a[chargepack-1-small-fullycharged]",
@@ -530,7 +530,7 @@ data:extend({
   {
     type = "recipe",
     name = "dark-nano-armor",
-    category = "advanced-crafting",
+    categories = {"advanced-crafting"},
     ingredients =
     {
       { name = "dark-armor-unworn",     amount = 1,  type = "item" },
@@ -563,12 +563,12 @@ data:extend({
     energy_source =
     {
       type = "electric",
-      buffer_capacity = "200kW",
+      buffer_capacity = "200kJ",
       input_flow_limit = "8MW",
       usage_priority = "primary-input"
     },
     max_shield_value = 10000, --1000MJ to fully charge and 125s
-    energy_per_shield = "100kW",
+    energy_per_shield = "100kJ",
     categories = { "steam", "diesel", "nuclear", "tank", "vehicle", "armoured-vehicle" }
   },
   --------------item
@@ -577,7 +577,7 @@ data:extend({
     name = "uranium-nano-armor",
     icon = "__WipMod_HeavyTank__/graphics/equipments/shield/uraniumnano.png",
     icon_size = 32,
-    placed_as_equipment_result = "uranium-nano-armor",
+    place_as_equipment_result = "uranium-nano-armor",
     subgroup = "ht_shield",
     order = "d[chargepack]-a[chargepack-1-small-fullycharged]",
     stack_size = 5,
@@ -587,7 +587,7 @@ data:extend({
   {
     type = "recipe",
     name = "uranium-nano-armor",
-    category = "advanced-crafting",
+    categories = {"advanced-crafting"},
     ingredients =
     {
       { name = "ht-uranium-armor-unworn", amount = 1,   type = "item" },
@@ -615,12 +615,12 @@ data:extend({
     energy_source =
     {
       type = "electric",
-      buffer_capacity = "200kW",
+      buffer_capacity = "200kJ",
       input_flow_limit = "16MW",
       usage_priority = "primary-input"
     },
     max_shield_value = 20000,
-    energy_per_shield = "95kW",
+    energy_per_shield = "95kJ",
     categories = { "steam", "diesel", "nuclear", "tank", "vehicle", "armoured-vehicle" }
   },
   --------------item
@@ -629,7 +629,7 @@ data:extend({
     name = "uranium-nano-armor-x2",
     icon = "__WipMod_HeavyTank__/graphics/equipments/shield/nano-x2-icon.png",
     icon_size = 32,
-    placed_as_equipment_result = "uranium-nano-armor-x2",
+    place_as_equipment_result = "uranium-nano-armor-x2",
     subgroup = "ht_shield",
     order = "d[chargepack]-a[chargepack-1-small-fullycharged]",
     stack_size = 5,
@@ -668,12 +668,12 @@ data:extend({
     energy_source =
     {
       type = "electric",
-      buffer_capacity = "200kW",
+      buffer_capacity = "200kJ",
       input_flow_limit = "24MW",
       usage_priority = "primary-input"
     },
     max_shield_value = 30000,
-    energy_per_shield = "90kW",
+    energy_per_shield = "90kJ",
     categories = { "steam", "diesel", "nuclear", "tank", "vehicle", "armoured-vehicle" }
   },
   --------------item
@@ -682,7 +682,7 @@ data:extend({
     name = "uranium-nano-armor-x3",
     icon = "__WipMod_HeavyTank__/graphics/equipments/shield/nano-x3-icon.png",
     icon_size = 32,
-    placed_as_equipment_result = "uranium-nano-armor-x3",
+    place_as_equipment_result = "uranium-nano-armor-x3",
     subgroup = "ht_shield_rdy",
     order = "d[chargepack]-a[chargepack-1-small-fullycharged]",
     stack_size = 5,
@@ -719,12 +719,12 @@ data:extend({
     energy_source =
     {
       type = "electric",
-      buffer_capacity = "200kW",
+      buffer_capacity = "200kJ",
       input_flow_limit = "32MW",
       usage_priority = "primary-input"
     },
     max_shield_value = 40000,
-    energy_per_shield = "80kW",
+    energy_per_shield = "80kJ",
     categories = { "steam", "diesel", "nuclear", "tank", "vehicle", "armoured-vehicle" }
   },
   --------------item
@@ -733,7 +733,7 @@ data:extend({
     name = "uranium-nano-armor-x4",
     icon = "__WipMod_HeavyTank__/graphics/equipments/shield/nano-x4-icon.png",
     icon_size = 32,
-    placed_as_equipment_result = "uranium-nano-armor-x4",
+    place_as_equipment_result = "uranium-nano-armor-x4",
     subgroup = "ht_shield_rdy",
     order = "d[chargepack]-a[chargepack-1-small-fullycharged]",
     stack_size = 5,
@@ -770,12 +770,12 @@ data:extend({
     energy_source =
     {
       type = "electric",
-      buffer_capacity = "200kW",
+      buffer_capacity = "200kJ",
       input_flow_limit = "40MW",
       usage_priority = "primary-input"
     },
     max_shield_value = 50000,
-    energy_per_shield = "70kW",
+    energy_per_shield = "70kJ",
     categories = { "steam", "diesel", "nuclear", "tank", "vehicle", "armoured-vehicle" }
   },
   --------------item
@@ -784,7 +784,7 @@ data:extend({
     name = "uranium-nano-armor-x5",
     icon = "__WipMod_HeavyTank__/graphics/equipments/shield/nano-x5-icon.png",
     icon_size = 32,
-    placed_as_equipment_result = "uranium-nano-armor-x5",
+    place_as_equipment_result = "uranium-nano-armor-x5",
     subgroup = "ht_shield_rdy",
     order = "d[chargepack]-a[chargepack-1-small-fullycharged]",
     stack_size = 5,

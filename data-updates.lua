@@ -20,4 +20,4 @@ else
   data.raw.car["HeavyTank_scrap_tank"].equipment_grid = "HeavyTank-tank-scrap-grid"
 end
 
---  data.raw.car["bob-tank-2"].equipment_grid = "bob-tank-2" --useless stuff
+--  data.raw.car["bob-tank-2"].equipment_grid = "bob-tank-2" useless stuff

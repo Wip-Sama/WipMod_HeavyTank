@@ -177,34 +177,4 @@ data:extend({
     order = "e",
     stack_size = 1
   },
-  ---------------------------------------------------------------------------------------------------------------
-  -------------------------------------Dump and Pump---------------------------------------------------------------
-  -----------------------------------------------------------------------------------
-
-
-
-  -- {
-  -- type = "item",
-  -- name = "offshore-dump",
-  -- icon = "__base__/graphics/icons/offshore-pump.png",
-  -- icon_size = 32,
-  --  flags = {"goes-to-quickbar"},
-  -- subgroup = "extraction-machine",
-  -- order = "b[fluids]-a[offshore-pump]",
-  -- place_result = "offshore-dump",
-  -- stack_size = 20
-  -- },
-
-  {
-    type = "item",
-    name = "deep-pump",
-    icon = "__base__/graphics/icons/offshore-pump.png",
-    icon_size = 64,
-    --flags = {"goes-to-quickbar"},
-    subgroup = "heavy-tank-fuel",
-    order = "b[fluids]-a[offshore-pump]",
-    place_result = "deep-pump",
-    stack_size = 20
-  },
-
 })

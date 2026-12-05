@@ -1,4 +1,42 @@
 ---------------------------------------------------------------------------------------------------
+Version: 2.1.2
+Date: 29/09/2026
+  Changes:
+    - better braking force
+    - changes fuel categories. Heavy tank accepts nuclear fuel and scrap tank does not. AM fuel cell has slightly higher top speed
+  Bugfixes:
+    - do not load space age stuff when space aga not enabled
+    - fix fuel categories LUA change
+---------------------------------------------------------------------------------------------------
+Version: 2.1.1
+Date: 29/06/2026
+  Changes:
+    - updated to 2.1
+    - increased cost of technologies
+    - changed cost of items and technologies when Space Age is enabled
+    - changed sorting in menus to be more logical
+    - improved graphics for acid and storm ammo
+---------------------------------------------------------------------------------------------------
+Version: 2.0.2
+Date: 01/11/2025
+  Changes:
+    - Experimental tank and generator only burns Iodine and antimatter cells to encourage using them and not rely on nuclear fuel
+    - Deep water recipe in Chemical plant instead of Deep water pump
+    - Heavy Tank technologies are more expensive to balance the high strength of the tanks
+    - Some high tier items have lower stacks (hadron collider, cannons, battery packs)
+    - 120mm cannon atomic shell leaves crater as vanilla atomic rocket does
+  Bugfixes:
+    - More fixes for Factorio 2.0
+    - Missing graphics on load
+    - Equipment can now be added to tanks
+    - Generator equipment can now burn fuel again
+    - Missing graphics for hadron collider
+    - Deep water recipe
+    - Tanks fuels
+    - Missing strings
+    - Fire projectile graphics and animation speed
+    - some other minor stuff
+---------------------------------------------------------------------------------------------------
 Version: 2.0.1
 Date: 12/11/2024
   Bugfixes:

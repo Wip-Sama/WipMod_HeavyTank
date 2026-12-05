@@ -1,17 +1,4 @@
-data:extend(
-  {
-    {
-      type = "ammo-category",
-      name = "ht-energy-turret"
-    },
-  }
-)
-
-
-
 data:extend({
-
-
 
   --------------item-----------
   {
@@ -19,44 +6,44 @@ data:extend({
     name = "ht-plasma-mk1",
     icon = "__WipMod_HeavyTank__/graphics/equipments/plasma/icon-mk1.png",
     icon_size = 32,
-    placed_as_equipment_result = "ht-plasma-mk1",
+    place_as_equipment_result = "ht-plasma-mk1",
     ----flags = {"goes-to-main-inventory"},
     subgroup = "ht_laser_plasma",
     order = "d[active-defense]-a[personal-laser-defense-equipment]",
-    stack_size = 20
+    stack_size = 5
   },
   {
     type = "item",
     name = "ht-plasma-mk2",
     icon = "__WipMod_HeavyTank__/graphics/equipments/plasma/icon-mk2.png",
     icon_size = 32,
-    placed_as_equipment_result = "ht-plasma-mk2",
+    place_as_equipment_result = "ht-plasma-mk2",
     ----flags = {"goes-to-main-inventory"},
     subgroup = "ht_laser_plasma",
     order = "d[active-defense]-a[personal-laser-defense-equipment]",
-    stack_size = 20
+    stack_size = 5
   },
   {
     type = "item",
     name = "ht-plasma-mk3",
     icon = "__WipMod_HeavyTank__/graphics/equipments/plasma/icon-mk3.png",
     icon_size = 32,
-    placed_as_equipment_result = "ht-plasma-mk3",
+    place_as_equipment_result = "ht-plasma-mk3",
     ----flags = {"goes-to-main-inventory"},
     subgroup = "ht_laser_plasma",
     order = "d[active-defense]-a[personal-laser-defense-equipment]",
-    stack_size = 20
+    stack_size = 5
   },
   {
     type = "item",
     name = "ht-plasma-mk4",
     icon = "__WipMod_HeavyTank__/graphics/equipments/plasma/icon-mk4.png",
     icon_size = 32,
-    placed_as_equipment_result = "ht-plasma-mk4",
+    place_as_equipment_result = "ht-plasma-mk4",
     ----flags = {"goes-to-main-inventory"},
     subgroup = "ht_laser_plasma",
     order = "d[active-defense]-a[personal-laser-defense-equipment]",
-    stack_size = 20
+    stack_size = 5
   },
   ----------------------------------recipe
 
@@ -154,7 +141,7 @@ data:extend({
     energy_source = {
       type = "electric",
       usage_priority = "secondary-input",
-      buffer_capacity = "30MW"
+      buffer_capacity = "30MJ"
     },
     attack_parameters = {
       type = "projectile",
@@ -168,8 +155,8 @@ data:extend({
       sound = { filename = "__base__/sound/fight/pulse.ogg", volume = 0.25 },
       ammo_type = {
         type = "projectile",
-        category = "ht-energy-turret",
-        energy_consumption = "10000kW", ------------<<<<<<
+        categories = {"ht-energy-turret"},
+        energy_consumption = "10MJ", ------------<<<<<<
         speed = 1,
         action =
         { {
@@ -201,7 +188,7 @@ data:extend({
     energy_source = {
       type = "electric",
       usage_priority = "secondary-input",
-      buffer_capacity = "38MW"
+      buffer_capacity = "38MJ"
     },
     attack_parameters = {
       type = "projectile",
@@ -215,8 +202,8 @@ data:extend({
       sound = { filename = "__base__/sound/fight/pulse.ogg", volume = 0.25 },
       ammo_type = {
         type = "projectile",
-        category = "ht-energy-turret",
-        energy_consumption = "12500kW", ------------<<<<<<
+        categories = {"ht-energy-turret"},
+        energy_consumption = "12500kJ", ------------<<<<<<
         speed = 1,
         action =
         { {
@@ -248,7 +235,7 @@ data:extend({
     energy_source = {
       type = "electric",
       usage_priority = "secondary-input",
-      buffer_capacity = "60MW"
+      buffer_capacity = "60MJ"
     },
     attack_parameters = {
       type = "projectile",
@@ -262,8 +249,8 @@ data:extend({
       sound = { filename = "__base__/sound/fight/pulse.ogg", volume = 0.25 },
       ammo_type = {
         type = "projectile",
-        category = "ht-energy-turret",
-        energy_consumption = "20000kW", ------------<<<<<<
+        categories = {"ht-energy-turret"},
+        energy_consumption = "20MJ", ------------<<<<<<
         speed = 1,
         action =
         { {
@@ -295,7 +282,7 @@ data:extend({
     energy_source = {
       type = "electric",
       usage_priority = "secondary-input",
-      buffer_capacity = "75MW"
+      buffer_capacity = "75MJ"
     },
     attack_parameters = {
       type = "projectile",
@@ -309,8 +296,8 @@ data:extend({
       sound = { filename = "__base__/sound/fight/pulse.ogg", volume = 0.25 },
       ammo_type = {
         type = "projectile",
-        category = "ht-energy-turret",
-        energy_consumption = "25000kW", ------------<<<<<<
+        categories = {"ht-energy-turret"},
+        energy_consumption = "25MJ", ------------<<<<<<
         speed = 1,
         action =
         { {
@@ -335,6 +322,7 @@ data:extend({
     type = "projectile",
     name = "ht-plasma-projectile-mk1",
     flags = { "not-on-map" },
+		hidden_in_factoriopedia = true,
     acceleration = 0,
     action =
     { {
@@ -405,11 +393,11 @@ data:extend({
     name = "gatling-laser-mk1",
     icon = "__WipMod_HeavyTank__/graphics/equipments/laser-mk1-icon.png",
     icon_size = 32,
-    placed_as_equipment_result = "gatling-laser-mk1",
+    place_as_equipment_result = "gatling-laser-mk1",
     ----flags = {"goes-to-main-inventory"},
     subgroup = "ht_laser_plasma",
     order = "d[active-defense]-a[personal-laser-defense-equipment]",
-    stack_size = 20
+    stack_size = 5
   },
   ------------------
   {
@@ -417,11 +405,11 @@ data:extend({
     name = "gatling-laser-mk2",
     icon = "__WipMod_HeavyTank__/graphics/equipments/laser-mk2-icon.png",
     icon_size = 32,
-    placed_as_equipment_result = "gatling-laser-mk2",
+    place_as_equipment_result = "gatling-laser-mk2",
     ----flags = {"goes-to-main-inventory"},
     subgroup = "ht_laser_plasma",
     order = "d[active-defense]-a[personal-laser-defense-equipment]",
-    stack_size = 20
+    stack_size = 5
   },
   ------------------
   {
@@ -429,11 +417,11 @@ data:extend({
     name = "gatling-laser-mk3",
     icon = "__WipMod_HeavyTank__/graphics/equipments/laser-mk3-icon.png",
     icon_size = 32,
-    placed_as_equipment_result = "gatling-laser-mk3",
+    place_as_equipment_result = "gatling-laser-mk3",
     ----flags = {"goes-to-main-inventory"},
     subgroup = "ht_laser_plasma",
     order = "d[active-defense]-a[personal-laser-defense-equipment]",
-    stack_size = 20
+    stack_size = 5
   },
 
   ------------------
@@ -442,11 +430,11 @@ data:extend({
     name = "gatling-laser-mk4",
     icon = "__WipMod_HeavyTank__/graphics/equipments/laser-mk4-icon.png",
     icon_size = 32,
-    placed_as_equipment_result = "gatling-laser-mk4",
+    place_as_equipment_result = "gatling-laser-mk4",
     ----flags = {"goes-to-main-inventory"},
     subgroup = "ht_laser_plasma",
     order = "d[active-defense]-a[personal-laser-defense-equipment]",
-    stack_size = 20
+    stack_size = 5
   },
   ----------------------------------recipe
 
@@ -554,7 +542,7 @@ data:extend({
     {
       type = "electric",
       usage_priority = "secondary-input",
-      buffer_capacity = "10MW"
+      buffer_capacity = "10MJ"
     },
     attack_parameters =
     {
@@ -573,8 +561,8 @@ data:extend({
       ammo_type =
       {
         type = "projectile",
-        category = "ht-energy-turret",
-        energy_consumption = "1000kW",
+        categories = {"ht-energy-turret"},
+        energy_consumption = "1MJ",
         speed = 1,
         action =
         {
@@ -624,7 +612,7 @@ data:extend({
     {
       type = "electric",
       usage_priority = "secondary-input",
-      buffer_capacity = "30MW"
+      buffer_capacity = "30MJ"
     },
     attack_parameters =
     {
@@ -643,8 +631,8 @@ data:extend({
       ammo_type =
       {
         type = "projectile",
-        category = "ht-energy-turret",
-        energy_consumption = "1500kW",
+        categories = {"ht-energy-turret"},
+        energy_consumption = "1500kJ",
         speed = 1,
         action =
         {
@@ -694,7 +682,7 @@ data:extend({
     {
       type = "electric",
       usage_priority = "secondary-input",
-      buffer_capacity = "150MW"
+      buffer_capacity = "60MJ"
     },
     attack_parameters =
     {
@@ -713,8 +701,8 @@ data:extend({
       ammo_type =
       {
         type = "projectile",
-        category = "ht-energy-turret",
-        energy_consumption = "2000kW",
+        categories = {"ht-energy-turret"},
+        energy_consumption = "2MJ",
         speed = 1,
         action =
         {
@@ -765,7 +753,7 @@ data:extend({
     {
       type = "electric",
       usage_priority = "secondary-input",
-      buffer_capacity = "90MW"
+      buffer_capacity = "90MJ"
     },
     attack_parameters =
     {
@@ -784,8 +772,8 @@ data:extend({
       ammo_type =
       {
         type = "projectile",
-        category = "ht-energy-turret",
-        energy_consumption = "2500kW",
+        categories = {"ht-energy-turret"},
+        energy_consumption = "2500kJ",
         speed = 1,
         action =
         {
@@ -822,7 +810,7 @@ data:extend({
     type = "explosion",
     name = "yellow-beam",
     flags = { "not-on-map" },
-
+		hidden_in_factoriopedia = true,
     rotate = true,
     beam = true,
     animations =
@@ -846,7 +834,7 @@ data:extend({
     type = "explosion",
     name = "red-beam",
     flags = { "not-on-map" },
-
+		hidden_in_factoriopedia = true,
     rotate = true,
     beam = true,
     animations =
@@ -870,7 +858,7 @@ data:extend({
     type = "explosion",
     name = "blue-beam",
     flags = { "not-on-map" },
-
+		hidden_in_factoriopedia = true,
     rotate = true,
     beam = true,
     animations =
@@ -894,7 +882,7 @@ data:extend({
     type = "explosion",
     name = "green-beam",
     flags = { "not-on-map" },
-
+		hidden_in_factoriopedia = true,
     rotate = true,
     beam = true,
     animations =

@@ -1,10 +1,31 @@
-data:extend(
+	data:extend(
 	{
 		--------------------------------------------------
 		{
 			type = "ammo-category",
-			name = "HeavyTank-cannon-shell"
+			name = "HeavyTank-cannon-shell",
+			icon = "__WipMod_HeavyTank__/graphics/icons/ammo-cannon-shell.png",
+			icon_size = 32,
+			subgroup = "ht_ammo_info",
+			order = "a"
 		},
+		{
+			type = "ammo-category",
+			name = "HeavyTank-autocannon-shell",
+			icon = "__WipMod_HeavyTank__/graphics/icons/ammo-autocannon-shell.png",
+			icon_size = 32,
+			subgroup = "ht_ammo_info",
+			order = "b"
+		},
+		{
+      type = "ammo-category",
+      name = "ht-energy-turret",
+			icon = "__WipMod_HeavyTank__/graphics/icons/ammo-energy-turret.png",
+			--icon_size = 32,
+			subgroup = "ht_ammo_info",
+			order = "c"
+    },
+
 		--------------------------------------------------
 		----------------------------------------------------vvvvvvvvvvv New Ammo
 		----------------------------------------------------
@@ -13,10 +34,11 @@ data:extend(
 			name = "HeavyTank-plasma-cannon-shell",
 			icon = "__WipMod_HeavyTank__/graphics/icons/120shells/7-plasmashells.png",
 			icon_size = 32,
+			hidden_in_factoriopedia = true,
 			ammo_category = "HeavyTank-cannon-shell",
 			ammo_type =
 			{
-				category = "HeavyTank-cannon-shell",
+				categories = {"HeavyTank-cannon-shell"},
 				target_type = "direction",
 				action =
 				{
@@ -48,10 +70,11 @@ data:extend(
 			name = "HeavyTank-concussive-cannon-shell",
 			icon = "__WipMod_HeavyTank__/graphics/icons/120shells/6-concussiveshells.png",
 			icon_size = 32,
+			hidden_in_factoriopedia = true,
 			ammo_category = "HeavyTank-cannon-shell",
 			ammo_type =
 			{
-				category = "HeavyTank-cannon-shell",
+				categories = {"HeavyTank-cannon-shell"},
 				target_type = "direction",
 				action =
 				{
@@ -82,10 +105,11 @@ data:extend(
 			name = "HeavyTank-uranium-cluster-shell",
 			icon = "__WipMod_HeavyTank__/graphics/icons/120shells/9-uraniumclustershells.png",
 			icon_size = 32,
+			hidden_in_factoriopedia = true,
 			ammo_category = "HeavyTank-cannon-shell",
 			ammo_type =
 			{
-				category = "HeavyTank-cannon-shell",
+				categories = {"HeavyTank-cannon-shell"},
 				target_type = "direction",
 				action =
 				{
@@ -116,10 +140,11 @@ data:extend(
 			name = "HeavyTank-uranium-piercing-cannon-shell",
 			icon = "__WipMod_HeavyTank__/graphics/icons/120shells/10-uraniumpiercingshells.png",
 			icon_size = 32,
+			hidden_in_factoriopedia = true,
 			ammo_category = "HeavyTank-cannon-shell",
 			ammo_type =
 			{
-				category = "HeavyTank-cannon-shell",
+				categories = {"HeavyTank-cannon-shell"},
 				target_type = "direction",
 				action =
 				{
@@ -151,11 +176,12 @@ data:extend(
 			name = "HeavyTank-crude-cannon-shell",
 			icon = "__WipMod_HeavyTank__/graphics/icons/120shells/1-coalshells.png",
 			icon_size = 32,
+			hidden_in_factoriopedia = true,
 			----flags = {"goes-to-main-inventory"},
 			ammo_category = "HeavyTank-cannon-shell",
 			ammo_type =
 			{
-				category = "HeavyTank-cannon-shell",
+				categories = {"HeavyTank-cannon-shell"},
 				target_type = "direction",
 				action =
 				{
@@ -186,11 +212,12 @@ data:extend(
 			name = "HeavyTank-cluster-shell",
 			icon = "__WipMod_HeavyTank__/graphics/icons/120shells/4-clustershells.png",
 			icon_size = 32,
+			hidden_in_factoriopedia = true,
 			----flags = {"goes-to-main-inventory"},
 			ammo_category = "HeavyTank-cannon-shell",
 			ammo_type =
 			{
-				category = "HeavyTank-cannon-shell",
+				categories = {"HeavyTank-cannon-shell"},
 				target_type = "direction",
 				action =
 				{
@@ -222,11 +249,12 @@ data:extend(
 			name = "HeavyTank-basic-cannon-shell",
 			icon = "__WipMod_HeavyTank__/graphics/icons/120shells/2-normalshells.png",
 			icon_size = 32,
+			hidden_in_factoriopedia = true,
 			----flags = {"goes-to-main-inventory"},
 			ammo_category = "HeavyTank-cannon-shell",
 			ammo_type =
 			{
-				category = "HeavyTank-cannon-shell",
+				categories = {"HeavyTank-cannon-shell"},
 				target_type = "direction",
 				action =
 				{
@@ -260,11 +288,12 @@ data:extend(
 			name = "HeavyTank-explosive-cannon-shell",
 			icon = "__WipMod_HeavyTank__/graphics/icons/120shells/3-explosiveshells.png",
 			icon_size = 32,
+			hidden_in_factoriopedia = true,
 			----flags = {"goes-to-main-inventory"},
 			ammo_category = "HeavyTank-cannon-shell",
 			ammo_type =
 			{
-				category = "HeavyTank-cannon-shell",
+				categories = {"HeavyTank-cannon-shell"},
 				target_type = "direction",
 				action =
 				{
@@ -296,11 +325,12 @@ data:extend(
 			name = "HeavyTank-piercing-cannon-shell",
 			icon = "__WipMod_HeavyTank__/graphics/icons/120shells/5-piercingshells.png",
 			icon_size = 32,
+			hidden_in_factoriopedia = true,
 			----flags = {"goes-to-main-inventory"},
 			ammo_category = "HeavyTank-cannon-shell",
 			ammo_type =
 			{
-				category = "HeavyTank-cannon-shell",
+				categories = {"HeavyTank-cannon-shell"},
 				target_type = "direction",
 				action =
 				{
@@ -332,11 +362,12 @@ data:extend(
 			name = "HeavyTank-uranium-cannon-shell",
 			icon = "__WipMod_HeavyTank__/graphics/icons/120shells/8-uraniumshells.png",
 			icon_size = 32,
+			hidden_in_factoriopedia = true,
 			----flags = {"goes-to-main-inventory"},
 			ammo_category = "HeavyTank-cannon-shell",
 			ammo_type =
 			{
-				category = "HeavyTank-cannon-shell",
+				categories = {"HeavyTank-cannon-shell"},
 				target_type = "direction",
 				action =
 				{
@@ -367,11 +398,12 @@ data:extend(
 			name = "HeavyTank-atomic-cannon-shell",
 			icon = "__WipMod_HeavyTank__/graphics/icons/120shells/11-atomicshells.png",
 			icon_size = 32,
+			hidden_in_factoriopedia = true,
 			----flags = {"goes-to-main-inventory"},
 			ammo_category = "HeavyTank-cannon-shell",
 			ammo_type =
 			{
-				category = "HeavyTank-cannon-shell",
+				categories = {"HeavyTank-cannon-shell"},
 				cooldown_modifier = 5,
 				target_type = "direction",
 				action =
@@ -400,21 +432,18 @@ data:extend(
 		--------------------------------------------------------------------------------------
 		--------------------------------------------------------------------------------------
 		--------------------------------------------------------------------------------------
-		{
-			type = "ammo-category",
-			name = "HeavyTank-autocannon-shell"
-		},
 
 		{
 			type = "ammo",
 			name = "HeavyTank-crude-autocannon-shell",
 			icon = "__WipMod_HeavyTank__/graphics/icons/25mm-crude-autocannon-mag.png",
 			icon_size = 32,
+			hidden_in_factoriopedia = true,
 			----flags = {"goes-to-main-inventory"},
-			ammo_category = "HeavyTank-cannon-shell",
+			ammo_category = "HeavyTank-autocannon-shell",
 			ammo_type =
 			{
-				category = "HeavyTank-autocannon-shell",
+				categories = {"HeavyTank-autocannon-shell"},
 				--			target_type = "direction",
 				action =
 				{
@@ -444,11 +473,12 @@ data:extend(
 			name = "HeavyTank-autocannon-shell",
 			icon = "__WipMod_HeavyTank__/graphics/icons/25mm-autocannon-mag.png",
 			icon_size = 32,
+			hidden_in_factoriopedia = true,
 			----flags = {"goes-to-main-inventory"},
-			ammo_category = "HeavyTank-cannon-shell",
+			ammo_category = "HeavyTank-autocannon-shell",
 			ammo_type =
 			{
-				category = "HeavyTank-autocannon-shell",
+				categories = {"HeavyTank-autocannon-shell"},
 				--			target_type = "direction",
 				action =
 				{
@@ -477,11 +507,12 @@ data:extend(
 			name = "HeavyTank-fire-autocannon-shell",
 			icon = "__WipMod_HeavyTank__/graphics/icons/25mm-autocannon-mag-fire.png",
 			icon_size = 32,
+			hidden_in_factoriopedia = true,
 			----flags = {"goes-to-main-inventory"},
-			ammo_category = "HeavyTank-cannon-shell",
+			ammo_category = "HeavyTank-autocannon-shell",
 			ammo_type =
 			{
-				category = "HeavyTank-autocannon-shell",
+				categories = {"HeavyTank-autocannon-shell"},
 				action =
 				{
 					type = "direct",
@@ -509,11 +540,12 @@ data:extend(
 			name = "HeavyTank-acid-autocannon-shell",
 			icon = "__WipMod_HeavyTank__/graphics/icons/25mm-autocannon-mag-acid.png",
 			icon_size = 32,
+			hidden_in_factoriopedia = true,
 			----flags = {"goes-to-main-inventory"},
-			ammo_category = "HeavyTank-cannon-shell",
+			ammo_category = "HeavyTank-autocannon-shell",
 			ammo_type =
 			{
-				category = "HeavyTank-autocannon-shell",
+				categories = {"HeavyTank-autocannon-shell"},
 				action =
 				{
 					type = "direct",
@@ -546,11 +578,12 @@ data:extend(
 			name = "HeavyTank-multi-rocket",
 			icon = "__WipMod_HeavyTank__/graphics/icons/hexplosive-rocket.png",
 			icon_size = 32,
+			hidden_in_factoriopedia = true,
 			----flags = {"goes-to-main-inventory"},
 			ammo_category = "rocket",
 			ammo_type =
 			{
-				category = "rocket",
+				categories = {"rocket"},
 				target_type = "position",
 				action =
 				{
@@ -577,11 +610,12 @@ data:extend(
 			name = "HeavyTank-multi-acid-rocket",
 			icon = "__WipMod_HeavyTank__/graphics/icons/acid-rocket.png",
 			icon_size = 32,
+			hidden_in_factoriopedia = true,
 			----flags = {"goes-to-main-inventory"},
 			ammo_category = "rocket",
 			ammo_type =
 			{
-				category = "rocket",
+				categories = {"rocket"},
 				target_type = "position",
 				action =
 				{
@@ -607,11 +641,12 @@ data:extend(
 			name = "HeavyTank-multi-napalm-rocket",
 			icon = "__WipMod_HeavyTank__/graphics/icons/napalm-rocket.png",
 			icon_size = 32,
+			hidden_in_factoriopedia = true,
 			----flags = {"goes-to-main-inventory"},
 			ammo_category = "rocket",
 			ammo_type =
 			{
-				category = "rocket",
+				categories = {"rocket"},
 				target_type = "position",
 				action =
 				{
@@ -637,11 +672,12 @@ data:extend(
 			name = "HeavyTank-multi-storm-rocket",
 			icon = "__WipMod_HeavyTank__/graphics/icons/storm-rocket.png",
 			icon_size = 32,
+			hidden_in_factoriopedia = true,
 			--flags = {"goes-to-quickbar"},
 			ammo_category = "rocket",
 			ammo_type =
 			{
-				category = "rocket",
+				categories = {"rocket"},
 				target_type = "position",
 				action =
 				{
@@ -658,7 +694,7 @@ data:extend(
 				}
 			},
 			subgroup = "heavy-tank-rockets",
-			order = "k",
+			order = "a[basic-clips]-b[piercing-rounds-magazine]",
 			stack_size = 100
 		},
 		--------------------------------
@@ -667,11 +703,12 @@ data:extend(
 			name = "HeavyTank-uranium-rocket",
 			icon = "__WipMod_HeavyTank__/graphics/icons/ht-uranium-rocket-icon.png",
 			icon_size = 32,
+			hidden_in_factoriopedia = true,
 			----flags = {"goes-to-main-inventory"},
 			ammo_category = "rocket",
 			ammo_type =
 			{
-				category = "rocket",
+				categories = {"rocket"},
 				target_type = "position",
 				action =
 				{
@@ -699,10 +736,10 @@ data:extend(
 			icon_size = 64,
 			--flags = {"goes-to-quickbar"},
 			damage_radius = 6,
-			subgroup = "heavy-tank-auto",
+			subgroup = "heavy-tank-rockets",
 			order = "f[land-mine]",
 			place_result = "normal-land-mine",
-			stack_size = 500,
+			stack_size = 100,
 			trigger_radius = 2.5
 		},
 		--------------------++++++++
@@ -729,25 +766,27 @@ data:extend(
 			dying_explosion = "explosion-hit",
 			picture_safe =
 			{
-				filename = "__base__/graphics/entity/land-mine/land-mine.png",
-				priority = "medium",
-				width = 32,
-				height = 32
-			},
-			picture_set =
-			{
-				filename = "__base__/graphics/entity/land-mine/land-mine-set.png",
-				priority = "medium",
-				width = 32,
-				height = 32
-			},
-			picture_set_enemy =
-			{
-				filename = "__base__/graphics/entity/land-mine/land-mine-set-enemy.png",
-				priority = "medium",
-				width = 32,
-				height = 32
-			},
+	      filename = "__base__/graphics/entity/land-mine/land-mine.png",
+	      priority = "medium",
+	      width = 64,
+	      height = 64,
+	      scale = 0.5
+	    },
+	    picture_set =
+	    {
+	      filename = "__base__/graphics/entity/land-mine/land-mine-set.png",
+	      priority = "medium",
+	      width = 64,
+	      height = 64,
+	      scale = 0.5
+	    },
+	    picture_set_enemy =
+	    {
+	      filename = "__base__/graphics/entity/land-mine/land-mine-set-enemy.png",
+	      priority = "medium",
+	      width = 32,
+	      height = 32
+	    },
 			trigger_radius = 2.5,
 			ammo_category = "landmine",
 			action =
@@ -803,10 +842,10 @@ data:extend(
 			icon_size = 32,
 			--flags = {"goes-to-quickbar"},
 			damage_radius = 8,
-			subgroup = "heavy-tank-auto",
+			subgroup = "heavy-tank-rockets",
 			order = "f[land-mine]",
 			place_result = "heavy-land-mine",
-			stack_size = 500,
+			stack_size = 100,
 			trigger_radius = 3
 		},
 		------  +++++
@@ -835,14 +874,16 @@ data:extend(
 				filename = "__WipMod_HeavyTank__/graphics/icons/heavy_mine.png",
 				priority = "medium",
 				width = 48,
-				height = 48
+				height = 48,
+				scale = 0.7
 			},
 			picture_set =
 			{
 				filename = "__WipMod_HeavyTank__/graphics/icons/heavy_mine_set.png",
 				priority = "medium",
 				width = 48,
-				height = 48
+				height = 48,
+				scale = 0.7
 			},
 			picture_set_enemy =
 			{
@@ -903,6 +944,7 @@ data:extend(
 			type = "explosion",
 			name = "120mm-muzzle-fire1",
 			flags = { "not-on-map" },
+			hidden_in_factoriopedia = true,
 			animations =
 			{
 				{
@@ -930,6 +972,7 @@ data:extend(
 			type = "explosion",
 			name = "120mm-muzzle-fire2",
 			flags = { "not-on-map" },
+			hidden_in_factoriopedia = true,
 			animations =
 			{
 				{

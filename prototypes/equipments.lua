@@ -8,7 +8,7 @@ data:extend({
     name = "upgraded-reactor",
     icon = "__WipMod_HeavyTank__/graphics/equipments/upgraded_reactor.png",
     icon_size = 32,
-    placed_as_equipment_result = "upgraded-reactor",
+    place_as_equipment_result = "upgraded-reactor",
     ----flags = { "goes-to-main-inventory" },
     subgroup = "ht_equipment",
     order = "c",
@@ -18,7 +18,7 @@ data:extend({
   {
     type = "recipe",
     name = "upgraded-reactor",
-    category = "advanced-crafting",
+    categories = {"advanced-crafting"},
     ingredients =
     {
       { name = "low-density-structure", amount = 100, type = "item" },
@@ -51,11 +51,18 @@ data:extend({
       height = 3,
       type = "full"
     },
+		energy_source = {
+			type = "electric",
+			usage_priority = "secondary-output"
+  	},
+		burner = {
+			type = "burner",
+			fuel_categories = {"nuclear"},
+			effectivity = 1,
+			fuel_inventory_size = 2,
+			burnt_inventory_size = 2
+		},
 
-    energy_source = {
-      type = "electric",
-      usage_priority = "secondary-output"
-    },
     power = "50MW",
     categories = { "nuclear" }
   },
@@ -66,7 +73,7 @@ data:extend({
     name = "secundary-reactor",
     icon = "__WipMod_HeavyTank__/graphics/equipments/secondary_reactor.png",
     icon_size = 32,
-    placed_as_equipment_result = "secundary-reactor",
+    place_as_equipment_result = "secundary-reactor",
     ----flags = { "goes-to-main-inventory" },
     subgroup = "ht_equipment",
     order = "b",
@@ -76,7 +83,7 @@ data:extend({
   {
     type = "recipe",
     name = "secundary-reactor",
-    category = "advanced-crafting",
+    categories = {"advanced-crafting"},
     ingredients =
     {
       { name = "steel-plate",      amount = 250, type = "item" },
@@ -114,6 +121,13 @@ data:extend({
       type = "electric",
       usage_priority = "secondary-output"
     },
+		burner = {
+			type = "burner",
+			fuel_categories = {"nuclear"},
+			effectivity = 1,
+			fuel_inventory_size = 2,
+			burnt_inventory_size = 2
+		},
     power = "10MW",
     categories = { "nuclear" }
   },
@@ -123,7 +137,7 @@ data:extend({
     name = "diesel-generator",
     icon = "__WipMod_HeavyTank__/graphics/equipments/diesel_engine_generator.png",
     icon_size = 32,
-    placed_as_equipment_result = "diesel-generator",
+    place_as_equipment_result = "diesel-generator",
     --flags = { "goes-to-main-inventory" },
     subgroup = "ht_equipment",
     order = "a",
@@ -133,7 +147,7 @@ data:extend({
   {
     type = "recipe",
     name = "diesel-generator",
-    category = "advanced-crafting",
+    categories = {"advanced-crafting"},
     ingredients =
     {
       { name = "pump",             amount = 10, type = "item" },
@@ -167,18 +181,17 @@ data:extend({
       height = 2,
       type = "full"
     },
-    -- burner =
-    -- {
-    --   fuel_categories = {"liquid-fuel"},
-    --   efficiency = 1,
-    --   fuel_inventory_size = 1,
-    --   burnt_inventory_size = 1
-    -- },
-    energy_source =
-    {
+		energy_source = {
       type = "electric",
       usage_priority = "secondary-output"
     },
+    burner = {
+			type = "burner",
+			fuel_categories = {"liquid-fuel"},
+			efficiency = 1,
+			fuel_inventory_size = 2,
+			burnt_inventory_size = 2,
+		},
     power = "5MW",
     categories = { "diesel" }
   },
@@ -191,11 +204,11 @@ data:extend({
     name = "gun-turret-equipment-NR",
     icon = "__WipMod_HeavyTank__/graphics/equipments/gtex.png",
     icon_size = 32,
-    placed_as_equipment_result = "gun-turret-equipment-NR",
+    place_as_equipment_result = "gun-turret-equipment-NR",
     hidden = true,
     subgroup = "ht_autocannons",
     order = "d[active-defense]-a[personal-laser-defense-equipment]",
-    stack_size = 20
+    stack_size = 10
   },
   ------------------
   {
@@ -203,11 +216,11 @@ data:extend({
     name = "gun-turret-equipment-NR1k",
     icon = "__WipMod_HeavyTank__/graphics/equipments/gtenr-icon.png",
     icon_size = 32,
-    placed_as_equipment_result = "gun-turret-equipment-NR1k",
+    place_as_equipment_result = "gun-turret-equipment-NR1k",
     ----flags = {"goes-to-main-inventory"},
     subgroup = "ht_autocannons",
     order = "d[active-defense]-a[personal-laser-defense-equipment]",
-    stack_size = 20
+    stack_size = 10
   },
   ------------------
   {
@@ -215,11 +228,11 @@ data:extend({
     name = "gun-turret-equipment-PR",
     icon = "__WipMod_HeavyTank__/graphics/equipments/gtex.png",
     icon_size = 32,
-    placed_as_equipment_result = "gun-turret-equipment-PR",
+    place_as_equipment_result = "gun-turret-equipment-PR",
     hidden = true,
     subgroup = "ht_autocannons",
     order = "d[active-defense]-a[personal-laser-defense-equipment]",
-    stack_size = 20
+    stack_size = 10
   },
   ------------------
   {
@@ -227,11 +240,11 @@ data:extend({
     name = "gun-turret-equipment-PR1k",
     icon = "__WipMod_HeavyTank__/graphics/equipments/gtepr-icon.png",
     icon_size = 32,
-    placed_as_equipment_result = "gun-turret-equipment-PR1k",
+    place_as_equipment_result = "gun-turret-equipment-PR1k",
     ----flags = {"goes-to-main-inventory"},
     subgroup = "ht_autocannons",
     order = "d[active-defense]-a[personal-laser-defense-equipment]",
-    stack_size = 20
+    stack_size = 10
   },
   ------------------
   {
@@ -239,11 +252,11 @@ data:extend({
     name = "gun-turret-equipment-UR",
     icon = "__WipMod_HeavyTank__/graphics/equipments/gtex.png",
     icon_size = 32,
-    placed_as_equipment_result = "gun-turret-equipment-UR",
+    place_as_equipment_result = "gun-turret-equipment-UR",
     hidden = true,
     subgroup = "ht_autocannons",
     order = "d[active-defense]-a[personal-laser-defense-equipment]",
-    stack_size = 20
+    stack_size = 10
   },
   ---------------------
   {
@@ -251,11 +264,11 @@ data:extend({
     name = "gun-turret-equipment-UR1k",
     icon = "__WipMod_HeavyTank__/graphics/equipments/gteur-icon.png",
     icon_size = 32,
-    placed_as_equipment_result = "gun-turret-equipment-UR1k",
+    place_as_equipment_result = "gun-turret-equipment-UR1k",
     ----flags = {"goes-to-main-inventory"},
     subgroup = "ht_autocannons",
     order = "d[active-defense]-a[personal-laser-defense-equipment]",
-    stack_size = 20
+    stack_size = 10
   },
   ----------------------------------recipe
   {
@@ -411,7 +424,7 @@ data:extend({
       ammo_type =
       {
         type = "projectile",
-        category = "bullet",
+        categories = {"bullet"},
         energy_consumption = "1kW",
         speed = 1,
         action =
@@ -484,7 +497,7 @@ data:extend({
       ammo_type =
       {
         type = "projectile",
-        category = "bullet",
+        categories = {"bullet"},
         energy_consumption = "1kW",
         speed = 1,
         action =
@@ -557,7 +570,7 @@ data:extend({
       ammo_type =
       {
         type = "projectile",
-        category = "bullet",
+        categories = {"bullet"},
         energy_consumption = "1kW",
         speed = 1,
         action =
@@ -631,7 +644,7 @@ data:extend({
       ammo_type =
       {
         type = "projectile",
-        category = "bullet",
+        categories = {"bullet"},
         energy_consumption = "1kW",
         speed = 1,
         action =
@@ -705,7 +718,7 @@ data:extend({
       ammo_type =
       {
         type = "projectile",
-        category = "bullet",
+        categories = {"bullet"},
         energy_consumption = "1kW",
         speed = 1,
         action =
@@ -779,7 +792,7 @@ data:extend({
       ammo_type =
       {
         type = "projectile",
-        category = "bullet",
+        categories = {"bullet"},
         energy_consumption = "1kW",
         speed = 1,
         action =
@@ -821,11 +834,11 @@ data:extend({
     name = "autocannons-equipment-normal",
     icon = "__WipMod_HeavyTank__/graphics/equipments/autocannons/autoitem.png",
     icon_size = 32,
-    placed_as_equipment_result = "autocannons-equipment-normal",
+    place_as_equipment_result = "autocannons-equipment-normal",
     hidden = true,
     subgroup = "ht_autocannons",
     order = "d[active-defense]-a[personal-laser-defense-equipment]",
-    stack_size = 20
+    stack_size = 10
   },
   ------------------
   {
@@ -833,11 +846,11 @@ data:extend({
     name = "autocannons-equipment-normal1k",
     icon = "__WipMod_HeavyTank__/graphics/equipments/autocannons/1-autonormal.png",
     icon_size = 32,
-    placed_as_equipment_result = "autocannons-equipment-normal1k",
+    place_as_equipment_result = "autocannons-equipment-normal1k",
     ----flags = {"goes-to-main-inventory"},
     subgroup = "ht_autocannons",
     order = "d[active-defense]-a[personal-laser-defense-equipment]",
-    stack_size = 20
+    stack_size = 10
   },
   ------------------
   {
@@ -845,11 +858,11 @@ data:extend({
     name = "autocannons-equipment-acid",
     icon = "__WipMod_HeavyTank__/graphics/equipments/autocannons/autounload.png",
     icon_size = 32,
-    placed_as_equipment_result = "autocannons-equipment-acid",
+    place_as_equipment_result = "autocannons-equipment-acid",
     hidden = true,
     subgroup = "ht_autocannons",
     order = "d[active-defense]-a[personal-laser-defense-equipment]",
-    stack_size = 20
+    stack_size = 10
   },
   ------------------
   {
@@ -857,11 +870,11 @@ data:extend({
     name = "autocannons-equipment-acid1k",
     icon = "__WipMod_HeavyTank__/graphics/equipments/autocannons/3-autoacid.png",
     icon_size = 32,
-    placed_as_equipment_result = "autocannons-equipment-acid1k",
+    place_as_equipment_result = "autocannons-equipment-acid1k",
     ----flags = {"goes-to-main-inventory"},
     subgroup = "ht_autocannons",
     order = "d[active-defense]-a[personal-laser-defense-equipment]",
-    stack_size = 20
+    stack_size = 10
   },
   ------------------
   {
@@ -869,11 +882,11 @@ data:extend({
     name = "autocannons-equipment-fire",
     icon = "__WipMod_HeavyTank__/graphics/equipments/autocannons/autounload.png",
     icon_size = 32,
-    placed_as_equipment_result = "autocannons-equipment-fire",
+    place_as_equipment_result = "autocannons-equipment-fire",
     hidden = true,
     subgroup = "ht_autocannons",
     order = "d[active-defense]-a[personal-laser-defense-equipment]",
-    stack_size = 20
+    stack_size = 10
   },
   ---------------------
   {
@@ -881,11 +894,11 @@ data:extend({
     name = "autocannons-equipment-fire1k",
     icon = "__WipMod_HeavyTank__/graphics/equipments/autocannons/2-autofire.png",
     icon_size = 32,
-    placed_as_equipment_result = "autocannons-equipment-fire1k",
+    place_as_equipment_result = "autocannons-equipment-fire1k",
     ----flags = {"goes-to-main-inventory"},
     subgroup = "ht_autocannons",
     order = "d[active-defense]-a[personal-laser-defense-equipment]",
-    stack_size = 20
+    stack_size = 10
   },
   ----------------------------------recipe
   -----------
@@ -1050,7 +1063,7 @@ data:extend({
       ammo_type =
       {
         type = "projectile",
-        category = "HeavyTank-autocannon-shell",
+        categories = {"HeavyTank-autocannon-shell"},
         energy_consumption = "1kW",
         speed = 1,
         action =
@@ -1120,7 +1133,7 @@ data:extend({
       ammo_type =
       {
         type = "projectile",
-        category = "HeavyTank-autocannon-shell",
+        categories = {"HeavyTank-autocannon-shell"},
         energy_consumption = "1kW",
         speed = 1,
         action =
@@ -1190,7 +1203,7 @@ data:extend({
       ammo_type =
       {
         type = "projectile",
-        category = "HeavyTank-autocannon-shell",
+        categories = {"HeavyTank-autocannon-shell"},
         energy_consumption = "1kW",
         speed = 1,
         action =
@@ -1260,7 +1273,7 @@ data:extend({
       ammo_type =
       {
         type = "projectile",
-        category = "HeavyTank-autocannon-shell",
+        categories = {"HeavyTank-autocannon-shell"},
         energy_consumption = "1kW",
         speed = 1,
         action =
@@ -1330,7 +1343,7 @@ data:extend({
       ammo_type =
       {
         type = "projectile",
-        category = "HeavyTank-autocannon-shell",
+        categories = {"HeavyTank-autocannon-shell"},
         energy_consumption = "1kW",
         speed = 1,
         action =
@@ -1400,7 +1413,7 @@ data:extend({
       ammo_type =
       {
         type = "projectile",
-        category = "HeavyTank-autocannon-shell",
+        categories = {"HeavyTank-autocannon-shell"},
         energy_consumption = "1kW",
         speed = 1,
         action =
@@ -1437,7 +1450,7 @@ data:extend({
     name = "heavy-duty-battery-mk1",
     icon = "__WipMod_HeavyTank__/graphics/equipments/hdt-1-icon.png",
     icon_size = 32,
-    placed_as_equipment_result = "heavy-duty-battery-mk1",
+    place_as_equipment_result = "heavy-duty-battery-mk1",
     ----flags = {"goes-to-main-inventory"},
     subgroup = "ht_battery",
     order = "d[active-defense]-a[personal-laser-defense-equipment]",
@@ -1449,11 +1462,11 @@ data:extend({
     name = "heavy-duty-battery-mk1-pack",
     icon = "__WipMod_HeavyTank__/graphics/equipments/hdt-1p-icon.png",
     icon_size = 32,
-    placed_as_equipment_result = "heavy-duty-battery-mk1-pack",
+    place_as_equipment_result = "heavy-duty-battery-mk1-pack",
     ----flags = {"goes-to-main-inventory"},
     subgroup = "ht_battery_pack",
     order = "d[active-defense]-a[personal-laser-defense-equipment]",
-    stack_size = 20
+    stack_size = 5
   },
   ------------
   {
@@ -1461,7 +1474,7 @@ data:extend({
     name = "heavy-duty-battery-mk2",
     icon = "__WipMod_HeavyTank__/graphics/equipments/hdt-2-icon.png",
     icon_size = 32,
-    placed_as_equipment_result = "heavy-duty-battery-mk2",
+    place_as_equipment_result = "heavy-duty-battery-mk2",
     ----flags = {"goes-to-main-inventory"},
     subgroup = "ht_battery",
     order = "d[active-defense]-a[personal-laser-defense-equipment]",
@@ -1473,11 +1486,11 @@ data:extend({
     name = "heavy-duty-battery-mk2-pack",
     icon = "__WipMod_HeavyTank__/graphics/equipments/hdt-2p-icon.png",
     icon_size = 32,
-    placed_as_equipment_result = "heavy-duty-battery-mk2-pack",
+    place_as_equipment_result = "heavy-duty-battery-mk2-pack",
     ----flags = {"goes-to-main-inventory"},
     subgroup = "ht_battery_pack",
     order = "d[active-defense]-a[personal-laser-defense-equipment]",
-    stack_size = 20
+    stack_size = 5
   },
   ------------
   {
@@ -1485,7 +1498,7 @@ data:extend({
     name = "heavy-duty-battery-mk3",
     icon = "__WipMod_HeavyTank__/graphics/equipments/hdt-3-icon.png",
     icon_size = 32,
-    placed_as_equipment_result = "heavy-duty-battery-mk3",
+    place_as_equipment_result = "heavy-duty-battery-mk3",
     ----flags = {"goes-to-main-inventory"},
     subgroup = "ht_battery",
     order = "d[active-defense]-a[personal-laser-defense-equipment]",
@@ -1497,11 +1510,11 @@ data:extend({
     name = "heavy-duty-battery-mk3-pack",
     icon = "__WipMod_HeavyTank__/graphics/equipments/hdt-3p-icon.png",
     icon_size = 32,
-    placed_as_equipment_result = "heavy-duty-battery-mk3-pack",
+    place_as_equipment_result = "heavy-duty-battery-mk3-pack",
     ----flags = {"goes-to-main-inventory"},
     subgroup = "ht_battery_pack",
     order = "d[active-defense]-a[personal-laser-defense-equipment]",
-    stack_size = 20
+    stack_size = 5
   },
   ------------
   {
@@ -1509,7 +1522,7 @@ data:extend({
     name = "heavy-duty-battery-mk4",
     icon = "__WipMod_HeavyTank__/graphics/equipments/hdt-4-icon.png",
     icon_size = 32,
-    placed_as_equipment_result = "heavy-duty-battery-mk4",
+    place_as_equipment_result = "heavy-duty-battery-mk4",
     ----flags = {"goes-to-main-inventory"},
     subgroup = "ht_battery",
     order = "d[active-defense]-a[personal-laser-defense-equipment]",
@@ -1521,11 +1534,11 @@ data:extend({
     name = "heavy-duty-battery-mk4-pack",
     icon = "__WipMod_HeavyTank__/graphics/equipments/hdt-4p-icon.png",
     icon_size = 32,
-    placed_as_equipment_result = "heavy-duty-battery-mk4-pack",
+    place_as_equipment_result = "heavy-duty-battery-mk4-pack",
     ----flags = {"goes-to-main-inventory"},
     subgroup = "ht_battery_pack",
     order = "d[active-defense]-a[personal-laser-defense-equipment]",
-    stack_size = 20
+    stack_size = 5
   },
   ------------
   {
@@ -1533,7 +1546,7 @@ data:extend({
     name = "heavy-duty-battery-mk5",
     icon = "__WipMod_HeavyTank__/graphics/equipments/hdt-5-icon.png",
     icon_size = 32,
-    placed_as_equipment_result = "heavy-duty-battery-mk5",
+    place_as_equipment_result = "heavy-duty-battery-mk5",
     ----flags = {"goes-to-main-inventory"},
     subgroup = "ht_battery",
     order = "d[active-defense]-a[personal-laser-defense-equipment]",
@@ -1545,11 +1558,11 @@ data:extend({
     name = "heavy-duty-battery-mk5-pack",
     icon = "__WipMod_HeavyTank__/graphics/equipments/hdt-5p-icon.png",
     icon_size = 32,
-    placed_as_equipment_result = "heavy-duty-battery-mk5-pack",
+    place_as_equipment_result = "heavy-duty-battery-mk5-pack",
     ----flags = {"goes-to-main-inventory"},
     subgroup = "ht_battery_pack",
     order = "d[active-defense]-a[personal-laser-defense-equipment]",
-    stack_size = 20
+    stack_size = 5
   },
   ------------
   {
@@ -1557,7 +1570,7 @@ data:extend({
     name = "heavy-duty-battery-mk6",
     icon = "__WipMod_HeavyTank__/graphics/equipments/hdt-6-icon.png",
     icon_size = 32,
-    placed_as_equipment_result = "heavy-duty-battery-mk6",
+    place_as_equipment_result = "heavy-duty-battery-mk6",
     ----flags = {"goes-to-main-inventory"},
     subgroup = "ht_battery",
     order = "d[active-defense]-a[personal-laser-defense-equipment]",
@@ -1569,11 +1582,11 @@ data:extend({
     name = "heavy-duty-battery-mk6-pack",
     icon = "__WipMod_HeavyTank__/graphics/equipments/hdt-6p-icon.png",
     icon_size = 32,
-    placed_as_equipment_result = "heavy-duty-battery-mk6-pack",
+    place_as_equipment_result = "heavy-duty-battery-mk6-pack",
     ----flags = {"goes-to-main-inventory"},
     subgroup = "ht_battery_pack",
     order = "d[active-defense]-a[personal-laser-defense-equipment]",
-    stack_size = 20
+    stack_size = 5
   },
   ------------recipe
   {
@@ -1873,7 +1886,7 @@ data:extend({
     energy_source =
     {
       type = "electric",
-      buffer_capacity = "200MW",
+      buffer_capacity = "200MJ",
       input_flow_limit = "2000MW",
       output_flow_limit = "2000MW",
       usage_priority = "tertiary"
@@ -1895,7 +1908,7 @@ data:extend({
     energy_source =
     {
       type = "electric",
-      buffer_capacity = "1200MW",
+      buffer_capacity = "1200MJ",
       input_flow_limit = "12000MW",
       output_flow_limit = "12000MW",
       usage_priority = "tertiary"
@@ -1917,7 +1930,7 @@ data:extend({
     energy_source =
     {
       type = "electric",
-      buffer_capacity = "350MW",
+      buffer_capacity = "350MJ",
       input_flow_limit = "3500MW",
       output_flow_limit = "3500MW",
       usage_priority = "tertiary"
@@ -1939,7 +1952,7 @@ data:extend({
     energy_source =
     {
       type = "electric",
-      buffer_capacity = "2100MW",
+      buffer_capacity = "2100MJ",
       input_flow_limit = "21000MW",
       output_flow_limit = "21000MW",
       usage_priority = "tertiary"
@@ -1961,7 +1974,7 @@ data:extend({
     energy_source =
     {
       type = "electric",
-      buffer_capacity = "600MW",
+      buffer_capacity = "600MJ",
       input_flow_limit = "6000MW",
       output_flow_limit = "6000MW",
       usage_priority = "tertiary"
@@ -1983,7 +1996,7 @@ data:extend({
     energy_source =
     {
       type = "electric",
-      buffer_capacity = "3600MW",
+      buffer_capacity = "3600MJ",
       input_flow_limit = "36000MW",
       output_flow_limit = "36000MW",
       usage_priority = "tertiary"
@@ -2005,7 +2018,7 @@ data:extend({
     energy_source =
     {
       type = "electric",
-      buffer_capacity = "1000MW",
+      buffer_capacity = "1000MJ",
       input_flow_limit = "10000MW",
       output_flow_limit = "10000MW",
       usage_priority = "tertiary"
@@ -2027,7 +2040,7 @@ data:extend({
     energy_source =
     {
       type = "electric",
-      buffer_capacity = "6000MW",
+      buffer_capacity = "6000MJ",
       input_flow_limit = "60000MW",
       output_flow_limit = "60000MW",
       usage_priority = "tertiary"
@@ -2049,7 +2062,7 @@ data:extend({
     energy_source =
     {
       type = "electric",
-      buffer_capacity = "1750MW",
+      buffer_capacity = "1750MJ",
       input_flow_limit = "17500MW",
       output_flow_limit = "17500MW",
       usage_priority = "tertiary"
@@ -2071,7 +2084,7 @@ data:extend({
     energy_source =
     {
       type = "electric",
-      buffer_capacity = "10500MW",
+      buffer_capacity = "10500MJ",
       input_flow_limit = "105000MW",
       output_flow_limit = "105000MW",
       usage_priority = "tertiary"
@@ -2093,7 +2106,7 @@ data:extend({
     energy_source =
     {
       type = "electric",
-      buffer_capacity = "3000MW",
+      buffer_capacity = "3000MJ",
       input_flow_limit = "30000MW",
       output_flow_limit = "30000MW",
       usage_priority = "tertiary"
@@ -2115,7 +2128,7 @@ data:extend({
     energy_source =
     {
       type = "electric",
-      buffer_capacity = "18000MW",
+      buffer_capacity = "18000MJ",
       input_flow_limit = "180000MW",
       output_flow_limit = "180000MW",
       usage_priority = "tertiary"
@@ -2124,3 +2137,46 @@ data:extend({
   },
   -----------------
 })
+
+
+--Space age changes.
+if mods["space-age"] then
+
+  data.raw["recipe"]["secundary-reactor"].ingredients = {
+    { name = "tungsten-plate",   amount = 250, type = "item" },
+    { name = "advanced-circuit", amount = 250, type = "item" },
+    { name = "copper-plate",     amount = 250, type = "item" },
+  }
+
+  data.raw["recipe"]["upgraded-reactor"].ingredients = {
+    { name = "low-density-structure", amount = 100, type = "item" },
+    { name = "processing-unit",       amount = 350, type = "item" },
+    { name = "secundary-reactor",     amount = 4,   type = "item" },
+    { name = "superconductor",        amount = 200, type = "item" },
+  }
+
+  data.raw["recipe"]["heavy-duty-battery-mk4"].ingredients = {
+    { name = "heavy-duty-battery-mk3", amount = 2, type = "item" },
+    { name = "efficiency-module-2",    amount = 2, type = "item" },
+    { name = "processing-unit",        amount = 5, type = "item" },
+    { name = "superconductor",         amount = 3, type = "item" },
+  }
+
+  data.raw["recipe"]["heavy-duty-battery-mk5"].ingredients = {
+    { name = "heavy-duty-battery-mk4", amount = 2, type = "item" },
+    { name = "efficiency-module-3",    amount = 1, type = "item" },
+    { name = "processing-unit",        amount = 5, type = "item" },
+    { name = "tungsten-carbide",       amount = 3, type = "item" },
+    { name = "supercapacitor",         amount = 2, type = "item" },
+  }
+
+  data.raw["recipe"]["heavy-duty-battery-mk6"].categories = {"cryogenics"}
+  data.raw["recipe"]["heavy-duty-battery-mk6"].ingredients = {
+    { name = "heavy-duty-battery-mk5", amount = 2,   type = "item" },
+    { name = "efficiency-module-3",    amount = 2,   type = "item" },
+    { name = "processing-unit",        amount = 10,  type = "item" },
+    { name = "quantum-processor",      amount = 3,   type = "item" },
+    { name = "fluoroketone-cold",      amount = 200, type = "fluid"},
+  }
+
+end

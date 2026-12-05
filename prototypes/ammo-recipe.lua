@@ -8,8 +8,8 @@ data:extend({
     name = "HeavyTank-concussive-cannon-shell",
     energy_required = 20,
     enabled = false,
-    subgroup = "experimental-tank",
-    category = "advanced-crafting",
+    subgroup = "heavy-tank-shells-adv",
+    categories = {"advanced-crafting"},
     order = "b",
     ingredients =
     {
@@ -26,8 +26,8 @@ data:extend({
     name = "HeavyTank-plasma-cannon-shell",
     energy_required = 20,
     enabled = false,
-    subgroup = "experimental-tank",
-    category = "advanced-crafting",
+    subgroup = "heavy-tank-shells-adv",
+    categories = {"advanced-crafting"},
     order = "c",
     ingredients =
     {
@@ -44,8 +44,8 @@ data:extend({
     name = "HeavyTank-uranium-cluster-shell",
     energy_required = 20,
     enabled = false,
-    subgroup = "experimental-tank",
-    category = "advanced-crafting",
+    subgroup = "heavy-tank-shells-adv",
+    categories = {"advanced-crafting"},
     order = "d",
     ingredients =
     {
@@ -61,8 +61,8 @@ data:extend({
     name = "HeavyTank-uranium-piercing-cannon-shell",
     energy_required = 20,
     enabled = false,
-    subgroup = "experimental-tank",
-    category = "advanced-crafting",
+    subgroup = "heavy-tank-shells-adv",
+    categories = {"advanced-crafting"},
     order = "e",
     ingredients =
     {
@@ -225,15 +225,15 @@ data:extend({
     type = "recipe",
     name = "HeavyTank-fire-autocannon-shell",
     energy_required = 5,
-    category = "chemistry",
+    categories = {"chemistry"},
     enabled = false,
     subgroup = "heavy-tank-auto",
     order = "e",
     ingredients =
     {
-      { name = "HeavyTank-autocannon-shell", amount = 1,         type = "item" },
-      { type = "fluid",                      name = "heavy-oil", amount = 25 },
-      { type = "fluid",                      name = "light-oil", amount = 25 },
+      { name = "HeavyTank-autocannon-shell", amount = 1,  type = "item" },
+      { name = "heavy-oil",                  amount = 25, type = "fluid" },
+      { name = "light-oil",                  amount = 25, type = "fluid" },
     },
     results = { { name = "HeavyTank-fire-autocannon-shell", amount = 1, type = "item" } },
   },
@@ -242,15 +242,14 @@ data:extend({
     type = "recipe",
     name = "HeavyTank-acid-autocannon-shell",
     energy_required = 5,
-    category = "chemistry",
+    categories = {"chemistry"},
     enabled = false,
     subgroup = "heavy-tank-auto",
     order = "f",
     ingredients =
     {
-      { name = "HeavyTank-autocannon-shell", amount = 1,             type = "item" },
-      --{"sulfuric-acid-barrel", 1},
-      { type = "fluid",                      name = "sulfuric-acid", amount = 50 },
+      { name = "HeavyTank-autocannon-shell", amount = 1,  type = "item" },
+      { name = "sulfuric-acid",              amount = 50, type = "fluid" },
     },
     results = { { name = "HeavyTank-acid-autocannon-shell", amount = 1, type = "item" } },
   },
@@ -274,7 +273,7 @@ data:extend({
     type = "recipe",
     name = "HeavyTank-multi-acid-rocket",
     energy_required = 1,
-    category = "chemistry",
+    categories = {"chemistry"},
     enabled = false,
     subgroup = "heavy-tank-rockets",
     order = "c",
@@ -290,7 +289,7 @@ data:extend({
     type = "recipe",
     name = "HeavyTank-multi-napalm-rocket",
     energy_required = 1,
-    category = "chemistry",
+    categories = {"chemistry"},
     enabled = false,
     subgroup = "heavy-tank-rockets",
     order = "b",
@@ -306,7 +305,7 @@ data:extend({
   {
     type = "recipe",
     name = "HeavyTank-multi-storm-rocket",
-    category = "chemistry",
+    categories = {"chemistry"},
     ingredients =
     {
       { name = "rocket",           amount = 1,     type = "item" },
@@ -347,8 +346,8 @@ data:extend({
     name = "heavy-land-mine",
     energy_required = 10,
     enabled = false,
-    subgroup = "ht_equipment",
-    order = "g",
+    subgroup = "heavy-tank-rockets",
+    order = "p",
     ingredients =
     {
       { name = "land-mine",  amount = 1, type = "item" },
@@ -362,8 +361,8 @@ data:extend({
     name = "normal-land-mine",
     energy_required = 0.05,
     enabled = false,
-    subgroup = "ht_equipment",
-    order = "f",
+    subgroup = "heavy-tank-rockets",
+    order = "o",
     ingredients =
     {
       { name = "land-mine", amount = 1, type = "item" },

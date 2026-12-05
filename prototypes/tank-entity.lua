@@ -11,21 +11,23 @@ patchTable(heavyTank, {
 	minable = {mining_time = 10, result = "HeavyTank_experimental_tank"},
 	collision_box = {{-1.5, -3.2}, {1.5, 3.2}},
     selection_box = {{-1.5, -3.2}, {1.5, 3.2}},
-	sticker_box = {{-1, -1}, {1, 1}},
+    sticker_box = {{-1, -1}, {1, 1}},
 
-	weight = 400000,
+    weight = 400000,
     inventory_size = 120,
     max_health = 50000,
     efficiency = 0.8,
-	energy_per_hit_point = 0.25,
+    energy_per_hit_point = 0.25,
     braking_power = "40MW",
-	immune_to_tree_impacts = true,
-    burner =
-    {
-      fuel_categories = {"nuclear"},
-      efficiency = 1,
+    braking_force = 48000 * 1000 / 60,
+    --friction_force = 0.002,
+    immune_to_tree_impacts = true,
+    energy_source = {
+      type = "burner",
+      fuel_categories = {"experimental-fuel"},
+      effectivity = 1,
       fuel_inventory_size = 2,
-	  burnt_inventory_size = 2
+      burnt_inventory_size = 2
     },
     consumption = "20MW",
     terrain_friction_modifier = 0.05, --0.2
@@ -35,9 +37,9 @@ patchTable(heavyTank, {
     turret_return_timeout = 300,
 
 	guns = { "120mm-Twin-Cannons-Gauss-mode-exp", "120mm-Twin-Cannons-Fast-Reload-mode-exp", "25mm-Twin-AutoCannons-Gauss-mode-exp", "HT-Rocket-Pad-3-exp" },
-	
+
     equipment_grid = "HeavyTank-experimental-tank-grid",
-	
+
     resistances =
     {
       {
@@ -332,13 +334,14 @@ patchTable(heavyTank, {
     efficiency = 0.8,
 	energy_per_hit_point = 0.5,
     braking_power = "50MW",
+	  braking_force = 48000 * 1000 / 60,
 	immune_to_tree_impacts = true,
-    burner =
-    {
-      fuel_categories = {"nuclear"},
-      efficiency = 1,
+		energy_source = {
+      type = "burner",
+      fuel_categories = {"tank-advanced"},
+      effectivity = 1,
       fuel_inventory_size = 2,
-	  burnt_inventory_size = 2
+			burnt_inventory_size = 2
     },
     consumption = "20MW",
     terrain_friction_modifier = 0.05, --0.2
@@ -348,9 +351,9 @@ patchTable(heavyTank, {
     turret_return_timeout = 300,
 
 	guns = { "120mm-Twin-Cannons-Gauss-mode", "120mm-Twin-Cannons-Fast-Reload-mode", "25mm-Twin-AutoCannons-Gauss-mode", "HT-Rocket-Pad-3" },
-	
+
     equipment_grid = "HeavyTank-tank-grid",
-	
+
     resistances =
     {
       {
@@ -638,14 +641,28 @@ patchTable(heavyTank, {
     inventory_size = 60,
     max_health = 7500,
     efficiency = 0.75,
-	energy_per_hit_point = 0.5,
+		energy_per_hit_point = 0.5,
     braking_power = "25MW",
-	immune_to_tree_impacts = true,
-    burner =
+    braking_force = 9000 * 1000 / 60,
+		immune_to_tree_impacts = true,
+
+		energy_source =
     {
+      type = "burner",
       fuel_categories = {"liquid-fuel"},
-      efficiency = 1,
+      effectivity = 1,
       fuel_inventory_size = 3,
+      smoke =
+      {
+        {
+          name = "tank-smoke",
+          deviation = {0.25, 0.25},
+          frequency = 50,
+          position = {0, 1.5},
+          starting_frame = 0,
+          starting_frame_deviation = 60
+        }
+      }
     },
     consumption = "10MW",
     terrain_friction_modifier = 0.1, --0.2
@@ -654,10 +671,10 @@ patchTable(heavyTank, {
     turret_rotation_speed = 0.30 / 60,
     turret_return_timeout = 300,
 
-	guns = { "120mm-Twin-Cannons", "25mm-Twin-AutoCannons", "HT-Rocket-Pad-2" },
-	
+		guns = { "120mm-Twin-Cannons", "25mm-Twin-AutoCannons", "HT-Rocket-Pad-2" },
+
     equipment_grid = "HeavyTank-tank-medium-grid",
-	
+
     resistances =
     {
       {
@@ -941,12 +958,14 @@ patchTable(heavyTank, {
     efficiency = 0.5,
 	energy_per_hit_point = 0.5,
     braking_power = "3MW",
+    braking_force = 2400 * 1000 / 60,
 	immune_to_tree_impacts = true,
-    burner =
-    {
-      fuel_categories = {"chemical"},
-      efficiency = 0.5,
+	energy_source = {
+      type = "burner",
+      fuel_categories = {"tank-basic"},
+      effectivity = 0.5,
       fuel_inventory_size = 3,
+			burnt_inventory_size = 3,
     },
     consumption = "1000kW",
     terrain_friction_modifier = 0.3, --0.2
@@ -956,9 +975,9 @@ patchTable(heavyTank, {
     turret_return_timeout = 300,
 
 	guns = {"prototype-120mm-Twin-Cannons", "25mm-crude-Twin-AutoCannons", "HT-Rocket-Pad-1" },
-	
+
     equipment_grid = "HeavyTank-tank-scrap-grid",
-	
+
     resistances =
     {
       {
@@ -1201,11 +1220,11 @@ patchTable(heavyTank, {
 			}
 		}
 	},
-	
+
     sound_no_fuel =
     {
       {
-        filename = "__base__/sound/train-breaks.ogg", 
+        filename = "__base__/sound/train-breaks.ogg",
         volume = 0.8
       },
     },
@@ -1226,7 +1245,7 @@ patchTable(heavyTank, {
       },
       deactivate_sound =
       {
-        -- filename = "__base__/sound/fight/tank-engine-stop.ogg", 
+        -- filename = "__base__/sound/fight/tank-engine-stop.ogg",
 		filename = "__base__/sound/train-breaks.ogg",
         volume = 0.8
       },

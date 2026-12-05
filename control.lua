@@ -3,7 +3,7 @@
 math3d = require("math3d")
 
 function isDrivingHeavyTank(p,h)
-	return p.driving and p.vehicle.valid and p.vehicle.name == h 
+	return p.driving and p.vehicle.valid and p.vehicle.name == h
 end
 
 function getTankMineCount(t,m)
@@ -19,10 +19,19 @@ function placeMines(e)
 		local height = 6
 		local spacing = 4
 
+		local mine_to_place = ""
+
 		local count = math.min(getTankMineCount(p.vehicle,"heavy-land-mine"), width * height)
+		if count > 0 then
+			mine_to_place = "heavy-land-mine"
+		else count = math.min(getTankMineCount(p.vehicle,"normal-land-mine"), width * height)
+			if count > 0 then
+				mine_to_place = "normal-land-mine"
+			end
+		end
 
 		if count > 0 then
-			p.vehicle.get_inventory(defines.inventory.car_trunk).remove{name = "heavy-land-mine", count = count}
+			p.vehicle.get_inventory(defines.inventory.car_trunk).remove{name = mine_to_place, count = count}
 
 
 			local orient = p.vehicle.orientation
@@ -40,7 +49,7 @@ function placeMines(e)
 			for i = 1, width do
 				local curPosH = math3d.vector2.mul(curPos, 1)
 				for j = 1, height do
-					p.vehicle.surface.create_entity{name="heavy-land-mine", force = p.vehicle.force, position = curPosH}
+					p.vehicle.surface.create_entity{name=mine_to_place, force = p.vehicle.force, position = curPosH}
 					count = count - 1
 
 					if count == 0 then break end

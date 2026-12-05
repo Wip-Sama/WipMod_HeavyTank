@@ -257,7 +257,7 @@ data:extend({
 		icon_size = 128,
 		prerequisites = { "military-2", "engine", "logistics" },
 		unit = {
-			count = 100,
+			count = 1000,
 			ingredients =
 			{
 				{ "automation-science-pack", 3 },
@@ -278,7 +278,7 @@ data:extend({
 		}
 	},
 
-	-------------------------------------------------------------------------------------------------------------------------------------------	
+	-------------------------------------------------------------------------------------------------------------------------------------------
 
 	{
 		type = "technology",
@@ -287,7 +287,7 @@ data:extend({
 		icon_size = 128,
 		prerequisites = { "ScrapTank", "advanced-circuit", "electric-engine", "logistics-2", "rocketry", "fluid-handling", "gun-turret" },
 		unit = {
-			count = 200,
+			count = 2000,
 			ingredients =
 			{
 				{ "automation-science-pack", 3 },
@@ -325,7 +325,7 @@ data:extend({
 		icon_size = 128,
 		prerequisites = { "MediumTank", "speed-module-2", "productivity-module-2", "processing-unit", "robotics", "nuclear-power" },
 		unit = {
-			count = 250,
+			count = 2500,
 			ingredients =
 			{
 				{ "automation-science-pack", 2 },
@@ -354,7 +354,7 @@ data:extend({
 			{ type = "unlock-recipe", recipe = "HeavyTank-multi-storm-rocket" },
 			{ type = "unlock-recipe", recipe = "HeavyTank-uranium-rocket" },
 			{ type = "unlock-recipe", recipe = "heavy-land-mine" },
-			{ type = "unlock-recipe", recipe = "deep-pump" },
+			{ type = "unlock-recipe", recipe = "deep-water" },
 			{ type = "unlock-recipe", recipe = "iodine-from-seaweed" },
 			{ type = "unlock-recipe", recipe = "cyclotron-enrichment-process" },
 			{ type = "unlock-recipe", recipe = "iodine-fuel-cell" },
@@ -372,7 +372,7 @@ data:extend({
 		icon_size = 128,
 		prerequisites = { "HeavyTank", "speed-module-3", "productivity-module-3", "space-science-pack", "dark-armor", },
 		unit = {
-			count = 1000,
+			count = 5000,
 			ingredients =
 			{
 				{ "automation-science-pack", 2 },
@@ -408,7 +408,7 @@ data:extend({
 		icon_size = 64,
 		prerequisites = { "ScrapTank" },
 		unit = {
-			count = 50,
+			count = 100,
 			ingredients =
 			{
 				{ "automation-science-pack", 1 },
@@ -432,7 +432,7 @@ data:extend({
 		icon_size = 64,
 		prerequisites = { "wood-armor" },
 		unit = {
-			count = 50,
+			count = 200,
 			ingredients =
 			{
 				{ "automation-science-pack", 2 },
@@ -456,7 +456,7 @@ data:extend({
 		icon_size = 64,
 		prerequisites = { "steel-armor" },
 		unit = {
-			count = 100,
+			count = 300,
 			ingredients =
 			{
 				{ "automation-science-pack", 2 },
@@ -480,7 +480,7 @@ data:extend({
 		icon_size = 64,
 		prerequisites = { "dark-armor" },
 		unit = {
-			count = 150,
+			count = 500,
 			ingredients =
 			{
 				{ "automation-science-pack", 2 },
@@ -504,7 +504,7 @@ data:extend({
 		icon_size = 64,
 		prerequisites = { "dark-armor" },
 		unit = {
-			count = 200,
+			count = 500,
 			ingredients =
 			{
 				{ "automation-science-pack", 2 },
@@ -527,7 +527,7 @@ data:extend({
 		icon_size = 64,
 		prerequisites = { "uranium-armor" },
 		unit = {
-			count = 300,
+			count = 500,
 			ingredients =
 			{
 				{ "automation-science-pack", 2 },
@@ -550,7 +550,7 @@ data:extend({
 		icon_size = 64,
 		prerequisites = { "uranium-nano-armor", "space-science-pack" },
 		unit = {
-			count = 500,
+			count = 1500,
 			ingredients =
 			{
 				{ "automation-science-pack", 1 },
@@ -607,7 +607,7 @@ data:extend({
 		icon_size = 128,
 		prerequisites = { "mounted-turrets", "MediumTank" },
 		unit = {
-			count = 150,
+			count = 500,
 			ingredients =
 			{
 				{ "automation-science-pack", 3 },
@@ -636,7 +636,7 @@ data:extend({
 		icon_size = 128,
 		prerequisites = { "MediumTank" },
 		unit = {
-			count = 150,
+			count = 500,
 			ingredients =
 			{
 				{ "automation-science-pack", 2 },
@@ -660,7 +660,7 @@ data:extend({
 		icon_size = 128,
 		prerequisites = { "laser-gatling-gun-mk1" },
 		unit = {
-			count = 200,
+			count = 1000,
 			ingredients =
 			{
 				{ "automation-science-pack", 2 },
@@ -684,7 +684,7 @@ data:extend({
 		icon_size = 128,
 		prerequisites = { "laser-gatling-gun-mk2", "HeavyTank" },
 		unit = {
-			count = 250,
+			count = 1500,
 			ingredients =
 			{
 				{ "automation-science-pack", 2 },
@@ -708,7 +708,7 @@ data:extend({
 		icon_size = 128,
 		prerequisites = { "laser-gatling-gun-mk3", "ExperimentalTank" },
 		unit = {
-			count = 500,
+			count = 2000,
 			ingredients =
 			{
 				{ "automation-science-pack", 2 },
@@ -734,7 +734,7 @@ data:extend({
 		icon_size = 128,
 		prerequisites = { "MediumTank" },
 		unit = {
-			count = 150,
+			count = 500,
 			ingredients =
 			{
 				{ "automation-science-pack", 2 },
@@ -758,7 +758,7 @@ data:extend({
 		icon_size = 128,
 		prerequisites = { "ht-plasma-mk1" },
 		unit = {
-			count = 200,
+			count = 1000,
 			ingredients =
 			{
 				{ "automation-science-pack", 2 },
@@ -782,7 +782,7 @@ data:extend({
 		icon_size = 128,
 		prerequisites = { "ht-plasma-mk2", "HeavyTank" },
 		unit = {
-			count = 250,
+			count = 1500,
 			ingredients =
 			{
 				{ "automation-science-pack", 2 },
@@ -806,7 +806,7 @@ data:extend({
 		icon_size = 128,
 		prerequisites = { "ht-plasma-mk3", "ExperimentalTank" },
 		unit = {
-			count = 500,
+			count = 2000,
 			ingredients =
 			{
 				{ "automation-science-pack", 2 },
@@ -987,7 +987,7 @@ data:extend({
 		icon_size = 128,
 		prerequisites = { "ht-plasma-mk4", "laser-gatling-gun-mk4" },
 		unit = {
-			count = 1000,
+			count = 3000,
 			ingredients =
 			{
 				{ "automation-science-pack", 2 },
@@ -1038,3 +1038,111 @@ data:extend({
 
 
 })
+
+--Space age technology changes.
+--Locks some recipes behind space sciences
+if mods["space-age"] then
+
+--agricultural-science-pack
+--promethium-science-pack
+
+	table.insert(data.raw["technology"]["MediumTank"].unit.ingredients,{"space-science-pack", 1})
+
+	table.insert(data.raw["technology"]["HeavyTank"].unit.ingredients,{"space-science-pack", 1})
+	table.insert(data.raw["technology"]["HeavyTank"].unit.ingredients,{"electromagnetic-science-pack", 1})
+	table.insert(data.raw["technology"]["HeavyTank"].unit.ingredients,{"metallurgic-science-pack", 1})
+
+	--table.insert(data.raw["technology"]["ExperimentalTank"].unit.ingredients,{"space-science-pack", 1})
+	table.insert(data.raw["technology"]["ExperimentalTank"].unit.ingredients,{"electromagnetic-science-pack", 1})
+	table.insert(data.raw["technology"]["ExperimentalTank"].unit.ingredients,{"metallurgic-science-pack", 1})
+	table.insert(data.raw["technology"]["ExperimentalTank"].unit.ingredients,{"cryogenic-science-pack", 1})
+
+
+
+	table.insert(data.raw["technology"]["ht-plasma-mk1"].unit.ingredients,{"utility-science-pack", 1})
+	table.insert(data.raw["technology"]["ht-plasma-mk1"].unit.ingredients,{"space-science-pack", 1})
+	table.insert(data.raw["technology"]["ht-plasma-mk1"].unit.ingredients,{"electromagnetic-science-pack", 1})
+
+	--table.insert(data.raw["technology"]["ht-plasma-mk2"].unit.ingredients,{"utility-science-pack", 1})
+	table.insert(data.raw["technology"]["ht-plasma-mk2"].unit.ingredients,{"space-science-pack", 1})
+	table.insert(data.raw["technology"]["ht-plasma-mk2"].unit.ingredients,{"electromagnetic-science-pack", 1})
+
+	--table.insert(data.raw["technology"]["ht-plasma-mk3"].unit.ingredients,{"utility-science-pack", 1})
+	table.insert(data.raw["technology"]["ht-plasma-mk3"].unit.ingredients,{"space-science-pack", 1})
+	table.insert(data.raw["technology"]["ht-plasma-mk3"].unit.ingredients,{"electromagnetic-science-pack", 1})
+
+	--table.insert(data.raw["technology"]["ht-plasma-mk4"].unit.ingredients,{"utility-science-pack", 1})
+	--table.insert(data.raw["technology"]["ht-plasma-mk4"].unit.ingredients,{"space-science-pack", 1})
+	table.insert(data.raw["technology"]["ht-plasma-mk4"].unit.ingredients,{"electromagnetic-science-pack", 1})
+
+
+	table.insert(data.raw["technology"]["laser-gatling-gun-mk1"].unit.ingredients,{"utility-science-pack", 1})
+	table.insert(data.raw["technology"]["laser-gatling-gun-mk1"].unit.ingredients,{"space-science-pack", 1})
+	table.insert(data.raw["technology"]["laser-gatling-gun-mk1"].unit.ingredients,{"electromagnetic-science-pack", 1})
+
+	--table.insert(data.raw["technology"]["laser-gatling-gun-mk2"].unit.ingredients,{"utility-science-pack", 1})
+	table.insert(data.raw["technology"]["laser-gatling-gun-mk2"].unit.ingredients,{"space-science-pack", 1})
+	table.insert(data.raw["technology"]["laser-gatling-gun-mk2"].unit.ingredients,{"electromagnetic-science-pack", 1})
+
+	--table.insert(data.raw["technology"]["laser-gatling-gun-mk3"].unit.ingredients,{"utility-science-pack", 1})
+	table.insert(data.raw["technology"]["laser-gatling-gun-mk3"].unit.ingredients,{"space-science-pack", 1})
+	table.insert(data.raw["technology"]["laser-gatling-gun-mk3"].unit.ingredients,{"electromagnetic-science-pack", 1})
+
+	--table.insert(data.raw["technology"]["laser-gatling-gun-mk4"].unit.ingredients,{"utility-science-pack", 1})
+	--table.insert(data.raw["technology"]["laser-gatling-gun-mk4"].unit.ingredients,{"space-science-pack", 1})
+	table.insert(data.raw["technology"]["laser-gatling-gun-mk4"].unit.ingredients,{"electromagnetic-science-pack", 1})
+
+	--table.insert(data.raw["technology"]["ht-electron-cannon"].unit.ingredients,{"utility-science-pack", 1})
+	--table.insert(data.raw["technology"]["ht-electron-cannon"].unit.ingredients,{"space-science-pack", 1})
+	table.insert(data.raw["technology"]["ht-electron-cannon"].unit.ingredients,{"electromagnetic-science-pack", 1})
+	table.insert(data.raw["technology"]["ht-electron-cannon"].unit.ingredients,{"metallurgic-science-pack", 1})
+
+
+	table.insert(data.raw["technology"]["rocket-silo"].prerequisites,"cargo-planes")
+
+	table.insert(data.raw["technology"]["HeavyTank-energy-weapons-upgrade-1"].prerequisites, "ht-plasma-mk1")
+	table.insert(data.raw["technology"]["HeavyTank-energy-weapons-upgrade-1"].prerequisites, "laser-gatling-gun-mk1")
+	table.insert(data.raw["technology"]["HeavyTank-energy-weapons-upgrade-1"].unit.ingredients, {"electromagnetic-science-pack", 1})
+	table.insert(data.raw["technology"]["HeavyTank-energy-weapons-upgrade-11"].unit.ingredients, {"electromagnetic-science-pack", 1})
+	table.insert(data.raw["technology"]["HeavyTank-energy-weapons-upgrade-21"].unit.ingredients, {"electromagnetic-science-pack", 1})
+
+	--table.insert(data.raw["technology"]["ht-particle-accelerator"].unit.ingredients,{"utility-science-pack", 1})
+	--table.insert(data.raw["technology"]["ht-particle-accelerator"].unit.ingredients,{"space-science-pack", 1})
+	table.insert(data.raw["technology"]["ht-particle-accelerator"].unit.ingredients,{"electromagnetic-science-pack", 1})
+	table.insert(data.raw["technology"]["ht-particle-accelerator"].unit.ingredients,{"metallurgic-science-pack", 1})
+	table.insert(data.raw["technology"]["ht-particle-accelerator"].unit.ingredients,{"cryogenic-science-pack", 1})
+
+
+	table.insert(data.raw["technology"]["heavy-duty-battery-mk2"].prerequisites, "battery-mk3-equipment")
+	table.insert(data.raw["technology"]["heavy-duty-battery-mk3"].unit.ingredients,{"space-science-pack", 1})
+
+	table.insert(data.raw["technology"]["heavy-duty-battery-mk4"].unit.ingredients,{"space-science-pack", 1})
+	table.insert(data.raw["technology"]["heavy-duty-battery-mk4"].unit.ingredients,{"electromagnetic-science-pack", 1})
+
+	table.insert(data.raw["technology"]["heavy-duty-battery-mk5"].unit.ingredients,{"space-science-pack", 1})
+	table.insert(data.raw["technology"]["heavy-duty-battery-mk5"].unit.ingredients,{"electromagnetic-science-pack", 1})
+	table.insert(data.raw["technology"]["heavy-duty-battery-mk5"].unit.ingredients,{"metallurgic-science-pack", 1})
+
+	table.insert(data.raw["technology"]["heavy-duty-battery-mk6"].unit.ingredients,{"space-science-pack", 1})
+	table.insert(data.raw["technology"]["heavy-duty-battery-mk6"].unit.ingredients,{"electromagnetic-science-pack", 1})
+	table.insert(data.raw["technology"]["heavy-duty-battery-mk6"].unit.ingredients,{"metallurgic-science-pack", 1})
+	table.insert(data.raw["technology"]["heavy-duty-battery-mk6"].unit.ingredients,{"cryogenic-science-pack", 1})
+
+	table.insert(data.raw["technology"]["dark-armor"].unit.ingredients,{"utility-science-pack", 1})
+
+	table.insert(data.raw["technology"]["dark-nano-armor"].unit.ingredients,{"space-science-pack", 1})
+
+	table.insert(data.raw["technology"]["uranium-armor"].unit.ingredients,{"space-science-pack", 1})
+	table.insert(data.raw["technology"]["uranium-armor"].unit.ingredients,{"agricultural-science-pack", 1})
+
+	table.insert(data.raw["technology"]["uranium-nano-armor"].unit.ingredients,{"space-science-pack", 1})
+	table.insert(data.raw["technology"]["uranium-nano-armor"].unit.ingredients,{"agricultural-science-pack", 1})
+	table.insert(data.raw["technology"]["uranium-nano-armor"].unit.ingredients,{"electromagnetic-science-pack", 1})
+	table.insert(data.raw["technology"]["uranium-nano-armor"].unit.ingredients,{"metallurgic-science-pack", 1})
+
+	table.insert(data.raw["technology"]["uranium-nano-armor-multilayer"].unit.ingredients,{"agricultural-science-pack", 1})
+	table.insert(data.raw["technology"]["uranium-nano-armor-multilayer"].unit.ingredients,{"electromagnetic-science-pack", 1})
+	table.insert(data.raw["technology"]["uranium-nano-armor-multilayer"].unit.ingredients,{"metallurgic-science-pack", 1})
+	table.insert(data.raw["technology"]["uranium-nano-armor-multilayer"].unit.ingredients,{"cryogenic-science-pack", 1})
+
+end

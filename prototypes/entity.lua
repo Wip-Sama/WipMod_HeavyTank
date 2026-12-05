@@ -12,10 +12,11 @@ data:extend(
     type = "explosion",
     name = "big-shell-explosion",
     flags = {"not-on-map"},
+		hidden_in_factoriopedia = true,
     animations =
     {
       {
-        
+
         filename = "__base__/graphics/entity/bigass-explosion/bigass-explosion-36f-1.png",
         --flags = { "compressed" },
         animation_speed = 0.5,
@@ -65,6 +66,7 @@ data:extend(
     type = "explosion",
     name = "big-atomic-explosion",
     flags = {"not-on-map"},
+		hidden_in_factoriopedia = true,
     animations =
     {
       {
@@ -117,6 +119,7 @@ data:extend(
     type = "explosion",
     name = "big-uranium-explosion",
     flags = {"not-on-map"},
+		hidden_in_factoriopedia = true,
     animations =
     {
       {
@@ -170,6 +173,7 @@ data:extend(
     type = "explosion",
     name = "big-concussive-explosion",
     flags = {"not-on-map"},
+		hidden_in_factoriopedia = true,
     animations =
     {
       {
@@ -223,6 +227,7 @@ data:extend(
     type = "explosion",
     name = "big-plasma-explosion",
     flags = {"not-on-map"},
+		hidden_in_factoriopedia = true,
     animations =
     {
       {
@@ -233,7 +238,7 @@ data:extend(
         height = 416,
         frame_count = 36,
         shift = util.by_pixel(0,-220), --(<>,AV)
-		scale = 2,
+				scale = 2,
         stripes =
         {
           {
@@ -271,23 +276,26 @@ data:extend(
     },
   },
   ------------shockwave
-    {
+  {
     type = "explosion",
     name = "shockwave-wave",
     flags = {"not-on-map"},
+		hidden_in_factoriopedia = true,
     animations =
     {
-      {
-        filename = "__base__/graphics/entity/explosion/explosion-3.png",
-        priority = "high",
-        width = 52,
-        height = 46,
-		--x = 4 * 52,
-		y = 2 * 46,
-        frame_count = 5,
-		scale = 1.5,
-        animation_speed = 1
-      }
+			{
+	      filename = "__base__/graphics/entity/explosion/explosion-3.png",
+	      draw_as_glow = true,
+	      priority = "high",
+	      line_length = 6,
+	      width = 102,
+	      height = 88,
+	      frame_count = 17,
+	      animation_speed = 0.5,
+	      shift = util.by_pixel(-1,1.5),
+	      scale = 0.5,
+	      usage = "explosion"
+	    }
     },
     --light = {intensity = 0.5, size = 10, color = {r=1.0, g=1.0, b=1.0}},
     smoke = "smoke-fast",
@@ -313,72 +321,11 @@ data:extend(
       }
     }
   },
-  
+
   ---------end
 })
------------------------------------------------------------------------------------
------------------------------ACID CLOUD-------------------------------------------
------------------------------------------------------------------------------------
-data:extend(
-{
 
-{
-    type = "smoke-with-trigger",
-    name = "ht-poison-cloud",
-    flags = {"not-on-map"},
-    show_when_smoke_off = true,
-    animation =
-    {
-      filename = "__base__/graphics/entity/cloud/cloud-45-frames.png",
-      --flags = { "compressed" },
-      priority = "low",
-      width = 256,
-      height = 256,
-      frame_count = 45,
-      animation_speed = 0.5,
-      line_length = 7,
-      scale = 3,
-    },
-    slow_down_factor = 0,
-    affected_by_wind = false,
-    cyclic = true,
-    duration = 60 * 10,
-    fade_away_duration = 1 * 60,
-    spread_duration = 10,
-    color = { r = 0.7, g = 0.7, b = 0.1, a = 0.5 },
---	color = { r = 0.7, g = 0.7, b = 0.1 },
-    action =
-    {
-      type = "direct",
-      action_delivery =
-      {
-        type = "instant",
-        target_effects =
-        {
-          type = "nested-result",
-          action =
-          {
-            type = "area",
-            radius = 11,
- --         entity_flags = {"breaths-air"},
-            action_delivery =
-            {
-              type = "instant",
-              target_effects =
-              {
-                type = "damage",
-                damage = { amount = 100, type = "acid"}
-              }
-            }
-          }
-        }
-      }
-    },
-    action_cooldown = 30
-	},
-  })
-  
-  -----------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------
 -----------------------------Storm CLOUD-------------------------------------------
 -----------------------------------------------------------------------------------
 data:extend(
@@ -386,26 +333,28 @@ data:extend(
     type = "smoke-with-trigger",
     name = "ht-storm-cloud",
     flags = {"not-on-map"},
+    hidden_in_factoriopedia = true,
     show_when_smoke_off = true,
     animation =
     {
-      filename = "__base__/graphics/entity/cloud/cloud-45-frames.png",
-      --flags = { "compressed" },
-      priority = "low",
-      width = 256,
-      height = 256,
+      width = 152,
+      height = 120,
+      line_length = 5, --5
       frame_count = 45,
-      animation_speed = 0.2,
-      line_length = 7,
-      scale = 8,
+      shift = {-0.53125, -0.4375},
+      priority = "high",
+      animation_speed = 0.2, --0.25
+      --scale = 0.7,
+      filename = "__base__/graphics/entity/smoke/smoke.png",
+      flags = { "smoke" },
     },
-    slow_down_factor = 0,
+    movement_slow_down_factor = 0.5,
     affected_by_wind = true,
     cyclic = true,
-    duration = 60 * 25,
+    duration = 60 * 10,
     fade_away_duration = 5 * 60,
     spread_duration = 10,
-    color = { r = 0.3, g = 0.3, b = 0.3, a = 0.75 },
+    color = { r = 0.1, g = 0.9, b = 0.9, a = 0.8 },
 --	color = { r = 0.7, g = 0.7, b = 0.1 },
     action =
     {
@@ -425,58 +374,168 @@ data:extend(
               type = "instant",
               target_effects =
               {
-				{
-				type = "create-explosion",
-				entity_name = "storm-lightning"
-				},
-				-- {
-				-- type = "create-sticker",
-				-- sticker = "slowdown-sticker"
-				-- },
-				{
-                type = "damage",
-                damage = { amount = 100, type = "electric"}
-				}
+								{
+									type = "create-explosion",
+									entity_name = "storm-lightning",
+									max_length = 30,
+                  duration = 30,
+								},
+								{
+                	type = "damage",
+                	damage = { amount = 100, type = "electric"}
+								},
+								{
+									type = "play-sound",
+                  sound = { category = "weapon", filename = "__WipMod_HeavyTank__/sound/tesla-turret-beam.ogg", volume = 0.3 },
+		          	},
+								{
+		              type = "create-smoke",
+		              show_in_tooltip = false,
+		              entity_name = "ht-electric-cloud-visual-dummy",
+		              initial_height = 0,
+									radius = 15,
+									color = { r = 0.0, g = 0.95, b = 0.95, a = 0.9 },
+		            },
               }
+            }
+          },
+        }
+      }
+    },
+    action_cooldown = 45
+  },
+  {
+    type = "smoke-with-trigger",
+    name = "ht-electric-cloud-visual-dummy",
+    flags = {"not-on-map"},
+    hidden = true,
+    show_when_smoke_off = true,
+    particle_count = 24,
+    particle_spread = { 3.6 * 1.05, 3.6 * 0.6 * 1.05 },
+    particle_distance_scale_factor = 0.5,
+    particle_scale_factor = { 1, 0.707 },
+    particle_duration_variation = 60 * 3,
+    wave_speed = { 0.5 / 80, 0.5 / 60 },
+    wave_distance = { 1, 0.5 },
+    spread_duration_variation = 300 - 20,
+
+    render_layer = "object",
+
+    affected_by_wind = false,
+    cyclic = true,
+    duration = 60 * 10,
+    fade_away_duration = 3 * 60,
+    spread_duration = (300 - 20) / 2 ,
+    color = { r = 0.1, g = 0.9, b = 0.9, a = 0.8 },
+
+    animation =
+    {
+      width = 152,
+      height = 120,
+      line_length = 5,
+      frame_count = 60,
+      shift = {-0.53125, -0.4375},
+      priority = "high",
+      animation_speed = 0.25,
+      filename = "__base__/graphics/entity/smoke/smoke.png",
+      flags = { "smoke" }
+    },
+    working_sound =
+    {
+      sound = {filename = "__base__/sound/fight/poison-cloud.ogg", volume = 0.5, audible_distance_modifier = 0.8},
+      max_sounds_per_prototype = 1,
+      match_volume_to_activity = true
+    }
+  },
+
+  })
+
+  ---------------------------------------------------------------------------------
+-----------------------------ACID CLOUDS ------------------------------------------
+-----------------------------------------------------------------------------------
+data:extend(
+{
+  {
+    name = "ht-poison-cloud-small",
+    type = "smoke-with-trigger",
+    flags = {"not-on-map"},
+    hidden = true,
+    hidden_in_factoriopedia = true,
+    show_when_smoke_off = true,
+    particle_count = 8,
+    particle_spread = { 3.6 * 1.05, 3.6 * 0.6 * 1.05 },
+    particle_distance_scale_factor = 0.5,
+    particle_scale_factor = { 1, 0.707 },
+    wave_speed = { 1/80, 1/60 },
+    wave_distance = { 0.3, 0.2 },
+    spread_duration_variation = 20,
+    particle_duration_variation = 60 * 3,
+    render_layer = "object",
+    slow_down_factor = 0,
+    slow_down_factor = 0,
+    affected_by_wind = false,
+    cyclic = true,
+    duration = 60 * 2,
+    fade_away_duration = 1 * 60,
+    spread_duration = 10,
+    --color = {0.239, 0.875, 0.992, 0.690}, -- #3ddffdb0,
+    color = { r = 0.1, g = 0.7, b = 0.1, a = 0.5 },
+
+    animation =
+    {
+      width = 152,
+      height = 120,
+      line_length = 5, --5
+      frame_count = 60,
+      shift = {-0.53125, -0.4375},
+      priority = "high",
+      animation_speed = 0.5, --0.25
+			scale = 0.25,
+      filename = "__base__/graphics/entity/smoke/smoke.png",
+      flags = { "smoke" }
+    },
+
+    created_effect =
+    {
+      {
+        type = "cluster",
+        cluster_count = 2,
+        distance = 2,
+        distance_deviation = 1,
+        action_delivery =
+        {
+          type = "instant",
+          target_effects =
+          {
+            {
+              type = "create-smoke",
+              show_in_tooltip = false,
+              entity_name = "poison-cloud-visual-dummy",
+              initial_height = 0
+            }
+          }
+        }
+      },
+      {
+        type = "cluster",
+        cluster_count = 2,
+        distance = 2 * 1.1,
+        distance_deviation = 1,
+        action_delivery =
+        {
+          type = "instant",
+          target_effects =
+          {
+            {
+              type = "create-smoke",
+              show_in_tooltip = false,
+              entity_name = "ht-poison-cloud-visual-dummy",
+              initial_height = 0
             }
           }
         }
       }
     },
-    action_cooldown = 45
-	},
-	
-	
-  })
-  
-  -----------------------------------------------------------------------------------
------------------------------ACID CLOUD small-------------------------------------------
------------------------------------------------------------------------------------
-data:extend(
-{{
-    type = "smoke-with-trigger",
-    name = "ht-poison-cloud-small",
-    flags = {"not-on-map"},
-    show_when_smoke_off = true,
-    animation =
-    {
-      filename = "__base__/graphics/entity/cloud/cloud-45-frames.png",
-      --flags = { "compressed" },
-      priority = "low",
-      width = 256,
-      height = 256,
-      frame_count = 45,
-      animation_speed = 0.3,
-      line_length = 7,
-      scale = 0.7,
-    },
-    slow_down_factor = 0,
-    affected_by_wind = false,
-    cyclic = true,
-    duration = 60 * 1,
-    fade_away_duration = 1 * 60,
-    spread_duration = 10,
-    color = { r = 0.7, g = 0.7, b = 0.1, a = 0.5 },
     action =
     {
       type = "direct",
@@ -490,6 +549,7 @@ data:extend(
           {
             type = "area",
             radius = 3,
+            entity_flags = {"breaths-air"},
             action_delivery =
             {
               type = "instant",
@@ -504,8 +564,166 @@ data:extend(
       }
     },
     action_cooldown = 15
-	},
-  })
+  },
+  {
+    name = "ht-poison-cloud",
+    type = "smoke-with-trigger",
+    flags = {"not-on-map"},
+    hidden = true,
+    hidden_in_factoriopedia = true,
+    show_when_smoke_off = true,
+    particle_count = 16,
+    particle_spread = { 3.6 * 1.05, 3.6 * 0.6 * 1.05 },
+    particle_distance_scale_factor = 0.5,
+    particle_scale_factor = { 1, 0.707 },
+    wave_speed = { 1/80, 1/60 },
+    wave_distance = { 0.3, 0.2 },
+    spread_duration_variation = 20,
+    particle_duration_variation = 60 * 3,
+    render_layer = "object",
+    slow_down_factor = 0,
+    affected_by_wind = false,
+    cyclic = true,
+    duration = 60 * 20,
+    fade_away_duration = 2 * 60,
+    spread_duration = 10,
+    --color = {0.239, 0.875, 0.992, 0.690}, -- #3ddffdb0,
+    color = { r = 0.1, g = 0.7, b = 0.1, a = 0.5 },
+
+    animation =
+    {
+      width = 152,
+      height = 120,
+      line_length = 5,
+      frame_count = 60,
+      shift = {-0.53125, -0.4375},
+      priority = "high",
+      animation_speed = 0.25,
+      filename = "__base__/graphics/entity/smoke/smoke.png",
+      flags = { "smoke" }
+    },
+
+
+    created_effect =
+    {
+      {
+        type = "cluster",
+        cluster_count = 10,
+        distance = 4,
+        distance_deviation = 5,
+        action_delivery =
+        {
+          type = "instant",
+          target_effects =
+          {
+            {
+              type = "create-smoke",
+              show_in_tooltip = false,
+              entity_name = "ht-poison-cloud-visual-dummy",
+              initial_height = 0
+            },
+            {
+              type = "play-sound",
+              sound = sounds.poison_capsule_explosion
+            }
+          }
+        }
+      },
+      {
+        type = "cluster",
+        cluster_count = 11,
+        distance = 8 * 1.1,
+        distance_deviation = 2,
+        action_delivery =
+        {
+          type = "instant",
+          target_effects =
+          {
+            {
+              type = "create-smoke",
+              show_in_tooltip = false,
+              entity_name = "ht-poison-cloud-visual-dummy",
+              initial_height = 0
+            }
+          }
+        }
+      }
+    },
+    action =
+    {
+      type = "direct",
+      action_delivery =
+      {
+        type = "instant",
+        target_effects =
+        {
+          type = "nested-result",
+          action =
+          {
+            type = "area",
+            radius = 11,
+            entity_flags = {"breaths-air"},
+            action_delivery =
+            {
+              type = "instant",
+              target_effects =
+              {
+                type = "damage",
+                damage = { amount = 100, type = "acid"}
+              }
+            }
+          }
+        }
+      }
+    },
+    action_cooldown = 30
+  },
+  {
+    type = "smoke-with-trigger",
+    name = "ht-poison-cloud-visual-dummy",
+    flags = {"not-on-map"},
+    hidden = true,
+    show_when_smoke_off = true,
+    particle_count = 24,
+    particle_spread = { 3.6 * 1.05, 3.6 * 0.6 * 1.05 },
+    particle_distance_scale_factor = 0.5,
+    particle_scale_factor = { 1, 0.707 },
+    particle_duration_variation = 60 * 3,
+    wave_speed = { 0.5 / 80, 0.5 / 60 },
+    wave_distance = { 1, 0.5 },
+    spread_duration_variation = 300 - 20,
+
+    render_layer = "object",
+
+    affected_by_wind = false,
+    cyclic = true,
+    duration = 60 * 20 + 4 * 60,
+    fade_away_duration = 3 * 60,
+    spread_duration = (300 - 20) / 2 ,
+    --color = {0.014, 0.358, 0.395, 0.322}, -- #035b6452
+    color = {0.8, 0.1, 0.8, 0.322}, -- #035b6452
+
+    animation =
+    {
+      width = 152,
+      height = 120,
+      line_length = 5,
+      frame_count = 60,
+      shift = {-0.53125, -0.4375},
+      priority = "high",
+      animation_speed = 0.25,
+      filename = "__base__/graphics/entity/smoke/smoke.png",
+      flags = { "smoke" }
+    },
+    working_sound =
+    {
+      sound = {filename = "__base__/sound/fight/poison-cloud.ogg", volume = 0.5, audible_distance_modifier = 0.8},
+      max_sounds_per_prototype = 1,
+      match_volume_to_activity = true
+    }
+  },
+
+})
 -----------------------------------------------------------------------------------
 -----------------------------------Napalm------------------------------------------
 -----------------------------------------------------------------------------------
@@ -531,201 +749,110 @@ function fireutil.create_fire_pictures(opts)
  --local fire_flags = { "compressed" }
   local fire_flags = {}
   local retval = {
-    {
-      filename = "__base__/graphics/entity/fire-flame/fire-flame-04.png",
-      line_length = 8,
-      width = 60,
-      height = 118,
-      frame_count = 25,
-      axially_symmetrical = false,
-      direction_count = 1,
-      blend_mode = fire_blend_mode,
-      animation_speed = fire_animation_speed,
-      scale = fire_scale,
-      tint = fire_tint,
-      flags = fire_flags,
-      shift = { -0.0390625, -0.90625 }
-    },
-    {
-      filename = "__base__/graphics/entity/fire-flame/fire-flame-04.png",
-      line_length = 8,
-      width = 63,
-      height = 116,
-      frame_count = 25,
-      axially_symmetrical = false,
-      direction_count = 1,
-      blend_mode = fire_blend_mode,
-      animation_speed = fire_animation_speed,
-      scale = fire_scale,
-      tint = fire_tint,
-      flags = fire_flags,
-      shift = { -0.015625, -0.914065 }
-    },
-    {
-      filename = "__base__/graphics/entity/fire-flame/fire-flame-04.png",
-      line_length = 8,
-      width = 61,
-      height = 122,
-      frame_count = 25,
-      axially_symmetrical = false,
-      direction_count = 1,
-      blend_mode = fire_blend_mode,
-      animation_speed = fire_animation_speed,
-      scale = fire_scale,
-      tint = fire_tint,
-      flags = fire_flags,
-      shift = { -0.0078125, -0.90625 }
-    },
-    {
-      filename = "__base__/graphics/entity/fire-flame/fire-flame-03.png",
-      line_length = 8,
-      width = 65,
-      height = 108,
-      frame_count = 25,
-      axially_symmetrical = false,
-      direction_count = 1,
-      blend_mode = fire_blend_mode,
-      animation_speed = fire_animation_speed,
-      scale = fire_scale,
-      tint = fire_tint,
-      flags = fire_flags,
-      shift = { -0.0625, -0.64844 }
-    },
-    {
-      filename = "__base__/graphics/entity/fire-flame/fire-flame-02.png",
-      line_length = 8,
-      width = 64,
-      height = 101,
-      frame_count = 25,
-      axially_symmetrical = false,
-      direction_count = 1,
-      blend_mode = fire_blend_mode,
-      animation_speed = fire_animation_speed,
-      scale = fire_scale,
-      tint = fire_tint,
-      flags = fire_flags,
-      shift = { -0.03125, -0.695315 }
-    },
-    {
+      {
       filename = "__base__/graphics/entity/fire-flame/fire-flame-01.png",
-      line_length = 8,
-      width = 50,
-      height = 98,
-      frame_count = 32,
-      axially_symmetrical = false,
-      direction_count = 1,
-      blend_mode = fire_blend_mode,
-      animation_speed = fire_animation_speed,
-      scale = fire_scale,
-      tint = fire_tint,
-      flags = fire_flags,
-      shift = { -0.0546875, -0.77344 }
-    },
-    {
-      filename = "__base__/graphics/entity/fire-flame/fire-flame-04.png",
-      line_length = 8,
-      width = 54,
-      height = 84,
-      frame_count = 32,
-      axially_symmetrical = false,
-      direction_count = 1,
-      blend_mode = fire_blend_mode,
-      animation_speed = fire_animation_speed,
-      scale = fire_scale,
-      tint = fire_tint,
-      flags = fire_flags,
-      shift = { 0.015625, -0.640625 }
-    },
-    {
-      filename = "__base__/graphics/entity/fire-flame/fire-flame-03.png",
-      line_length = 8,
-      width = 65,
-      height = 92,
-      frame_count = 32,
-      axially_symmetrical = false,
-      direction_count = 1,
-      blend_mode = fire_blend_mode,
-      animation_speed = fire_animation_speed,
-      scale = fire_scale,
-      tint = fire_tint,
-      flags = fire_flags,
-      shift = { 0, -0.83594 }
-    },
-    {
-      filename = "__base__/graphics/entity/fire-flame/fire-flame-03.png",
-      line_length = 8,
-      width = 59,
-      height = 103,
-      frame_count = 32,
-      axially_symmetrical = false,
-      direction_count = 1,
-      blend_mode = fire_blend_mode,
-      animation_speed = fire_animation_speed,
-      scale = fire_scale,
-      tint = fire_tint,
-      flags = fire_flags,
-      shift = { 0.03125, -0.882815 }
-    },
-    {
-      filename = "__base__/graphics/entity/fire-flame/fire-flame-04.png",
-      line_length = 8,
-      width = 67,
+      line_length = 10,
+      width = 84,
       height = 130,
-      frame_count = 32,
-      axially_symmetrical = false,
-      direction_count = 1,
+      frame_count = 90,
       blend_mode = fire_blend_mode,
-      animation_speed = fire_animation_speed,
-      scale = fire_scale,
+      animation_speed = fire_animation_speed1,
+      scale = fire_scale1,
       tint = fire_tint,
       flags = fire_flags,
-      shift = { 0.015625, -1.109375 }
-    },
-    {
-      filename = "__base__/graphics/entity/fire-flame/fire-flame-03.png",
-      line_length = 8,
-      width = 74,
-      height = 117,
-      frame_count = 32,
-      axially_symmetrical = false,
-      direction_count = 1,
-      blend_mode = fire_blend_mode,
-      animation_speed = fire_animation_speed,
-      scale = fire_scale,
-      tint = fire_tint,
-      flags = fire_flags,
-      shift = { 0.046875, -0.984375 }
+      shift = { 0, -0.7 }
     },
     {
       filename = "__base__/graphics/entity/fire-flame/fire-flame-02.png",
-      line_length = 8,
-      width = 74,
-      height = 114,
-      frame_count = 32,
-      axially_symmetrical = false,
-      direction_count = 1,
+      line_length = 10,
+      width = 82,
+      height = 106,
+      frame_count = 90,
       blend_mode = fire_blend_mode,
-      animation_speed = fire_animation_speed,
-      scale = fire_scale,
+      animation_speed = fire_animation_speed1,
+      scale = fire_scale1,
       tint = fire_tint,
       flags = fire_flags,
-      shift = { 0.0078125, -0.96875 }
+      shift = { 0, -0.7 }
+    },
+    {
+      filename = "__base__/graphics/entity/fire-flame/fire-flame-03.png",
+      line_length = 10,
+      width = 84,
+      height = 124,
+      frame_count = 90,
+      blend_mode = fire_blend_mode,
+      animation_speed = fire_animation_speed1,
+      scale = fire_scale1,
+      tint = fire_tint,
+      flags = fire_flags,
+      shift = { 0, -0.7 }
+    },
+    {
+      filename = "__base__/graphics/entity/fire-flame/fire-flame-04.png",
+      line_length = 10,
+      width = 84,
+      height = 94,
+      frame_count = 90,
+      blend_mode = fire_blend_mode,
+      animation_speed = fire_animation_speed1,
+      scale = fire_scale1,
+      tint = fire_tint,
+      flags = fire_flags,
+      shift = { 0, -0.25 }
     },
     {
       filename = "__base__/graphics/entity/fire-flame/fire-flame-01.png",
-      line_length = 8,
-      width = 66,
-      height = 119,
-      frame_count = 32,
-      axially_symmetrical = false,
-      direction_count = 1,
+      line_length = 10,
+      width = 84,
+      height = 130,
+      frame_count = 90,
       blend_mode = fire_blend_mode,
-      animation_speed = fire_animation_speed,
-      scale = fire_scale,
+      animation_speed = fire_animation_speed2,
+      scale = fire_scale2,
       tint = fire_tint,
       flags = fire_flags,
-      shift = { -0.0703125, -1.039065 }
+      shift = { 0, -0.7 }
     },
+    {
+      filename = "__base__/graphics/entity/fire-flame/fire-flame-02.png",
+      line_length = 10,
+      width = 82,
+      height = 106,
+      frame_count = 90,
+      blend_mode = fire_blend_mode,
+      animation_speed = fire_animation_speed2,
+      scale = fire_scale2,
+      tint = fire_tint,
+      flags = fire_flags,
+      shift = { 0, -0.7 }
+    },
+    {
+      filename = "__base__/graphics/entity/fire-flame/fire-flame-03.png",
+      line_length = 10,
+      width = 84,
+      height = 124,
+      frame_count = 90,
+      blend_mode = fire_blend_mode,
+      animation_speed = fire_animation_speed2,
+      scale = fire_scale2,
+      tint = fire_tint,
+      flags = fire_flags,
+      shift = { 0, -0.7 }
+    },
+    {
+      filename = "__base__/graphics/entity/fire-flame/fire-flame-04.png",
+      line_length = 10,
+      width = 84,
+      height = 94,
+      frame_count = 90,
+      blend_mode = fire_blend_mode,
+      animation_speed = fire_animation_speed2,
+      scale = fire_scale2,
+      tint = fire_tint,
+      flags = fire_flags,
+      shift = { 0, -0.25 }
+    }
   }
   return fireutil.foreach(retval, function(tab)
     if tab.shift and tab.scale then tab.shift = { tab.shift[1] * tab.scale, tab.shift[2] * tab.scale } end
@@ -778,27 +905,28 @@ data:extend({
 	type = "fire",
 	name = "ht-napalm-flame",
 	flags = {"placeable-off-grid", "not-on-map"},
+	hidden_in_factoriopedia = true,
 	color = {r=0, g=0.5, b=0.7, a=0.9},
 	damage_per_tick = {amount = 2, type = "ht-fire"},
 	maximum_damage_multiplier = 6,
 	damage_multiplier_increase_per_added_fuel = 1,
 	damage_multiplier_decrease_per_tick = 0.005,
-	
+
 	spawn_entity = "fire-flame-on-tree",
-	
+
 	spread_delay = 300,
 	spread_delay_deviation = 180,
 	maximum_spread_count = 100,
-	
+
 	flame_alpha = 0.35,
 	flame_alpha_deviation = 0.05,
-	
+
 	emissions_per_tick = 0.005,
-	
+
 	add_fuel_cooldown = 10,
 	fade_in_duration = 30,
 	fade_out_duration = 30,
-	
+
 	initial_lifetime = 60*10, --120
 	lifetime_increase_by = 150, --150
 	lifetime_increase_cooldown = 4,
@@ -807,12 +935,12 @@ data:extend({
 	--initial_flame_count = 1,
 	burnt_patch_lifetime = 1800,
 
-	
-	pictures = fireutil.create_fire_pictures({ blend_mode = "normal", animation_speed = 1, scale = 0.5}),
-	
-	smoke_source_pictures = 
+
+	pictures = fireutil.create_fire_pictures({ blend_mode = "normal", animation_speed = 0.2, scale = 0.5}),
+
+	smoke_source_pictures =
 	{
-		{ 
+		{
 			filename = "__base__/graphics/entity/fire-flame/fire-smoke-source-1.png",
 			line_length = 8,
 			width = 101,
@@ -822,9 +950,9 @@ data:extend({
 			direction_count = 1,
 			shift = {-0.109375, -1.1875},
 			animation_speed = 0.5,
-		tint = make_color(1, 0.5, 1, 0.75),
+			tint = make_color(1, 0.5, 1, 0.75),
 		},
-		{ 
+		{
 			filename = "__base__/graphics/entity/fire-flame/fire-smoke-source-2.png",
 			line_length = 8,
 			width = 99,
@@ -837,10 +965,10 @@ data:extend({
 		tint = make_color(1, 0.5, 1, 0.75),
 		},
 	},
-	
+
 	burnt_patch_pictures = fireutil.create_burnt_patch_pictures(),
 	burnt_patch_alpha_default = 0.4,
-	burnt_patch_alpha_variations = 
+	burnt_patch_alpha_variations =
 	{
 		{ tile = "stone-path", alpha = 0.26 },
 		{ tile = "concrete", alpha = 0.24 },
@@ -862,730 +990,13 @@ data:extend({
 --	},
 
 	light = {intensity = 1, size = 20},
-	
+
 	working_sound =
 	{
 		sound = { filename = "__base__/sound/furnace.ogg" },
 		max_sounds_per_type = 3
 	},
 },
--------------------------------------------------------------------------------------
-----------------Water Dumper--------------------------------------------------
--------------------------------------------------------------------------------------
- -- {
-    -- type = "assembling-machine",
-    -- name = "offshore-dump",
-    -- icon = "__base__/graphics/icons/offshore-pump.png",
-    -- icon_size = 32,
-    -- flags = {"placeable-neutral", "player-creation", "filter-directions"},
-    -- collision_mask = { "ground-tile", "object-layer" },
-    -- fluid_box_tile_collision_test = { "ground-tile" },
-    -- adjacent_tile_collision_test = { "water-tile" },
-    -- minable = {mining_time = 1, result = "offshore-dump"},
-    -- max_health = 150,
-    -- corpse = "small-remnants",
-	-- energy_source =
-    -- {
-	 -- type = "electric",
-      -- usage_priority = "secondary-input",
-      -- emissions = 0
-    -- },
-	-- energy_usage = 10,
-    -- resistances =
-    -- {
-      -- {
-        -- type = "fire",
-        -- percent = 70
-      -- },
-      -- {
-        -- type = "impact",
-        -- percent = 30
-      -- }
-    -- },
-    -- collision_box = {{-0.6, -1.05}, {0.6, 0.3}},
-    -- selection_box = {{-1, -1.49}, {1, 0.49}},
-    -- fluid_box =
-    -- {
-      -- base_area = 1,
-      -- base_level = -1,
-      -- pipe_covers = pipecoverspictures(),
-      -- production_type = "input",
-      -- pipe_connections =
-      -- {
-        -- {
-          -- position = {0, 1},
-          -- type = "input"
-        -- },
-      -- },
-    -- },
-    -- crafting_categories = {"crafting-with-fluid"},
-    -- crafting_speed = 1,
-	-- ingredient_count = 2,
-    -- tile_width = 1,
-    -- tile_height = 1,
-    -- vehicle_impact_sound =  { filename = "__base__/sound/car-metal-impact.ogg", volume = 0.65 },
-
-
-
-	-- animation =
-    -- {
-      -- north =
-      -- {
-        -- filename = "__base__/graphics/entity/offshore-pump/offshore-pump.png",
-        -- priority = "high",
-        -- frame_count = 1,
-        -- line_length = 1,
-        -- shift = {0.90625, 0.0625},
-        -- width = 160,
-        -- height = 102
-      -- },
-      -- east =
-      -- {
-        -- filename = "__base__/graphics/entity/offshore-pump/offshore-pump.png",
-        -- priority = "high",
-        -- shift = {0.90625, 0.0625},
-		-- frame_count = 1,
-        -- line_length = 1,
-        -- x = 160,
-        -- width = 160,
-        -- height = 102
-      -- },
-      -- south =
-      -- {
-        -- filename = "__base__/graphics/entity/offshore-pump/offshore-pump.png",
-        -- priority = "high",
-		-- frame_count = 1,
-        -- line_length = 1,
-        -- shift = {0.90625, 0.65625},
-        -- x = 320,
-        -- width = 160,
-        -- height = 102
-      -- },
-      -- west =
-      -- {
-        -- filename = "__base__/graphics/entity/offshore-pump/offshore-pump.png",
-        -- priority = "high",
-		-- frame_count = 1,
-        -- line_length = 1,
-        -- shift = {1.0, 0.0625},
-        -- x = 480,
-        -- width = 160,
-        -- height = 102
-      -- }
-    -- },
-    -- placeable_position_visualization =
-    -- {
-      -- filename = "__core__/graphics/cursor-boxes-32x32.png",
-      -- priority = "extra-high-no-scale",
-      -- width = 64,
-      -- height = 64,
-      -- scale = 0.5,
-      -- x = 3*64
-    -- }
--- },
--------------------------------------------------------------------------------------
-----------------Deep Pump--------------------------------------------------
-------------------------------------------------------------------------------------
-
-   {
-    type = "offshore-pump",
-    name = "deep-pump",
-    icon = "__base__/graphics/icons/offshore-pump.png",
-    icon_size = 64,
-    flags = {"placeable-neutral", "player-creation", "filter-directions"},
-
-    collision_mask = {layers={object=true, train=true, is_object=true, is_lower_object=true}}, -- collide just with object-layer and train-layer which don't collide with water, this allows us to build on 1 tile wide ground
-    tile_buildability_rules =
-    {
-      {area = {{-0.4, -0.4}, {0.4, 0.4}}, required_tiles = {layers={ground_tile=true}}, colliding_tiles = {layers={water_tile=true}}, remove_on_collision = true},
-      {area = {{-1, -2}, {1, -1}}, required_tiles = {layers={water_tile=true}}, colliding_tiles = {layers={}}},
-    },
-
-    minable = {mining_time = 0.1, result = "offshore-pump"},
-    max_health = 150,
-    corpse = "small-remnants",
-    dying_explosion = "offshore-pump-explosion",
-    fluid = "deep-water",
-    resistances =
-    {
-      {
-        type = "fire",
-        percent = 70
-      },
-      {
-        type = "impact",
-        percent = 30
-      }
-    },
-    collision_box = {{-0.6, -1.05}, {0.6, 0.3}},
-    selection_box = {{-1, -1.49}, {1, 0.49}},
-
-    damaged_trigger_effect = hit_effects.entity(),
-    fluid_box = {
-      volume = 100,
-      pipe_covers = pipecoverspictures(),
-      production_type = "output",
-      pipe_connections = {
-        {
-          position = {0, 0},
-          direction = defines.direction.south,
-          flow_direction = "output"
-        }
-      }
-    },
-    energy_source = {
-      type = "void"
-    },
-    energy_usage = "1W",
-    fluid_source_offset = {0, -1},
-    pumping_speed = 20,
-    tile_width = 1,
-    tile_height = 1,
-    vehicle_impact_sound = sounds.generic_impact,
-    working_sound =
-    {
-      sound =
-      {
-        {
-          filename = "__base__/sound/offshore-pump.ogg",
-          volume = 0.4
-        }
-      },
-      match_volume_to_activity = true,
-      max_sounds_per_type = 3,
-      fade_in_ticks = 10,
-      fade_out_ticks = 30,
-    },
-    min_perceived_performance = 0.5,
-    always_draw_fluid = true,
-    graphics_set =
-    {
-      underwater_layer_offset = 30,
-      base_render_layer = "ground-patch",
-      animation =
-      {
-        north =
-        {
-          layers =
-          {
-            {
-              filename = "__base__/graphics/entity/offshore-pump/offshore-pump_North.png",
-              priority = "high",
-              line_length = 8,
-              frame_count = 32,
-              animation_speed = 0.25,
-              width = 48,
-              height = 84,
-              shift = util.by_pixel(-2, -16),
-              hr_version =
-              {
-                filename = "__base__/graphics/entity/offshore-pump/offshore-pump_North.png",
-                priority = "high",
-                line_length = 8,
-                frame_count = 32,
-                animation_speed = 0.25,
-                width = 90,
-                height = 162,
-                shift = util.by_pixel(-1, -15),
-                scale = 0.5
-              }
-            },
-            {
-              filename = "__base__/graphics/entity/offshore-pump/offshore-pump_North-shadow.png",
-              priority = "high",
-              line_length = 8,
-              frame_count = 32,
-              animation_speed = 0.25,
-              width = 78,
-              height = 70,
-              shift = util.by_pixel(12, -8),
-              draw_as_shadow = true,
-              hr_version =
-              {
-                filename = "__base__/graphics/entity/offshore-pump/offshore-pump_North-shadow.png",
-                priority = "high",
-                line_length = 8,
-                frame_count = 32,
-                animation_speed = 0.25,
-                width = 150,
-                height = 134,
-                shift = util.by_pixel(13, -7),
-                draw_as_shadow = true,
-                scale = 0.5
-              }
-            }
-          }
-        },
-        east =
-        {
-          layers =
-          {
-            {
-              filename = "__base__/graphics/entity/offshore-pump/offshore-pump_East.png",
-              priority = "high",
-              line_length = 8,
-              frame_count = 32,
-              animation_speed = 0.25,
-              width = 64,
-              height = 52,
-              shift = util.by_pixel(14, -2),
-              hr_version =
-              {
-                filename = "__base__/graphics/entity/offshore-pump/offshore-pump_East.png",
-                priority = "high",
-                line_length = 8,
-                frame_count = 32,
-                animation_speed = 0.25,
-                width = 124,
-                height = 102,
-                shift = util.by_pixel(15, -2),
-                scale = 0.5
-              }
-            },
-            {
-              filename = "__base__/graphics/entity/offshore-pump/offshore-pump_East-shadow.png",
-              priority = "high",
-              line_length = 8,
-              frame_count = 32,
-              animation_speed = 0.25,
-              width = 88,
-              height = 34,
-              shift = util.by_pixel(28, 8),
-              draw_as_shadow = true,
-              hr_version =
-              {
-                filename = "__base__/graphics/entity/offshore-pump/offshore-pump_East-shadow.png",
-                priority = "high",
-                line_length = 8,
-                frame_count = 32,
-                animation_speed = 0.25,
-                width = 180,
-                height = 66,
-                shift = util.by_pixel(27, 8),
-                draw_as_shadow = true,
-                scale = 0.5
-              }
-            }
-          }
-        },
-        south =
-        {
-          layers =
-          {
-            {
-              filename = "__base__/graphics/entity/offshore-pump/offshore-pump_South.png",
-              priority = "high",
-              line_length = 8,
-              frame_count = 32,
-              animation_speed = 0.25,
-              width = 48,
-              height = 96,
-              shift = util.by_pixel(-2, 0),
-              hr_version =
-              {
-                filename = "__base__/graphics/entity/offshore-pump/offshore-pump_South.png",
-                priority = "high",
-                line_length = 8,
-                frame_count = 32,
-                animation_speed = 0.25,
-                width = 92,
-                height = 192,
-                shift = util.by_pixel(-1, 0),
-                scale = 0.5
-              }
-            },
-            {
-              filename = "__base__/graphics/entity/offshore-pump/offshore-pump_South-shadow.png",
-              priority = "high",
-              line_length = 8,
-              frame_count = 32,
-              animation_speed = 0.25,
-              width = 80,
-              height = 66,
-              shift = util.by_pixel(16, 22),
-              draw_as_shadow = true,
-              hr_version =
-              {
-                filename = "__base__/graphics/entity/offshore-pump/offshore-pump_South-shadow.png",
-                priority = "high",
-                line_length = 8,
-                frame_count = 32,
-                animation_speed = 0.25,
-                width = 164,
-                height = 128,
-                shift = util.by_pixel(15, 23),
-                draw_as_shadow = true,
-                scale = 0.5
-              }
-            }
-          }
-        },
-        west =
-        {
-          layers =
-          {
-            {
-              filename = "__base__/graphics/entity/offshore-pump/offshore-pump_West.png",
-              priority = "high",
-              line_length = 8,
-              frame_count = 32,
-              animation_speed = 0.25,
-              width = 64,
-              height = 52,
-              shift = util.by_pixel(-16, -2),
-              hr_version =
-              {
-                filename = "__base__/graphics/entity/offshore-pump/offshore-pump_West.png",
-                priority = "high",
-                line_length = 8,
-                frame_count = 32,
-                animation_speed = 0.25,
-                width = 124,
-                height = 102,
-                shift = util.by_pixel(-15, -2),
-                scale = 0.5
-              }
-            },
-            {
-              filename = "__base__/graphics/entity/offshore-pump/offshore-pump_West-shadow.png",
-              priority = "high",
-              line_length = 8,
-              frame_count = 32,
-              animation_speed = 0.25,
-              width = 88,
-              height = 34,
-              shift = util.by_pixel(-4, 8),
-              draw_as_shadow = true,
-              hr_version =
-              {
-                filename = "__base__/graphics/entity/offshore-pump/offshore-pump_West-shadow.png",
-                priority = "high",
-                line_length = 8,
-                frame_count = 32,
-                animation_speed = 0.25,
-                width = 172,
-                height = 66,
-                shift = util.by_pixel(-3, 8),
-                draw_as_shadow = true,
-                scale = 0.5
-              }
-            }
-          }
-        }
-      },
-      fluid_animation =
-      {
-        north =
-        {
-          filename = "__base__/graphics/entity/offshore-pump/offshore-pump_North-fluid.png",
-          apply_runtime_tint = true,
-          line_length = 8,
-          frame_count = 32,
-          animation_speed = 0.25,
-          width = 22,
-          height = 20,
-          shift = util.by_pixel(-2, -22),
-          hr_version = {
-            filename = "__base__/graphics/entity/offshore-pump/offshore-pump_North-fluid.png",
-            apply_runtime_tint = true,
-            line_length = 8,
-            frame_count = 32,
-            animation_speed = 0.25,
-            width = 40,
-            height = 40,
-            shift = util.by_pixel(-1, -22),
-            scale = 0.5
-          }
-        },
-        east =
-        {
-          filename = "__base__/graphics/entity/offshore-pump/offshore-pump_East-fluid.png",
-          apply_runtime_tint = true,
-          line_length = 8,
-          frame_count = 32,
-          animation_speed = 0.25,
-          width = 20,
-          height = 24,
-          shift = util.by_pixel(6, -10),
-          hr_version = {
-            filename = "__base__/graphics/entity/offshore-pump/offshore-pump_East-fluid.png",
-            apply_runtime_tint = true,
-            line_length = 8,
-            frame_count = 32,
-            animation_speed = 0.25,
-            width = 38,
-            height = 50,
-            shift = util.by_pixel(6, -11),
-            scale = 0.5
-          }
-        },
-        south =
-        {
-          filename = "__base__/graphics/entity/offshore-pump/offshore-pump_South-fluid.png",
-          apply_runtime_tint = true,
-          line_length = 8,
-          frame_count = 32,
-          animation_speed = 0.25,
-          width = 20,
-          height = 8,
-          shift = util.by_pixel(-2, -4),
-          hr_version = {
-            filename = "__base__/graphics/entity/offshore-pump/offshore-pump_South-fluid.png",
-            apply_runtime_tint = true,
-            line_length = 8,
-            frame_count = 32,
-            animation_speed = 0.25,
-            width = 36,
-            height = 14,
-            shift = util.by_pixel(-1, -4),
-            scale = 0.5
-          }
-        },
-        west =
-        {
-          filename = "__base__/graphics/entity/offshore-pump/offshore-pump_West-fluid.png",
-          apply_runtime_tint = true,
-          line_length = 8,
-          frame_count = 32,
-          animation_speed = 0.25,
-          width = 20,
-          height = 24,
-          shift = util.by_pixel(-8, -10),
-          hr_version = {
-            filename = "__base__/graphics/entity/offshore-pump/offshore-pump_West-fluid.png",
-            apply_runtime_tint = true,
-            line_length = 8,
-            frame_count = 32,
-            animation_speed = 0.25,
-            width = 36,
-            height = 50,
-            shift = util.by_pixel(-7, -11),
-            scale = 0.5
-          }
-        }
-      },
-      glass_pictures =
-      {
-        north =
-        {
-          filename = "__base__/graphics/entity/offshore-pump/offshore-pump_North-glass.png",
-          width = 18,
-          height = 20,
-          shift = util.by_pixel(-2, -22),
-          hr_version =
-          {
-            filename = "__base__/graphics/entity/offshore-pump/offshore-pump_North-glass.png",
-            width = 36,
-            height = 40,
-            shift = util.by_pixel(-2, -22),
-            scale = 0.5
-          }
-        },
-        east =
-        {
-          filename = "__base__/graphics/entity/offshore-pump/offshore-pump_East-glass.png",
-          width = 18,
-          height = 18,
-          shift = util.by_pixel(4, -14),
-          hr_version =
-          {
-            filename = "__base__/graphics/entity/offshore-pump/offshore-pump_East-glass.png",
-            width = 30,
-            height = 32,
-            shift = util.by_pixel(5, -13),
-            scale = 0.5
-          }
-        },
-        south =
-        {
-          filename = "__base__/graphics/entity/offshore-pump/offshore-pump_South-glass.png",
-          width = 22,
-          height = 12,
-          shift = util.by_pixel(-2, -6),
-          hr_version =
-          {
-            filename = "__base__/graphics/entity/offshore-pump/offshore-pump_South-glass.png",
-            width = 40,
-            height = 24,
-            shift = util.by_pixel(-1, -6),
-            scale = 0.5
-          }
-        },
-        west =
-        {
-          filename = "__base__/graphics/entity/offshore-pump/offshore-pump_West-glass.png",
-          width = 16,
-          height = 16,
-          shift = util.by_pixel(-6, -14),
-          hr_version =
-          {
-            filename = "__base__/graphics/entity/offshore-pump/offshore-pump_West-glass.png",
-            width = 30,
-            height = 32,
-            shift = util.by_pixel(-6, -14),
-            scale = 0.5
-          }
-        }
-      },
-      base_pictures =
-      {
-        north =
-        {
-          filename = "__base__/graphics/entity/offshore-pump/offshore-pump_North-legs.png",
-          width = 60,
-          height = 52,
-          shift = util.by_pixel(-2, -4),
-          hr_version =
-          {
-            filename = "__base__/graphics/entity/offshore-pump/offshore-pump_North-legs.png",
-            width = 114,
-            height = 106,
-            shift = util.by_pixel(-1, -5),
-            scale = 0.5
-          }
-        },
-        east =
-        {
-          filename = "__base__/graphics/entity/offshore-pump/offshore-pump_East-legs.png",
-          width = 54,
-          height = 32,
-          shift = util.by_pixel(4, 12),
-          hr_version =
-          {
-            filename = "__base__/graphics/entity/offshore-pump/offshore-pump_East-legs.png",
-            width = 106,
-            height = 60,
-            shift = util.by_pixel(4, 13),
-            scale = 0.5
-          }
-        },
-        south =
-        {
-          filename = "__base__/graphics/entity/offshore-pump/offshore-pump_South-legs.png",
-          width = 56,
-          height = 54,
-          shift = util.by_pixel(-2, 6),
-          hr_version =
-          {
-            filename = "__base__/graphics/entity/offshore-pump/offshore-pump_South-legs.png",
-            width = 110,
-            height = 108,
-            shift = util.by_pixel(-2, 6),
-            scale = 0.5
-          }
-        },
-        west =
-        {
-          filename = "__base__/graphics/entity/offshore-pump/offshore-pump_West-legs.png",
-          width = 54,
-          height = 32,
-          shift = util.by_pixel(-6, 12),
-          hr_version =
-          {
-            filename = "__base__/graphics/entity/offshore-pump/offshore-pump_West-legs.png",
-            width = 108,
-            height = 64,
-            shift = util.by_pixel(-6, 12),
-            scale = 0.5
-          }
-        }
-      },
-      underwater_pictures =
-      {
-        north =
-        {
-          filename = "__base__/graphics/entity/offshore-pump/offshore-pump_North-underwater.png",
-          width = 52,
-          height = 16,
-          shift = util.by_pixel(-2, -34),
-          hr_version =
-          {
-            filename = "__base__/graphics/entity/offshore-pump/offshore-pump_North-underwater.png",
-            width = 98,
-            height = 36,
-            shift = util.by_pixel(-1, -32),
-            scale = 0.5
-          }
-        },
-        east =
-        {
-          filename = "__base__/graphics/entity/offshore-pump/offshore-pump_East-underwater.png",
-          width = 18,
-          height = 38,
-          shift = util.by_pixel(40, 16),
-          hr_version =
-          {
-            filename = "__base__/graphics/entity/offshore-pump/offshore-pump_East-underwater.png",
-            width = 40,
-            height = 72,
-            shift = util.by_pixel(39, 17),
-            scale = 0.5
-          }
-        },
-        south =
-        {
-          filename = "__base__/graphics/entity/offshore-pump/offshore-pump_South-underwater.png",
-          width = 52,
-          height = 26,
-          shift = util.by_pixel(-2, 48),
-          hr_version =
-          {
-            filename = "__base__/graphics/entity/offshore-pump/offshore-pump_South-underwater.png",
-            width = 98,
-            height = 48,
-            shift = util.by_pixel(-1, 49),
-            scale = 0.5
-          }
-        },
-        west =
-        {
-          filename = "__base__/graphics/entity/offshore-pump/offshore-pump_West-underwater.png",
-          width = 20,
-          height = 34,
-          shift = util.by_pixel(-40, 18),
-          hr_version =
-          {
-            filename = "__base__/graphics/entity/offshore-pump/offshore-pump_West-underwater.png",
-            width = 40,
-            height = 72,
-            shift = util.by_pixel(-40, 17),
-            scale = 0.5
-          }
-        }
-      }
-    },
-    placeable_position_visualization =
-    {
-      filename = "__core__/graphics/cursor-boxes-32x32.png",
-      priority = "extra-high-no-scale",
-      width = 64,
-      height = 64,
-      scale = 0.5,
-      x = 3*64
-    },
-    circuit_connector = circuit_connector_definitions["offshore-pump"],
-    circuit_wire_max_distance = default_circuit_wire_max_distance,
-    water_reflection =
-    {
-      pictures =
-      {
-        filename = "__base__/graphics/entity/offshore-pump/offshore-pump-reflection.png",
-        priority = "extra-high",
-        width = 132,
-        height = 156,
-        shift = util.by_pixel(0, 19),
-        variation_count = 4,
-        scale = 1,
-      },
-      rotate = false,
-      orientation_to_variation = true
-    }
-  },
-  
-  
------------------------------------------------
-
-
 
 })
 

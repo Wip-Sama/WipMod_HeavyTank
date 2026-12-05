@@ -7,7 +7,7 @@ data:extend(
       type = "recipe",
       name = "HeavyTank_experimental_tank",
       energy_required = 120,
-      category = "advanced-crafting",
+      categories = {"advanced-crafting"},
       enabled = false,
       subgroup = "experimental-tank",
       order = "a",
@@ -29,7 +29,7 @@ data:extend(
       type = "recipe",
       name = "HeavyTank_heavy_track",
       energy_required = 30,
-      category = "advanced-crafting",
+      categories = {"advanced-crafting"},
       enabled = false,
       subgroup = "heavy-tank",
       ingredients =
@@ -46,7 +46,7 @@ data:extend(
       type = "recipe",
       name = "HeavyTank_heavy_frame",
       energy_required = 60,
-      category = "advanced-crafting",
+      categories = {"advanced-crafting"},
       enabled = false,
       subgroup = "heavy-tank",
       ingredients =
@@ -62,7 +62,7 @@ data:extend(
     {
       type = "recipe",
       name = "HeavyTank_heavy_tower",
-      category = "advanced-crafting",
+      categories = {"advanced-crafting"},
       energy_required = 60,
       enabled = false,
       subgroup = "heavy-tank",
@@ -82,7 +82,7 @@ data:extend(
     {
       type = "recipe",
       name = "HeavyTank_heavy_engine",
-      category = "advanced-crafting",
+      categories = {"advanced-crafting"},
       energy_required = 60,
       enabled = false,
       subgroup = "heavy-tank",
@@ -99,7 +99,7 @@ data:extend(
       type = "recipe",
       name = "HeavyTank_heavy_tank",
       energy_required = 120,
-      category = "advanced-crafting",
+      categories = {"advanced-crafting"},
       enabled = false,
       subgroup = "heavy-tank",
       ingredients =
@@ -120,7 +120,7 @@ data:extend(
       name = "HeavyTank_medium_track",
       energy_required = 15,
       enabled = false,
-      category = "advanced-crafting",
+      categories = {"advanced-crafting"},
       subgroup = "medium-tank",
       ingredients =
       {
@@ -136,7 +136,7 @@ data:extend(
       type = "recipe",
       name = "HeavyTank_medium_frame",
       energy_required = 30,
-      category = "advanced-crafting",
+      categories = {"advanced-crafting"},
       enabled = false,
       subgroup = "medium-tank",
       ingredients =
@@ -153,7 +153,7 @@ data:extend(
       type = "recipe",
       name = "HeavyTank_medium_tower",
       energy_required = 30,
-      category = "advanced-crafting",
+      categories = {"advanced-crafting"},
       enabled = false,
       subgroup = "medium-tank",
       ingredients =
@@ -170,7 +170,7 @@ data:extend(
       type = "recipe",
       name = "HeavyTank_medium_engine",
       energy_required = 30,
-      category = "advanced-crafting",
+      categories = {"advanced-crafting"},
       enabled = false,
       subgroup = "medium-tank",
       ingredients =
@@ -187,7 +187,7 @@ data:extend(
       type = "recipe",
       name = "HeavyTank_medium_tank",
       energy_required = 60,
-      category = "advanced-crafting",
+      categories = {"advanced-crafting"},
       enabled = false,
       subgroup = "medium-tank",
       ingredients =
@@ -289,7 +289,7 @@ data:extend(
     {
       type = "recipe",
       name = "heavy-diesel",
-      category = "chemistry",
+      categories = {"chemistry"},
       energy_required = 1,
       enabled = false,
       ingredients =
@@ -316,7 +316,7 @@ data:extend(
     {
       type = "recipe",
       name = "light-diesel",
-      category = "chemistry",
+      categories = {"chemistry"},
       energy_required = 1,
       enabled = false,
       ingredients =
@@ -343,7 +343,7 @@ data:extend(
     {
       type = "recipe",
       name = "LPG",
-      category = "chemistry",
+      categories = {"chemistry"},
       energy_required = 1,
       enabled = false,
       ingredients =
@@ -367,22 +367,47 @@ data:extend(
       }
     },
     --------------------------------------------------------------------------------
-    {
+		{
       type = "recipe",
-      name = "iodine-from-seaweed",
-      energy_required = 2,
+      name = "deep-water",
+      energy_required = 10,
       enabled = false,
-      category = "chemistry",
-      ingredients = { { type = "fluid", name = "deep-water", amount = 100 } },
-      icon = "__WipMod_HeavyTank__/graphics/icons/iodine.png",
-      icon_size = 32,
+      categories = {"chemistry"},
+      ingredients = { { type = "fluid", name = "water", amount = 100 } },
+      icon = "__base__/graphics/icons/fluid/water.png",
       subgroup = "heavy-tank-fuel",
       order = "e",
       results =
       {
         {
+          name = "deep-water",
+          type = "fluid",
+          amount = 100
+        },
+      },
+      crafting_machine_tint =
+      {
+        primary = { r = 0.970, g = 0.0, b = 0.000, a = 0.000 },
+        secondary = { r = 0.350, g = 0.0, b = 0.0, a = 0.0 },
+        tertiary = { r = 0.430, g = 0.0, b = 0.0, a = 0.000 },
+      }
+    },
+    {
+      type = "recipe",
+      name = "iodine-from-seaweed",
+      energy_required = 2,
+      enabled = false,
+      categories = {"chemistry"},
+      ingredients = { { type = "fluid", name = "deep-water", amount = 100 } },
+      icon = "__WipMod_HeavyTank__/graphics/icons/iodine.png",
+      icon_size = 32,
+      subgroup = "heavy-tank-fuel",
+      order = "f",
+      results =
+      {
+        {
           name = "iodine-powder",
-          probability = 0.05, --0.05
+          independent_probability = 0.05, --0.05
           type = "item",
           amount = 1
         },
@@ -406,12 +431,12 @@ data:extend(
       name = "cyclotron-enrichment-process",
       energy_required = 20,
       enabled = false,
-      category = "centrifuging",
+      categories = {"centrifuging"},
       ingredients = { { name = "iodine-powder", amount = 10, type = "item" } },
       icon = "__WipMod_HeavyTank__/graphics/icons/iodine-123.png",
       icon_size = 32,
       subgroup = "heavy-tank-fuel",
-      order = "f",
+      order = "g",
       results = { { name = "iodine-123", amount = 1, type = "item" } },
     },
     --------------------------------------------------------------------------------
@@ -420,7 +445,7 @@ data:extend(
       name = "iodine-fuel-cell",
       energy_required = 20,
       enabled = false,
-      category = "centrifuging",
+      categories = {"centrifuging"},
       ingredients = {
         { name = "iodine-123", amount = 5, type = "item" },
         { name = "iron-plate", amount = 2, type = "item" }
@@ -428,53 +453,65 @@ data:extend(
       icon = "__WipMod_HeavyTank__/graphics/icons/iodine-cell.png",
       icon_size = 32,
       subgroup = "heavy-tank-fuel",
-      order = "g",
+      order = "h",
       results = { { name = "iodine-fuel-cell", amount = 1, type = "item" } },
-    },
-    --------------------------------------------------------------------------------
-    --   {
-    --   type = "recipe",
-    --   name = "water-dump",
-    --   energy_required = 0.1,
-    --   enabled = false,
-    --   category = "crafting-with-fluid",
-    --   ingredients = {{type="fluid", name="water", amount=1000}},
-    --   icon = "__base__/graphics/icons/fluid/water.png",
-    --   icon_size = 32,
-    --	subgroup = "raw-resource",
-    --	order = "f",
-    --   results =
-    --    {{",0}}
-    --  },
-    --------------------------------------------------------------------------------
-    -- {
-    -- type = "recipe",
-    -- name = "offshore-dump",
-    -- energy_required = 1,
-    -- enabled = false,
-    -- ingredients = {{"pipe", 3}},
-    -- icon = "__base__/graphics/icons/offshore-pump.png",
-    -- icon_size = 32,
-    -- subgroup = "heavy-tank-fuel",
-    -- order = "f",
-    -- result = "offshore-dump",
-    -- },
-    --------------------------------------------------------------------------------
-    {
-      type = "recipe",
-      name = "deep-pump",
-      energy_required = 1,
-      enabled = false,
-      ingredients =
-      {
-        { name = "pipe", amount = 10, type = "item" },
-        { name = "pump", amount = 1,  type = "item" }
-      },
-      icon = "__base__/graphics/icons/offshore-pump.png",
-      icon_size = 32,
-      subgroup = "heavy-tank-fuel",
-      order = "d",
-      results = { { name = "deep-pump", amount = 1, type = "item" } },
     },
 
   })
+
+--Space age changes.
+if mods["space-age"] then
+  --table.insert(data.raw["recipe"]["HeavyTank_experimental_tank"].ingredients,{"tungsten-plate", 500})
+  data.raw["recipe"]["HeavyTank_experimental_tank"].ingredients = {
+    { name = "HeavyTank_heavy_tank",  amount = 1,   type = "item" },
+    { name = "dark-armor-unworn",     amount = 8,   type = "item" },
+    { name = "speed-module-3",        amount = 25,  type = "item" },
+    { name = "productivity-module-3", amount = 25,  type = "item" },
+    { name = "repair-pack",           amount = 400, type = "item" },
+    { name = "tungsten-plate",        amount = 250, type = "item" },
+    { name = "quantum-processor",     amount = 150, type = "item" },
+  }
+
+  data.raw["recipe"]["HeavyTank_heavy_track"].ingredients = {
+    { name = "express-transport-belt", amount = 20, type = "item" },
+    { name = "flying-robot-frame",     amount = 2,  type = "item" },
+    { name = "tungsten-plate",         amount = 50, type = "item" },
+    { name = "plastic-bar",            amount = 50, type = "item" },
+  }
+
+
+  data.raw["recipe"]["HeavyTank_heavy_frame"].ingredients = {
+    { name = "substation",         amount = 10,  type = "item" },
+    { name = "flying-robot-frame", amount = 10,  type = "item" },
+    { name = "tungsten-plate",     amount = 250, type = "item" },
+    { name = "plastic-bar",        amount = 250, type = "item" },
+    { name = "superconductor",     amount = 100, type = "item" },
+    { name = "holmium-plate",      amount = 100, type = "item" },
+  }
+
+  data.raw["recipe"]["HeavyTank_heavy_tower"].ingredients = {
+    { name = "rocket-launcher",       amount = 10,  type = "item" },
+    { name = "teslagun",              amount = 1,   type = "item" },
+    { name = "speed-module-2",        amount = 5,   type = "item" },
+    { name = "productivity-module-2", amount = 5,   type = "item" },
+    { name = "gun-turret",            amount = 6,   type = "item" },
+    { name = "tungsten-plate",        amount = 100, type = "item" },
+    { name = "processing-unit",       amount = 50,  type = "item" },
+  }
+
+  data.raw["recipe"]["HeavyTank_heavy_engine"].ingredients = {
+    { name = "tungsten-plate",   amount = 500, type = "item" },
+    { name = "advanced-circuit", amount = 500, type = "item" },
+    { name = "copper-plate",     amount = 500, type = "item" },
+  }
+
+  data.raw["recipe"]["HeavyTank_heavy_tank"].ingredients = {
+    { name = "HeavyTank_heavy_track",  amount = 4,   type = "item" },
+    { name = "HeavyTank_heavy_frame",  amount = 1,   type = "item" },
+    { name = "HeavyTank_heavy_tower",  amount = 1,   type = "item" },
+    { name = "HeavyTank_heavy_engine", amount = 1,   type = "item" },
+    { name = "repair-pack",            amount = 100, type = "item" },
+    { name = "supercapacitor",         amount = 50,  type = "item" },
+  }
+
+end

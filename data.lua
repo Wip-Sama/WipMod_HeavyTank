@@ -27,12 +27,10 @@ require("prototypes.fuel")
 require("prototypes.equipments")
 require("prototypes.overrides")
 require("prototypes.particle-accelerator")
-require("prototypes.test_stuff2")
+require("prototypes.experimental")
 
 --Don't enable these
 --[[
-
---require("prototypes.test_stuff")
 --require("prototypes.shortcuts")
 
 -- function add_hotkey(keyname, sequence, consume)

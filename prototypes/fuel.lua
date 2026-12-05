@@ -6,7 +6,7 @@ data:extend({
       icon = "__WipMod_HeavyTank__/graphics/icons/heavyfuel.png",
       icon_size = 32,
       ----flags = {"goes-to-main-inventory"},
-      fuel_category = "liquid-fuel",
+      fuel_categories = {"liquid-fuel"},
       fuel_value = "20MJ",
       fuel_acceleration_multiplier = 0.75,
       fuel_top_speed_multiplier = 0.75,
@@ -21,7 +21,7 @@ data:extend({
       icon = "__WipMod_HeavyTank__/graphics/icons/lightfuel.png",
       icon_size = 32,
       ----flags = {"goes-to-main-inventory"},
-      fuel_category = "liquid-fuel",
+      fuel_categories = {"liquid-fuel"},
       fuel_value = "10MJ",
       fuel_acceleration_multiplier = 1,
       fuel_top_speed_multiplier = 1,
@@ -36,7 +36,7 @@ data:extend({
       icon = "__WipMod_HeavyTank__/graphics/icons/gasfuel.png",
       icon_size = 32,
       ----flags = {"goes-to-main-inventory"},
-      fuel_category = "liquid-fuel",
+      fuel_categories = {"liquid-fuel"},
       fuel_value = "5MJ",
       fuel_acceleration_multiplier = 1.5,
       fuel_top_speed_multiplier = 1.5,
@@ -51,7 +51,7 @@ data:extend({
       icon = "__WipMod_HeavyTank__/graphics/icons/iodine-cell.png",
       icon_size = 32,
       ----flags = {"goes-to-main-inventory"},
-      fuel_category = "nuclear",
+			fuel_categories = {"experimental-fuel"},
       fuel_value = "500MJ",
       fuel_acceleration_multiplier = 0.75,
       fuel_top_speed_multiplier = 0.9,
@@ -91,9 +91,22 @@ data:extend({
       base_color = {r=0, g=0.5, b=0.3},
       flow_color = {r=0.0, g=0.5, b=0.0},
       icon = "__base__/graphics/icons/fluid/water.png",
-      icon_size = 32,
+      --icon_size = 32,
       order = "a[fluid]-a[water]",
       pressure_to_speed_ratio = 0.4,
-      flow_to_energy_ratio = 0.59
-    },	
+      flow_to_energy_ratio = 0.59,
+      auto_barrel = false
+    },
   })
+
+--add fuel categories to vanilla fuels
+table.insert(data.raw["item"]["coal"].fuel_categories, "tank-basic")
+table.insert(data.raw["item"]["wood"].fuel_categories, "tank-basic")
+table.insert(data.raw["item"]["solid-fuel"].fuel_categories, "tank-basic")
+table.insert(data.raw["item"]["rocket-fuel"].fuel_categories, "tank-basic")
+table.insert(data.raw["item"]["uranium-fuel-cell"].fuel_categories, "tank-advanced")
+table.insert(data.raw["item"]["nuclear-fuel"].fuel_categories, "tank-advanced")
+
+if mods["space-age"] then
+  --table.insert(data.raw["item"]["carbon"].fuel_categories, "tank-basic")
+end
